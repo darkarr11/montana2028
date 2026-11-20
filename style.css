@@ -48,6 +48,34 @@ article p strong:only-child { display: block; font-family: var(--font-ui); font-
 
 footer { background: #01245f; color: #c9d3e6; font-family: var(--font-ui); font-size: .85rem; padding: 2rem 0; text-align: center; }
 
+/* Public policy comments */
+#policy-comments { font-family: var(--font-ui); }
+#policy-comments h2 { margin-bottom: .35rem; }
+.policy-comments-intro { color: var(--stone); margin: 0 0 1.25rem; }
+.policy-comment-form { display: grid; gap: .45rem; padding: 1.25rem; background: var(--white); border-radius: 8px; border-left: 4px solid var(--amber); box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+.policy-comment-form label { font-size: .86rem; font-weight: 700; margin-top: .35rem; }
+.policy-comment-form .optional { color: var(--stone); font-weight: 400; }
+.policy-comment-form input,
+.policy-comment-form select,
+.policy-comment-form textarea { width: 100%; border: 1px solid #b8b5ad; border-radius: 5px; padding: .65rem .7rem; background: #fff; color: var(--forest); font: 1rem var(--font-body); }
+.policy-comment-form textarea { min-height: 120px; resize: vertical; }
+.policy-comment-form input:focus,
+.policy-comment-form select:focus,
+.policy-comment-form textarea:focus { outline: 3px solid rgba(212,160,36,.25); border-color: var(--amber); }
+.policy-comment-form button { justify-self: start; margin-top: .55rem; border: 0; border-radius: 5px; padding: .65rem 1.1rem; background: #01245f; color: #fff; cursor: pointer; font: 700 .9rem var(--font-ui); }
+.policy-comment-form button:disabled { cursor: wait; opacity: .65; }
+.policy-comment-status { min-height: 1.5em; margin: 0; color: var(--stone); font-size: .84rem; }
+.policy-comment-summary { margin: 1.8rem 0 .35rem; color: var(--stone); font-size: .85rem; font-weight: 700; }
+.policy-comment { padding: 1rem 0; border-top: 1px solid #d8d4ca; }
+.policy-comment-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .65rem; font-size: .82rem; }
+.policy-comment-meta strong { color: var(--forest); font-size: .95rem; }
+.policy-comment-meta span { border-radius: 12px; padding: .08rem .55rem; background: #e8edf6; color: #01245f; font-weight: 700; }
+.policy-comment-meta time { color: var(--stone); }
+.policy-comment > p { margin-top: .45rem; font-family: var(--font-body); overflow-wrap: anywhere; }
+.policy-comment-empty,
+.policy-comment-error { margin-top: .8rem; color: var(--stone); }
+.policy-comment-error { color: #8a2424; }
+
 /* Banner: Montana 2028 flag art, name along the bottom */
 .banner { position: relative; background: #01307e; line-height: 0; }
 .banner img { width: 100%; height: auto; display: block; }
