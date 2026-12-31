@@ -13,11 +13,12 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=20261231c">
+<link rel="stylesheet" href="style.css?v=20261231d">
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
-<script defer src="blab.js?v=20261231c"></script>
+<script defer src="blab.js?v=20261231d"></script>
+<script defer src="priorities.js?v=20261231d"></script>
 </head>
 <body>
 <header class="site-header">
@@ -25,14 +26,13 @@
     <a class="brand" href="index.html">MONTANA 2028</a>
     <nav aria-label="Main">
       <a href="#issues">All issues</a>
-      <a href="housing.html">Housing</a>
-      <a class="how-link" href="#how">How it works</a>
+      <a class="how-link" href="#how">How to comment</a>
     </nav>
   </div>
 </header>
 
 <div class="banner">
-  <img src="banner.jpg" alt="Montana 2028">
+  <img src="banner.jpg" width="2056" height="765" alt="Montana 2028">
   <p class="banner-tagline">Government exists to protect your freedom, not to manage your life.</p>
 </div>
 
@@ -72,102 +72,25 @@
     </div>
     <div class="bt-guide"><span>Highlight a passage to comment.</span> <a href="https://blabbertree.com/">powered by <strong>blabbertree</strong></a></div>
   </div>
-  <div id="issues">
-    <section class="issue-section" id="cost-of-living" aria-labelledby="cost">
-      <h2 id="cost">Cost of Living</h2>
-      <div class="topics">
-        <a class="topic" href="platform-voting.html">
-          <img src="platform-voting.svg" alt="" width="108" height="84">
-          <h3>Platform Voting<span aria-hidden="true"></span></h3>
-          <p>Ever vote for somebody and then wonder who they went to work for?</p>
-        </a>
-        <a class="topic" href="education.html">
-          <img src="education.svg" alt="" width="108" height="84">
-          <h3>Education<span aria-hidden="true"></span></h3>
-          <p>What if you could change your child's math class without changing schools?</p>
-        </a>
-        <a class="topic" href="property-tax.html">
-          <img src="property-tax.svg" alt="" width="108" height="84">
-          <h3>Property Tax<span aria-hidden="true"></span></h3>
-          <p>You've paid off your house. Can you afford to keep it?</p>
-        </a>
-      </div>
-    </section>
-    <section class="issue-section" id="paying-for-montana" aria-labelledby="funding">
-      <h2 id="funding">Paying for Montana</h2>
-      <div class="topics">
-        <a class="topic" href="flux-tax.html">
-          <img src="flux-tax.svg" alt="" width="108" height="84">
-          <h3>Flux Tax<span aria-hidden="true"></span></h3>
-          <p>Could a tax on new purchases replace income and property taxes?</p>
-        </a>
-        <a class="topic" href="public-lands.html">
-          <img src="public-lands.svg" alt="" width="108" height="84">
-          <h3>Public Lands and Resources<span aria-hidden="true"></span></h3>
-          <p>What would Montana earn and what would it cost to manage more federal land?</p>
-        </a>
-        <a class="topic" href="power-and-computing.html">
-          <img src="power-and-computing.svg" alt="" width="108" height="84">
-          <h3>Power, AI and Space<span aria-hidden="true"></span></h3>
-          <p>What could Montana build that customers elsewhere would pay to use?</p>
-        </a>
-        <a class="topic" href="bounty-hunters.html">
-          <img src="bounty-hunters.svg" alt="" width="108" height="84">
-          <h3>Bounty Hunters<span aria-hidden="true"></span></h3>
-          <p>Who cashed the checks? Who kept approving them?</p>
-        </a>
-      </div>
-    </section>
-    <section class="issue-section" id="judicial-overhaul" aria-labelledby="judicial-title">
-      <h2 id="judicial-title">Judicial Overhaul</h2>
-      <div class="statement">
-        <p>You might be the fifteenth case on the judge's calendar. It could be the most important day of your life.</p>
-        <p><strong>Your future shouldn't depend on how well the judge slept last night.</strong></p>
-        <p>Montana's judges should come from the communities they serve. They should be humble enough to hear you out, explain their decisions in plain English and admit when they get it wrong.</p>
-      </div>
-      <div class="topics">
-        <a class="topic" href="citizen-judges.html">
-          <img src="citizen-judges.svg" alt="" width="108" height="84">
-          <h3>Citizen Judges<span aria-hidden="true"></span></h3>
-          <p>How could AI help a citizen judge while Montana simplifies its laws?</p>
-        </a>
-        <a class="topic" href="lawyers-on-the-bench.html">
-          <img src="lawyers-on-the-bench.svg" alt="" width="108" height="84">
-          <h3>Lawyers as Judges<span aria-hidden="true"></span></h3>
-          <p>Montana2028 would bar attorneys from serving as judges.</p>
-        </a>
-        <a class="topic" href="replacing-judges.html">
-          <img src="replacing-judges.svg" alt="" width="108" height="84">
-          <h3>Replacing Judges<span aria-hidden="true"></span></h3>
-          <p>When should voters be able to remove a judge before the term ends?</p>
-        </a>
-      </div>
-    </section>
-  </div>
-  <section id="flux-tax" class="wrap" aria-labelledby="flux-title">
-    <h2 id="flux-title">How could you pay zero in Flux Tax?</h2>
-    <p>Keep your kitchen table or buy one secondhand and you pay no Flux Tax. Choose a brand-new table and the store collects the tax once at checkout. Groceries for home, rent, mortgage payments and medical care would be exempt. For new homes, see <a href="housing.html#new-construction">who qualifies for the five-year construction exemption</a>.</p>
-    <p><strong>What makes Flux Tax voluntary?</strong> You decide whether to make a taxable purchase. If you make none, you owe zero in Flux Tax.</p>
-    <p><strong>Replacing property taxes and the state individual income tax at once would take a high starting rate.</strong> Montanans can help bring it down. What could Montana sell to customers elsewhere? Where could a school, town or state agency get the same job done for less?</p>
-    <p>As those ideas earn or save money, the rate would fall if taxable spending holds steady. In this example, every $219 million a year available for tax relief lowers the rate by about one percentage point.</p>
-    <p><a href="flux-tax.html#calculator">Try your idea in the Flux Tax calculator</a> or <a href="flux-tax.html">read the proposal</a>.</p>
-  </section>
-  <section id="budget" class="wrap" aria-labelledby="budget-title">
-    <h2 id="budget-title">How should government pay down debt?</h2>
-    <p>Before asking you to pay more, local, state and federal officials should show where your money went and what they can earn from customers elsewhere.</p>
-    <p><strong>Bring in outside money.</strong> A county could rent its fairgrounds to an out-of-town concert promoter. Montana could sell electricity or computing time to customers in other states. The federal government could license publicly owned technology to customers abroad.</p>
-    <p>Suppose Montana owns part of a power plant that sells electricity to Oregon. After construction, financing, operations and delivery costs, how much of each dollar goes to Montana? Use that share to pay down public debt.</p>
-    <p><strong>Use AI to help eliminate fraud, waste and abuse.</strong> AI can help auditors spot inflated charges, unused subscriptions and duplicate bills. If a contractor bills two agencies for the same job, flag it before the second check goes out. An auditor should check the records and hear the contractor's explanation before drawing a conclusion.</p>
-    <p><strong>Show the results.</strong> Every budget should show outside earnings after costs, improper payments prevented, money recovered and debt paid down. Count savings only after verification and subtract the cost of finding and fixing the problem.</p>
-    <p><a href="bounty-hunters.html">Bounty Hunters</a> could follow public money across state lines. <a href="bounty-hunters.html#recovery">Pursue the people who took it</a>, find out who kept paying them and <a href="bounty-hunters.html#ripple">show every other state how to spot the same scheme</a>.</p>
-    <p><a href="flux-tax.html#oversight">See what an AI audit would have to save</a>.</p>
-  </section>
-  <section id="how" class="wrap">
-    <h2>How This Works</h2>
-    <p class="tag">You have a say in every proposal.</p>
-    <p>Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.</p>
-    <p><strong>Why wait for the next election?</strong> Ask today's legislators which proposals they support and what they'll do about them now. If they refuse to act on a plan you back, support someone who will when that seat comes up for election.</p>
-    <p>There are no big rallies, no fundraising emails and no consultants. Montanans build the platform in public.</p>
+  <nav id="issues" aria-label="Platform priorities">
+    <a id="cost-of-living" class="priority" href="cost-of-living.html">
+      <h2><span class="priority-title">Cost of Living</span></h2>
+      <span class="illustrations" aria-hidden="true"><img alt="" width="108" height="84" src="education.svg"><img alt="" width="108" height="84" src="property-tax.svg"><img alt="" width="108" height="84" src="platform-voting.svg"></span>
+      <span class="direction" aria-hidden="true">→</span>
+    </a>
+    <a id="paying-for-montana" class="priority" href="paying-for-montana.html">
+      <h2><span class="priority-title">Paying for Montana</span></h2>
+      <span class="illustrations" aria-hidden="true"><img alt="" width="108" height="84" src="flux-tax.svg"><img alt="" width="108" height="84" src="public-lands.svg"><img alt="" width="108" height="84" src="bounty-hunters.svg"></span>
+      <span class="direction" aria-hidden="true">→</span>
+    </a>
+    <a id="law-and-order" class="priority" href="law-and-order.html">
+      <h2><span class="priority-title">Law &amp; Order</span></h2>
+      <span class="illustrations" aria-hidden="true"><img alt="" width="108" height="84" src="citizen-judges.svg"><img alt="" width="108" height="84" src="lawyers-on-the-bench.svg"><img alt="" width="108" height="84" src="replacing-judges.svg"></span>
+      <span class="direction" aria-hidden="true">→</span>
+    </a>
+  </nav>
+  <section id="how" class="wrap invitation">
+    <p><strong>Everyone is welcome to comment.</strong> If a proposal won’t work, say why. If there’s a better way, lay it out. Highlight a passage to comment on it, or leave a comment at the bottom of any proposal.</p>
   </section>
 </main>
 <footer><div class="wrap">Montana 2028</div></footer>

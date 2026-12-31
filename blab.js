@@ -83,7 +83,7 @@
   }
 
   function touchesNavigation(range) {
-    return [].some.call(policy.querySelectorAll('a.topic, .bt-guide'), function (el) { return range.intersectsNode(el); });
+    return [].some.call(policy.querySelectorAll('#issues, .proposal-list, .bt-guide'), function (el) { return range.intersectsNode(el); });
   }
 
   /* Policy text -> {exact,prefix,suffix}. Text inside someone's comment ->

@@ -76,17 +76,32 @@ footer { background: #01245f; color: #c9d3e6; font-family: var(--font-ui); font-
 .policy-comment-error { margin-top: .8rem; color: var(--stone); }
 .policy-comment-error { color: #8a2424; }
 
-/* Banner: Montana 2028 flag art, name along the bottom */
-.banner { position: relative; background: #01307e; line-height: 0; }
-.banner img { width: 100%; height: auto; display: block; }
-.banner-name { position: absolute; right: 3%; bottom: 4.5%; margin: 0; line-height: 1;
-  color: #fff; font-family: var(--font-ui); font-weight: 800; text-transform: uppercase;
-  letter-spacing: .08em; font-size: 3.1vw; text-shadow: 0 2px 10px rgba(0,0,0,.35); }
-.banner-tagline { position: absolute; right: 3%; bottom: 3.5%; max-width: 52%; margin: 0; line-height: 1.25;
-  text-align: right; color: #fff; font-family: var(--font-ui); font-weight: 700; font-style: italic;
-  font-size: 1.7vw; text-shadow: 0 2px 8px rgba(0,0,0,.4); }
-@media (max-width: 700px) { .banner-tagline { position: static; max-width: none; text-align: center;
-  font-size: 1rem; line-height: 1.35; padding: .7rem 16px .8rem; text-shadow: none; } }
+/* Keep the flag artwork at its natural aspect ratio on wide and narrow screens. */
+.banner {
+  --flag-width: min(70vw, 410px);
+  /* Extend just the blue fabric at the top of the same flag behind the logo. */
+  background: linear-gradient(90deg, rgba(1,48,126,.2), #01307e 38%),
+              #01307e url("banner.jpg") left top / auto 700% no-repeat;
+  text-align: center;
+  overflow: hidden;
+}
+.banner img {
+  display: block;
+  width: var(--flag-width);
+  height: auto;
+  margin: calc(var(--flag-width) * -.025) auto calc(var(--flag-width) * -.05);
+  mask-image: linear-gradient(90deg, transparent, black 4.5%, black 97%, transparent),
+              linear-gradient(transparent 6%, black 19%, black 79%, transparent 97%);
+  mask-composite: intersect;
+}
+.banner-tagline {
+  position: relative;
+  color: white;
+  padding: 0 1rem .82rem;
+  font: italic 600 clamp(.82rem, 1.34vw, 1rem)/1.3 var(--font-body);
+  text-wrap: balance;
+}
+
 .intro { background: #01307e; color: #fff; padding: 2.5rem 0 3rem; font-size: 1.1rem; border-top: 3px solid #f2c443; }
 .intro .tag { margin-top: 1.2rem; font-style: italic; color: #f2c443; }
 
@@ -194,15 +209,13 @@ mark.m28-hl:hover { background: rgba(242,196,67,.6); }
 
 /* Platform and issue navigation */
 .site-header .wrap, .launch #issues { max-width: 1160px; margin-inline: auto; padding-inline: 4%; }
+.site-header .wrap { height: 48px; }
 .site-header .brand { letter-spacing: .08em; }
 .site-header nav { display: flex; gap: clamp(20px, 2.5vw, 38px); }
 .site-header nav a { padding-block: 10px; margin: 0; font-size: .88rem; letter-spacing: .01em; }
 .site-header a:hover, .site-header [aria-current] { color: #ffda69; }
 .site-header nav a[aria-current] { text-decoration: underline; text-underline-offset: 6px; }
 .site-header a:focus-visible { outline: 2px solid #ffda69; outline-offset: 4px; }
-@media (min-width: 701px) {
-  .site-header + .banner .banner-tagline { max-width: 65%; text-wrap: balance; }
-}
 .platform-intro { margin-inline: auto; text-align: center; padding: clamp(26px,3vw,48px) 1rem 0; }
 .launch h1 {
   color: #092e60;
@@ -229,41 +242,7 @@ mark.m28-hl:hover { background: rgba(242,196,67,.6); }
 .bt-guide a { color: #20446d; font-size: .8rem; text-decoration: none; }
 .bt-guide a:hover, .bt-guide a:focus-visible { text-decoration: underline; }
 .bt-guide strong { color: #092e60; }
-.issue-section { padding: 2rem 0 2.7rem; text-align: center; }
-.issue-section > .statement { margin-top: 1.2rem; }
-.issue-section h2 {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: clamp(16px, 2.4vw, 36px);
-  color: #092e60;
-  font: bold clamp(1.55rem, 2.7vw, 2.25rem)/1.15 var(--font-body);
-  margin-bottom: 0;
-  letter-spacing: -.02em;
-}
-.issue-section h2::before, .issue-section h2::after {
-  content: "";
-  flex: 1;
-  height: 2px;
-  background: var(--amber);
-}
-.topics { display: flex; flex-wrap: wrap; justify-content: center; row-gap: 2rem; margin-top: clamp(22px, 2.5vw, 38px); }
-.topic { width: calc(100% / 3); text-decoration: none; padding: 0 clamp(16px, 2.2vw, 36px) .5rem; }
-.topic:not(:nth-child(3n+1)) { border-left: 1px solid #cdc7b9; }
-.topic img { width: clamp(76px, 7.4vw, 100px); height: auto; display: block; margin: 0 auto .6rem; }
-.topic h3 { font-size: clamp(1.18rem, 1.9vw, 1.5rem); color: #092e60; letter-spacing: -.02em; }
-.topic h3 span::after { content: "\2192"; margin-left: .3em; font-weight: 400; }
-.topic p { max-width: 29ch; margin: .6rem auto 0; line-height: 1.45; color: #383d44; }
-@media (min-width: 741px) {
-  .topics:has(> .topic:nth-child(4):last-child) .topic { width: 50%; border-left: 0; }
-  .topics:has(> .topic:nth-child(4):last-child) .topic:nth-child(even) { border-left: 1px solid #cdc7b9; }
-}
-@media (min-width: 1080px) {
-  .topics:has(> .topic:nth-child(4):last-child) .topic { width: 25%; padding-inline: 1rem; }
-  .topics:has(> .topic:nth-child(4):last-child) .topic + .topic { border-left: 1px solid #cdc7b9; }
-}
-.topic:is(:focus-visible, :hover) h3 { text-decoration: underline; text-decoration-color: var(--amber); text-underline-offset: .18em; }
-.topic:focus-visible, .back-link:focus-visible { outline: 3px solid #123e70; outline-offset: 5px; }
+.back-link:focus-visible { outline: 3px solid #123e70; outline-offset: 5px; }
 .launch > section.wrap, .discussion #how { margin-block: 0; padding-block: 2.25rem; }
 .launch > section { border-top: 1px solid #cdc7b9; }
 .launch > section h2, .discussion h1, .discussion h2 { color: #092e60; }
@@ -333,7 +312,6 @@ mark.m28-hl:hover { background: rgba(242,196,67,.6); }
 .budget-method summary { cursor: pointer; font-weight: bold; }
 .budget-method p { margin-top: .75rem; }
 #calculator > p { margin-top: 1rem; }
-.issue-section + .issue-section { border-top: 0; padding-top: 0; }
 @media (max-width: 580px) {
   .budget-choice { flex-direction: column; }
   #budget-controls { font-size: .91rem; }
@@ -341,25 +319,86 @@ mark.m28-hl:hover { background: rgba(242,196,67,.6); }
 }
 
 @media (max-width: 800px) {
-  .site-header .wrap { height: 54px; }
-  .site-header nav .how-link { display: none; }
+  .site-header .wrap { height: 44px; }
   .site-header .brand { font-size: .9rem; letter-spacing: .04em; }
   .site-header nav { gap: 16px; }
   .site-header nav a { font-size: .8rem; }
 }
 @media (max-width: 740px) {
-  .launch #issues { max-width: 540px; padding-inline: 1rem; }
-  .issue-section { padding-block: 1.5rem 1rem; }
-  .topics { display: block; margin-top: .45rem; }
-  .topic { width: 100%; display: grid; grid-template-columns: 20% 1fr; align-items: center; column-gap: 5%; text-align: left; padding: 1.2rem 0; }
-  .topics .topic + .topic { border-left: 0; border-top: 1px solid #cdc7b9; }
-  .topic img { grid-row: span 2; width: 100%; max-width: 84px; margin: auto; }
-  .topic h3 { align-self: end; }
-  .topic p { align-self: start; max-width: none; margin: .3rem 0 0; font-size: .96rem; line-height: 1.4; }
   .launch > section.wrap, .discussion #how, .discussion > article { padding-block: 1.5rem; }
 }
-@media (max-width: 365px) {
-  .site-header .brand { font-size: .82rem; }
-  .site-header nav { gap: 12px; }
-  .site-header nav a { font-size: .76rem; }
+
+/* Three priorities. The heading and art link to a single section page. */
+.launch #issues {
+  display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); align-items:start;
+  margin-block:2.3rem 2.1rem; scroll-margin-top:1.5rem;
+}
+.priority { text-decoration:none; color:#092e60; text-align:center; min-width:0; padding-inline:clamp(14px,2vw,26px); scroll-margin-top:1.25rem; }
+.priority + .priority { border-left:1px solid #cdc7b9; }
+.priority h2 { margin:0; color:#092e60; font:700 clamp(1.2rem,2.22vw,1.78rem)/1.15 var(--font-body); letter-spacing:-.025em; }
+.priority-title { display:flex; align-items:center; gap:.42em; }
+.priority-title::before, .priority-title::after { content:""; height:2px; background:#d4a024; flex:1; }
+.illustrations { display:flex; align-items:end; justify-content:center; margin:1.45rem auto .68rem; max-width:305px; }
+.illustrations img { width:31%; height:auto; display:block; }
+.illustrations img:nth-child(2) { width:39%; }
+.direction { font:400 1.6rem/.95 var(--font-ui); display:inline-block; }
+.priority:is(:hover,:focus-visible) .priority-title { text-decoration:underline; text-decoration-color:var(--amber); text-underline-offset:.22em; }
+.priority:focus-visible, .proposal:focus-visible { outline:2px solid #123e70; outline-offset:4px; }
+.section-page { max-width:1160px; margin-inline:auto; padding:clamp(1.4rem,3.4vw,2.4rem) 4% 1.2rem; }
+.section-page h1 { display:flex; align-items:center; gap:clamp(16px,2.4vw,36px); text-align:center; color:#092e60; font:700 clamp(1.65rem,3.3vw,2.45rem)/1.15 var(--font-body); letter-spacing:-.025em; }
+.section-page h1::before, .section-page h1::after { content:""; flex:1; height:2px; background:var(--amber); }
+.proposal-list { display:flex; flex-wrap:wrap; justify-content:center; list-style:none; margin:1.8rem 0 2rem; row-gap:1.65rem; }
+.proposal-list li { flex:1; border-left:1px solid #cdc7b9; }
+.proposal-list li:first-child { border:0; }
+.proposal { display:block; padding:0 .75rem .4rem; text-decoration:none; text-align:center; font:700 clamp(1rem,1.7vw,1.26rem)/1.17 var(--font-ui); letter-spacing:-.018em; color:#092e60; text-wrap:balance; }
+.proposal img { display:block; width:clamp(75px,7.6vw,100px); height:auto; margin:0 auto .55rem; }
+.proposal span span { font-weight:400; }
+.proposal:is(:hover,:focus-visible) > span { text-decoration:underline; text-decoration-color:var(--amber); text-underline-offset:.2em; }
+.section-page .related { max-width:40rem; margin-inline:auto; border-top:1px solid #cdc7b9; padding:1.65rem 0 .6rem; }
+.related h2 { margin:0 0 1.1rem; text-align:center; font:bold clamp(1.25rem,2.2vw,1.61rem)/1.15 var(--font-body); color:#092e60; text-wrap:balance; }
+.related ul { list-style:none; }
+.related li { margin-top:1.1rem; line-height:1.48; text-wrap:pretty; }
+.related li a { display:block; width:fit-content; color:#092e60; font:700 1rem/1.2 var(--font-ui); text-decoration:none; margin-bottom:.18rem; }
+.related li a::after { content:' →'; font-weight:400; }
+.related li a:is(:hover,:focus-visible) { text-decoration:underline; }
+.section-page .bt-guide { justify-content:center; }
+@media(max-width:1000px) {
+  .count-5 li { flex:0 0 33.333%; }
+  .count-5 li:nth-child(4) { border-left:0; }
+}
+.launch #how.invitation { max-width:36rem; padding-inline:0; margin-inline:auto; width:calc(100% - 2rem); text-align:center; font-size:1.07rem; line-height:1.55; text-wrap:balance; }
+.invitation strong { font:bold 1.38rem/1.2 var(--font-body); display:block; margin-bottom:.62rem; color:#092e60; }
+.connections { border-left:3px solid var(--amber); margin:2.25rem 0 1.3rem; padding:.25rem 0 .25rem 1.3rem; }
+.discussion article .connections h2 { margin:0 0 .5rem; font:700 1.4rem/1.25 var(--font-body); }
+.discussion .connections p { margin-top:.6rem; }
+.connections a { color:#092e60; font-weight:700; }
+@media(max-width:920px) {
+  .launch #issues { padding-inline:2%; }
+  .priority { padding-inline:12px; }
+  .priority-title { gap:.25em; }
+}
+@media(max-width:740px) {
+  .launch #issues { grid-template-columns:1fr; gap:1.1rem; margin-block:1.9rem 1.6rem; padding-inline:1rem; max-width:480px; }
+  .priority { padding-inline:0; }
+  .priority + .priority { border:0; }
+  .priority h2 { font-size:1.43rem; }
+  .priority-title { gap: .6em; }
+  .illustrations { margin:.65rem auto .18rem; max-width:227px; }
+  .direction { font-size:1.35rem; }
+  .proposal-list { display:block; margin:.7rem auto 1.1rem; max-width:24rem; }
+  .proposal-list li { border-left:0; border-top:1px solid #cdc7b9; }
+  .proposal { display:flex; padding:.74rem .2rem; gap:1.1rem; text-align:left; align-items:center; font-size:1.06rem; }
+  .proposal img { width:62px; margin:0; }
+  .section-page .related { padding-top:1.3rem; }
+  .section-page { padding-inline:1rem; }
+  .launch #how.invitation { font-size:1rem; }
+  .invitation strong { font-size:1.27rem; }
+}
+@media(max-width:420px) {
+  .site-header nav {gap:12px;}
+  .site-header nav a { font-size:.74rem; }
+  .site-header .brand { font-size:.8rem; letter-spacing:.025em; }
+}
+@media(max-width:353px) {
+  .site-header nav .how-link { display:none; }
 }
