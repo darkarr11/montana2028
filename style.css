@@ -99,7 +99,7 @@ mark.m28-hl:hover { background: rgba(242,196,67,.6); }
 .m28-badge { display: inline-block; vertical-align: super; margin-left: 2px; border: 0; cursor: pointer; background: #01307e; color: #fff;
   font: 700 .65rem/1 var(--font-ui); border-radius: 9px; padding: 3px 6px; }
 .m28-badge::after { content: attr(data-count); }
-.m28-blab-btn { visibility: hidden; position: fixed; left: 50%; bottom: 20px; transform: translate(-50%, 120px); transition: transform .2s; z-index: 50;
+.m28-blab-btn { visibility: hidden; position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); transform: translate(-50%, 120px); transition: transform .2s; z-index: 70;
   background: #01307e; color: #fff; border: 2px solid #f2c443; border-radius: 30px; padding: .8rem 1.4rem; font: 700 1rem var(--font-ui);
   box-shadow: 0 6px 24px rgba(0,0,0,.25); cursor: pointer; }
 .m28-blab-btn.show { visibility: visible; transform: translate(-50%, 0); }

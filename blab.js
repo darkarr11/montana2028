@@ -69,10 +69,21 @@
   }
 
   /* ---------- anchoring (same scheme as Blabbertree tree.html) ---------- */
-  function anchorWithin(root, exact) {
-    var full = norm(root.textContent), i = full.indexOf(exact);
-    if (i === -1) return null;
+  function anchorWithin(root, range) {
+    // Use the same text as findRange, even across links, paragraphs and old badges.
+    // The selected occurrence can be much later than the first matching words.
+    var raw = range.toString(), exact = norm(raw.trim());
+    if (!exact) return null;
+    var before = document.createRange();
+    before.selectNodeContents(root);
+    before.setEnd(range.startContainer, range.startOffset);
+    var i = norm(before.toString() + raw.slice(0, raw.length - raw.trimStart().length)).length;
+    var full = norm(root.textContent);
     return { exact: exact, prefix: full.substring(Math.max(0, i - 30), i), suffix: full.substring(i + exact.length, i + exact.length + 30) };
+  }
+
+  function touchesNavigation(range) {
+    return [].some.call(policy.querySelectorAll('a.topic, .bt-guide'), function (el) { return range.intersectsNode(el); });
   }
 
   /* Policy text -> {exact,prefix,suffix}. Text inside someone's comment ->
@@ -81,20 +92,33 @@
     var sel = window.getSelection();
     if (!sel || sel.isCollapsed || !sel.rangeCount) return null;
     var r = sel.getRangeAt(0);
-    var exact = norm(sel.toString().trim());
-    if (exact.length < 3) return null;
     if (policy.contains(r.startContainer) && policy.contains(r.endContainer)) {
-      // Never inject a discussion button into an issue link or the attribution.
-      if ([].some.call(policy.querySelectorAll('a, .bt-guide'), function (el) { return r.intersectsNode(el); })) return null;
-      return anchorWithin(policy, exact);
+      return touchesNavigation(r) ? null : anchorWithin(policy, r);
     }
     var el = r.startContainer.nodeType === 3 ? r.startContainer.parentNode : r.startContainer;
     var body = el.closest && el.closest('.m28-body[data-blab-id]');
     if (!body || !body.contains(r.endContainer)) return null;
-    var a = anchorWithin(body, exact);
+    var a = anchorWithin(body, r);
     if (!a) return null;
     a.type = 'blab-text'; a.blabId = body.getAttribute('data-blab-id');
     return a;
+  }
+
+  // Use the surrounding words to disambiguate repeated phrases. An edit on
+  // either side of an existing quote should still leave the other side usable.
+  function locate(text, anchor) {
+    var want = norm(anchor.exact), left = norm(anchor.prefix || ''), right = norm(anchor.suffix || '');
+    if (!want) return -1;
+    var best = -1, score = -1, pos = 0, idx;
+    while ((idx = text.indexOf(want, pos)) !== -1) {
+      var l = 0, r = 0, end = idx + want.length;
+      while (l < left.length && left[left.length - l - 1] === text[idx - l - 1]) l++;
+      while (r < right.length && right[r] === text[end + r]) r++;
+      if (l + r > score) { best = idx; score = l + r; }
+      if (score === left.length + right.length) break;
+      pos = idx + 1;
+    }
+    return best;
   }
 
   function findRange(root, anchor) {
@@ -110,12 +134,7 @@
       if (ch === ' ' && nt.length && nt[nt.length - 1] === ' ') continue;
       map.push(k); nt += ch;
     }
-    var want = norm(anchor.exact), best = -1, pos = 0, idx;
-    while ((idx = nt.indexOf(want, pos)) !== -1) {
-      if (anchor.prefix && nt.substring(Math.max(0, idx - 30), idx).indexOf(norm(anchor.prefix).slice(-15)) !== -1) { best = idx; break; }
-      if (best === -1) best = idx;
-      pos = idx + 1;
-    }
+    var want = norm(anchor.exact), best = locate(nt, anchor);
     if (best === -1) return null;
     var s = map[best], eN = best + want.length, e = eN < map.length ? map[eN] : raw.length;
     var sn = null, so = 0, en = null, eo = 0;
@@ -129,11 +148,17 @@
     return range;
   }
 
+  // Thread keys are local to this page load. Keep BT's stored anchors unchanged.
+  var policyText = norm(policy.textContent), passageKeys = new WeakMap();
+  function passageKey(anchor) {
+    if (!passageKeys.has(anchor)) passageKeys.set(anchor, locate(policyText, anchor) + ':' + norm(anchor.exact));
+    return passageKeys.get(anchor);
+  }
   function isPassage(b) { return b.anchor && b.anchor.exact && b.anchor.type !== 'blab-text' && !b.parentId; }
   function byId(id) { for (var i = 0; i < blabs.length; i++) if (blabs[i].id === id) return blabs[i]; return null; }
   /* Every blab in the thread for one policy passage: the roots plus all their replies */
   function threadFor(key) {
-    var out = blabs.filter(function (b) { return b.sectionId === SECTION && isPassage(b) && b.anchor.exact === key; });
+    var out = blabs.filter(function (b) { return b.sectionId === SECTION && isPassage(b) && passageKey(b.anchor) === key; });
     var ids = {}; out.forEach(function (b) { ids[b.id] = 1; });
     var grew = true;
     while (grew) {
@@ -164,6 +189,7 @@
       badge.setAttribute('data-count', g.length); badge.setAttribute('aria-label', g.length + ' blabs');
       m.after(badge);
       function jump() {
+        if (!window.getSelection().isCollapsed) return;
         var target = container.querySelector('.m28-blab[data-id="' + CSS.escape(g[0].id) + '"]');
         if (target) { target.scrollIntoView({ behavior: 'smooth', block: 'center' }); target.classList.add('m28-flash'); setTimeout(function () { target.classList.remove('m28-flash'); }, 1600); }
       }
@@ -183,11 +209,14 @@
   function paintHighlights() {
     clearHighlights();
     var groups = Object.create(null);
-    blabs.forEach(function (b) { if (b.sectionId === SECTION && isPassage(b)) (groups[b.anchor.exact] = groups[b.anchor.exact] || []).push(b); });
+    blabs.forEach(function (b) {
+      if (b.sectionId !== SECTION || !isPassage(b)) return;
+      var key = passageKey(b.anchor);
+      (groups[key] = groups[key] || []).push(b);
+    });
     Object.keys(groups).forEach(function (key) {
       var range = findRange(policy, groups[key][0].anchor);
-      if (!range) return;
-      if ([].some.call(policy.querySelectorAll('a, .bt-guide'), function (el) { return range.intersectsNode(el); })) return;
+      if (!range || touchesNavigation(range)) return;
       var marks = [];
       /* Wrap each text node in the range separately so highlights can span paragraphs */
       var walker = document.createTreeWalker(range.commonAncestorContainer.nodeType === 3 ? range.commonAncestorContainer.parentNode : range.commonAncestorContainer, NodeFilter.SHOW_TEXT, null, false);
@@ -202,7 +231,11 @@
         if (st > 0) target = target.splitText(st);
         var m = document.createElement('mark'); m.className = 'm28-hl'; m.setAttribute('data-key', key);
         target.parentNode.insertBefore(m, target); m.appendChild(target);
-        m.addEventListener('click', function (e) { e.stopPropagation(); openThread(key); });
+        // Links still navigate. Dragging through an old mark starts a fresh selection.
+        if (!m.closest('a')) m.addEventListener('click', function (e) {
+          e.stopPropagation();
+          if (window.getSelection().isCollapsed) openThread(key);
+        });
         marks.push(m);
       });
       if (!marks.length) return;
@@ -211,7 +244,8 @@
       badge.className = 'm28-badge'; badge.type = 'button';
       badge.setAttribute('data-count', total); badge.setAttribute('aria-label', total + ' blabs'); badge.title = total + (total === 1 ? ' blab' : ' blabs');
       badge.addEventListener('click', function (e) { e.stopPropagation(); openThread(key); });
-      marks[marks.length - 1].after(badge);
+      var last = marks[marks.length - 1];
+      (last.closest('a') || last).after(badge);
     });
   }
 
@@ -368,7 +402,11 @@
   var panelBody = panel.querySelector('.m28-panel-body');
   var openKey = null, pendingAnchor = null;
   panel.querySelector('.m28-close').addEventListener('click', closePanel);
-  function closePanel() { panel.classList.remove('open'); panel.inert = true; openKey = null; pendingAnchor = null; }
+  function closePanel() {
+    var sel = window.getSelection();
+    if (sel && panel.contains(sel.anchorNode)) sel.removeAllRanges();
+    panel.classList.remove('open'); panel.inert = true; openKey = null; pendingAnchor = null;
+  }
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && panel.classList.contains('open')) closePanel();
   });
@@ -376,9 +414,9 @@
   function openThread(key) {
     openKey = key; pendingAnchor = null;
     var list = threadFor(key);
-    var anchor = null;
-    list.forEach(function (b) { if (!anchor && isPassage(b)) anchor = b.anchor; });
-    panelBody.innerHTML = '<blockquote class="m28-quote">\u201C' + esc(key) + '\u201D</blockquote>' +
+    if (!list.length) return;
+    var anchor = list[0].anchor;
+    panelBody.innerHTML = '<blockquote class="m28-quote">\u201C' + esc(anchor.exact) + '\u201D</blockquote>' +
       '<div class="m28-thread">' + renderNodes(list, null, 0) + '</div>' +
       '<div class="m28-new"><div class="m28-new-label">Add your take on this passage</div>' + formHtml(true) + '</div>';
     wireReplies(panelBody, list, SECTION, null);
@@ -390,12 +428,12 @@
 
   function openNew(anchor) {
     if (anchor.type === 'blab-text') return openOnComment(anchor);
-    var existing = blabs.some(function (b) { return isPassage(b) && b.anchor.exact === anchor.exact; });
-    if (existing) return openThread(anchor.exact);
+    var key = passageKey(anchor);
+    if (blabs.some(function (b) { return isPassage(b) && passageKey(b.anchor) === key; })) return openThread(key);
     openKey = null; pendingAnchor = anchor;
     panelBody.innerHTML = '<blockquote class="m28-quote">“' + esc(anchor.exact) + '”</blockquote>' +
       '<div class="m28-new"><div class="m28-new-label">Be the first to weigh in on this</div>' + formHtml(true) + '</div>';
-    wireForm(panelBody.querySelector('form'), function (f) { openKey = anchor.exact; pendingAnchor = null; return blabDoc(SECTION, f, { anchor: anchor }); });
+    wireForm(panelBody.querySelector('form'), function (f) { openKey = key; pendingAnchor = null; return blabDoc(SECTION, f, { anchor: anchor }); });
     panel.inert = false;
     panel.classList.add('open');
     panelBody.querySelector('.m28-text').focus();
@@ -422,16 +460,22 @@
   blabBtn.type = 'button'; blabBtn.className = 'm28-blab-btn';
   blabBtn.textContent = 'Blab on this';
   document.body.appendChild(blabBtn);
-  var currentAnchor = null;
+  var currentAnchor = null, refreshPending = false;
   function checkSelection() {
     currentAnchor = selectionAnchor();
     blabBtn.classList.toggle('show', !!currentAnchor);
+    if (!currentAnchor && refreshPending) refresh();
   }
-  document.addEventListener('selectionchange', function () { clearTimeout(checkSelection.t); checkSelection.t = setTimeout(checkSelection, 150); });
-  blabBtn.addEventListener('mousedown', function (e) { e.preventDefault(); });
+  document.addEventListener('selectionchange', function () {
+    cancelAnimationFrame(checkSelection.frame);
+    checkSelection.frame = requestAnimationFrame(checkSelection);
+  });
+  document.addEventListener('pointerup', function (e) { if (e.target !== blabBtn) checkSelection(); });
+  blabBtn.addEventListener('pointerdown', function (e) { e.preventDefault(); });
   blabBtn.addEventListener('click', function () {
     if (!currentAnchor) return;
     var a = currentAnchor;
+    currentAnchor = null;
     window.getSelection().removeAllRanges();
     blabBtn.classList.remove('show');
     openNew(a);
@@ -500,8 +544,9 @@
       el.classList.add('m28-flash'); setTimeout(function () { el.classList.remove('m28-flash'); }, 2500);
     }
     if (root.sectionId === SECTION && isPassage(root)) {
-      openThread(root.anchor.exact);
-      var hl = [].filter.call(policy.querySelectorAll('mark.m28-hl'), function (mk) { return mk.getAttribute('data-key') === root.anchor.exact; })[0];
+      var key = passageKey(root.anchor);
+      openThread(key);
+      var hl = [].filter.call(policy.querySelectorAll('mark.m28-hl'), function (mk) { return mk.getAttribute('data-key') === key; })[0];
       if (hl) hl.scrollIntoView({ block: 'center' });
       setTimeout(function () { flash(panelBody); }, 300);
     } else if (general) {
@@ -517,6 +562,9 @@
 
   /* Re-render, but never wipe a reply someone is in the middle of typing */
   function refresh(force) {
+    // Replacing the marks during a live update destroys the browser's selection.
+    refreshPending = !!selectionAnchor();
+    if (refreshPending) return;
     paintHighlights();
     if (!general || force || !general.querySelector('.m28-reply-slot form')) renderGeneral();
     var count = document.getElementById('m28-count');
