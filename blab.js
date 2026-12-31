@@ -5,6 +5,17 @@
      <div id="policy" data-doc="montana2028_<issue>">  ...policy text...  </div>
      <div id="general-discussion"></div>   (optional: unanchored thread) */
 (function () {
+  var policy = document.getElementById('policy');
+  if (!policy) return;
+  var guide = policy.querySelector('.bt-guide span');
+  function unavailable() {
+    if (guide) guide.textContent = 'Passage comments are unavailable right now.';
+  }
+  if (typeof firebase === 'undefined' || !firebase.auth || !firebase.firestore) {
+    unavailable();
+    return;
+  }
+  var preview = window.montanaPreview === true;
   var firebaseConfig = {
     apiKey: "AIzaSyDvCGA1ujiDw6HiSBeTe8chNPzgah3LcQ8",
     authDomain: "blabbertree-app.firebaseapp.com",
@@ -13,7 +24,7 @@
     messagingSenderId: "955452596015",
     appId: "1:955452596015:web:cb21be43abff8c7a82cbda"
   };
-  firebase.initializeApp(firebaseConfig);
+  if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);
   var db = firebase.firestore();
   var me = null;
   function isMember() { return !!(me && !me.isAnonymous); }
@@ -21,18 +32,19 @@
     me = u;
     if (!u) { firebase.auth().signInAnonymously().catch(function () {}); return; }
     renderAuthBar();
-    if (typeof refresh === 'function') { if (general) general.innerHTML = ''; refresh(true); }
+    document.querySelectorAll('.m28-form .m28-as').forEach(function (bar) {
+      bar.innerHTML = postingAs();
+    });
+    refresh();
   });
 
-  var policy = document.getElementById('policy');
-  if (!policy) return;
   var DOC_KEY = policy.getAttribute('data-doc');
   var SECTION = 'policy', GENERAL = 'general';
   var STANCES = [['question', 'Question'], ['support', 'Agree'], ['oppose', 'Disagree'], ['context', 'Add info']];
   var blabs = [];
 
   /* ---------- helpers ---------- */
-  function esc(s) { var d = document.createElement('div'); d.textContent = s == null ? '' : String(s); return d.innerHTML; }
+  function esc(s) { var d = document.createElement('div'); d.textContent = s == null ? '' : String(s); return d.innerHTML.replace(/"/g, '&quot;'); }
   function norm(s) { return s.replace(/[\n\r\t]+/g, ' ').replace(/ {2,}/g, ' '); }
   function newId() { return 'm28' + Date.now().toString(36) + Math.random().toString(36).substr(2, 6); }
   function when(ts) { return new Date(ts).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }); }
@@ -42,7 +54,7 @@
   /* ---------- sign-in bar ---------- */
   function signIn() {
     firebase.auth().signInWithPopup(new firebase.auth.GoogleAuthProvider()).catch(function (e) {
-      var bar = document.getElementById('m28-auth');
+      var bar = document.querySelector('.m28-panel.open .m28-as') || document.getElementById('m28-auth');
       if (bar && e && e.code !== 'auth/popup-closed-by-user') bar.insertAdjacentHTML('beforeend', '<div class="m28-auth-err">Sign-in didn\u2019t work. Try again in a moment.</div>');
     });
   }
@@ -71,7 +83,11 @@
     var r = sel.getRangeAt(0);
     var exact = norm(sel.toString().trim());
     if (exact.length < 3) return null;
-    if (policy.contains(r.startContainer) && policy.contains(r.endContainer)) return anchorWithin(policy, exact);
+    if (policy.contains(r.startContainer) && policy.contains(r.endContainer)) {
+      // Never inject a discussion button into an issue link or the attribution.
+      if ([].some.call(policy.querySelectorAll('a, .bt-guide'), function (el) { return r.intersectsNode(el); })) return null;
+      return anchorWithin(policy, exact);
+    }
     var el = r.startContainer.nodeType === 3 ? r.startContainer.parentNode : r.startContainer;
     var body = el.closest && el.closest('.m28-body[data-blab-id]');
     if (!body || !body.contains(r.endContainer)) return null;
@@ -129,7 +145,7 @@
 
   /* Highlight the passages inside comments that other people blabbed on */
   function markCommentText(container, list) {
-    var groups = {};
+    var groups = Object.create(null);
     list.forEach(function (b) {
       if (!b.anchor || b.anchor.type !== 'blab-text') return;
       var k = b.anchor.blabId + '\u0000' + b.anchor.exact;
@@ -166,11 +182,12 @@
 
   function paintHighlights() {
     clearHighlights();
-    var groups = {};
+    var groups = Object.create(null);
     blabs.forEach(function (b) { if (b.sectionId === SECTION && isPassage(b)) (groups[b.anchor.exact] = groups[b.anchor.exact] || []).push(b); });
     Object.keys(groups).forEach(function (key) {
       var range = findRange(policy, groups[key][0].anchor);
       if (!range) return;
+      if ([].some.call(policy.querySelectorAll('a, .bt-guide'), function (el) { return range.intersectsNode(el); })) return;
       var marks = [];
       /* Wrap each text node in the range separately so highlights can span paragraphs */
       var walker = document.createTreeWalker(range.commonAncestorContainer.nodeType === 3 ? range.commonAncestorContainer.parentNode : range.commonAncestorContainer, NodeFilter.SHOW_TEXT, null, false);
@@ -199,22 +216,33 @@
   }
 
   /* ---------- the form (shared by new blabs and replies) ---------- */
+  function postingAs() {
+    if (preview) return 'Local preview. Your posts disappear when you reload.';
+    return 'Posting as <strong>' + esc(myName()) + '</strong>' + (isMember()
+      ? ' \u2713 &middot; <button type="button" class="m28-link" data-signout>Sign out</button>'
+      : ' &middot; <button type="button" class="m28-link" data-signin>Sign in</button>');
+  }
+
   function formHtml(withStances) {
     return '<form class="m28-form">' +
-      '<div class="m28-as">Posting as <strong>' + esc(myName()) + '</strong>' + (isMember() ? ' \u2713' : ' &middot; <button type="button" class="m28-link" data-signin>Sign in</button>') + '</div>' +
+      '<div class="m28-as">' + postingAs() + '</div>' +
       (withStances ? '<div class="m28-stances">' + STANCES.map(function (s, i) {
         return '<label><input type="radio" name="stance" value="' + s[0] + '"' + (i === 0 ? ' checked' : '') + '> ' + s[1] + '</label>';
       }).join('') + '</div>' : '') +
-      '<textarea class="m28-text" placeholder="Your take..." maxlength="5000" required></textarea>' +
+      '<textarea class="m28-text" aria-label="Your comment" placeholder="Your take..." maxlength="5000" required></textarea>' +
       '<button class="m28-post" type="submit">Post</button></form>';
   }
 
   function wireForm(form, build) {
-    var si = form.querySelector('[data-signin]'); if (si) si.addEventListener('click', signIn);
+    form.addEventListener('click', function (event) {
+      if (event.target.hasAttribute('data-signin')) signIn();
+      if (event.target.hasAttribute('data-signout')) firebase.auth().signOut();
+    });
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var text = form.querySelector('.m28-text').value.trim();
-      if (!text || !me) return;
+      if (!text) return;
+      if (!me) { form.querySelector('.m28-post').textContent = 'Not connected. Try again'; return; }
       var st = form.querySelector('input[name="stance"]:checked');
       var data = build({ text: text, stance: st ? st.value : 'context' });
       var btn = form.querySelector('.m28-post'); btn.disabled = true; btn.textContent = 'Posting...';
@@ -235,7 +263,7 @@
   var NOTIFY_URL = 'https://formsubmit.co/ajax/dkarr@mac.com';
   var POLICY_TITLE = policy.getAttribute('data-title') || document.title;
   function notify(d) {
-    if (/_test$/.test(DOC_KEY)) return;
+    if (preview || !/^(www\.)?montana2028\.com$/.test(location.hostname) || /_test$/.test(DOC_KEY)) return;
     var link = location.origin + location.pathname + '#blab=' + encodeURIComponent(d.id);
     var where = d.anchor && d.anchor.exact
       ? (d.anchor.type === 'blab-text' ? 'Replying to part of a comment: "' : 'On the passage: "') + d.anchor.exact + '"'
@@ -317,7 +345,7 @@
     wireOwn(container);
     container.querySelectorAll('.m28-reply:not(.m28-edit):not(.m28-del)').forEach(function (btn) {
       btn.addEventListener('click', function () {
-        var slot = btn.nextElementSibling;
+        var slot = btn.parentNode.querySelector('.m28-reply-slot');
         if (slot.innerHTML) { slot.innerHTML = ''; return; }
         slot.innerHTML = formHtml(false);
         var parent = btn.getAttribute('data-id');
@@ -332,12 +360,18 @@
   /* ---------- panel ---------- */
   var panel = document.createElement('div');
   panel.className = 'm28-panel';
+  panel.setAttribute('role', 'dialog');
+  panel.setAttribute('aria-label', 'Passage discussion');
+  panel.inert = true;
   panel.innerHTML = '<div class="m28-panel-head"><span>Discussion</span><button type="button" class="m28-close" aria-label="Close">&times;</button></div><div class="m28-panel-body"></div>';
   document.body.appendChild(panel);
   var panelBody = panel.querySelector('.m28-panel-body');
   var openKey = null, pendingAnchor = null;
   panel.querySelector('.m28-close').addEventListener('click', closePanel);
-  function closePanel() { panel.classList.remove('open'); openKey = null; pendingAnchor = null; }
+  function closePanel() { panel.classList.remove('open'); panel.inert = true; openKey = null; pendingAnchor = null; }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && panel.classList.contains('open')) closePanel();
+  });
 
   function openThread(key) {
     openKey = key; pendingAnchor = null;
@@ -350,6 +384,7 @@
     wireReplies(panelBody, list, SECTION, null);
     markCommentText(panelBody, list);
     wireForm(panelBody.querySelector('.m28-new form'), function (f) { return blabDoc(SECTION, f, { anchor: anchor }); });
+    panel.inert = false;
     panel.classList.add('open');
   }
 
@@ -361,6 +396,7 @@
     panelBody.innerHTML = '<blockquote class="m28-quote">“' + esc(anchor.exact) + '”</blockquote>' +
       '<div class="m28-new"><div class="m28-new-label">Be the first to weigh in on this</div>' + formHtml(true) + '</div>';
     wireForm(panelBody.querySelector('form'), function (f) { openKey = anchor.exact; pendingAnchor = null; return blabDoc(SECTION, f, { anchor: anchor }); });
+    panel.inert = false;
     panel.classList.add('open');
     panelBody.querySelector('.m28-text').focus();
   }
@@ -376,6 +412,7 @@
       if (returnKey) openKey = returnKey; else setTimeout(closePanel, 400);
       return blabDoc(parent.sectionId, f, { anchor: anchor, parentId: parent.id });
     });
+    panel.inert = false;
     panel.classList.add('open');
     panelBody.querySelector('.m28-text').focus();
   }
@@ -383,7 +420,7 @@
   /* ---------- selection -> "Blab this" button ---------- */
   var blabBtn = document.createElement('button');
   blabBtn.type = 'button'; blabBtn.className = 'm28-blab-btn';
-  blabBtn.textContent = '💬 Blab on this';
+  blabBtn.textContent = 'Blab on this';
   document.body.appendChild(blabBtn);
   var currentAnchor = null;
   function checkSelection() {
@@ -405,6 +442,15 @@
   function renderGeneral() {
     if (!general) return;
     var list = blabs.filter(function (b) { return b.sectionId === GENERAL; });
+    if (general.hasAttribute('data-previous')) {
+      general.hidden = !list.length;
+      general.innerHTML = list.length ? '<h2>Earlier discussion</h2><div class="m28-thread">' + renderNodes(list, null, 0) + '</div>' : '';
+      if (list.length) {
+        wireReplies(general, list, GENERAL, null);
+        markCommentText(general, list);
+      }
+      return;
+    }
     var draft = general.querySelector('.m28-gen-form .m28-text');
     var keep = draft ? draft.value : '';
     general.innerHTML = '<h2>General discussion</h2>' +
@@ -422,15 +468,28 @@
     blabs = [];
     snap.forEach(function (d) { blabs.push(d.data()); });
     refresh();
-    if (!deepLinked) { deepLinked = true; openFromLink(); }
-  });
+    if (!deepLinked && !(snap.metadata && snap.metadata.fromCache && !blabs.length)) {
+      deepLinked = true;
+      openFromLink();
+    }
+  }, unavailable);
 
   /* Email links land on page.html#blab=<id>: open that blab and flash it */
   var deepLinked = false;
   function openFromLink() {
     var m = /[#&]blab=([^&]+)/.exec(location.hash);
     if (!m) return;
-    var b = byId(decodeURIComponent(m[1]));
+    var id;
+    try { id = decodeURIComponent(m[1]); } catch (e) { return; }
+    var b = byId(id);
+    // Education used to live at /. Preserve its old email links.
+    if (!b && DOC_KEY === 'montana2028_home' && !preview && /^m28[a-z0-9]+$/.test(id)) {
+      db.collection('blabs').doc(id).get().then(function (doc) {
+        if (doc.exists && doc.data().docKey === 'montana2028_education' && location.hash === m[0]) {
+          location.replace('education.html#blab=' + encodeURIComponent(id));
+        }
+      }).catch(function () {});
+    }
     if (!b) return;
     var root = b, guard = 0;
     while (root.parentId && byId(root.parentId) && guard++ < 50) root = byId(root.parentId);

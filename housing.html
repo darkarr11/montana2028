@@ -13,21 +13,33 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=20261119">
-<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<link rel="stylesheet" href="style.css?v=20261220b">
+<script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script defer src="blab.js?v=20261217"></script>
+<script defer src="comments.js?v=20261119"></script>
 </head>
 <body>
-<header><div class="wrap"><a href="/">MONTANA 2028</a><nav aria-label="Issues"><a href="/">Education</a></nav></div></header>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">MONTANA 2028</a>
+    <nav aria-label="Main">
+      <a href="index.html#issues">All issues</a>
+      <a href="housing.html" aria-current="page">Housing</a>
+      <a class="how-link" href="index.html#how">How it works</a>
+    </nav>
+  </div>
+</header>
 
 <div class="banner">
   <img src="banner.jpg" alt="Montana 2028">
   <p class="banner-tagline">Government exists to protect your freedom, not to manage your life.</p>
 </div>
 
-<main class="wrap"><article>
+<main class="wrap"><article id="policy" data-doc="montana2028_housing" data-title="Housing">
 <h1>The Goal</h1>
+<div class="bt-guide"><span>Highlight a passage to comment.</span> <a href="https://blabbertree.com/">powered by <strong>blabbertree</strong></a></div>
 <p class="headline">A Montana family ought to be able to buy its first home in the town where it works.</p>
 <p>By February 2029, the goal is for more families to have a real shot at that first home. That means being able to save a down payment while paying rent, then finding a home they can afford when they're ready.</p>
 <h2>What would change?</h2>
@@ -38,16 +50,15 @@
 </article>
 <section id="how">
 <h2>How This Works</h2>
-<p class="tag">This isn't my platform. It's ours.</p>
-<p>I post a policy here and on Facebook. You ask questions, push back, and poke holes in it. Every question gets answered, in public. The policy changes when you're right.</p>
-<p>There are no big rallies, no fundraising emails, and no consultants. We build this in public.</p>
+<p class="tag">You have a say in every proposal.</p>
+<p>Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.</p>
+<p>There are no big rallies, no fundraising emails and no consultants. Montanans build the platform in public.</p>
+<p><a href="index.html#budget">How outside income and AI can help pay down public debt</a></p>
 </section>
 <section id="policy-comments" data-doc="montana2028_housing" data-title="Housing"></section>
 </main>
 <footer><div class="wrap">Montana 2028</div></footer>
-<script src="comments.js?v=20261119"></script>
 <script data-goatcounter="https://montana2028.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
-
