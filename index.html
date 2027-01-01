@@ -17,7 +17,7 @@
 <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261231f">
-<link rel="stylesheet" href="montana.css?v=20270101d">
+<link rel="stylesheet" href="montana.css?v=20270101f">
 <script defer src="navigation.js?v=20270101a"></script>
 <script defer src="ai-tip.js?v=20270101d"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
@@ -54,6 +54,7 @@
         <p class="kicker">First priority · Property tax</p>
         <h1 id="headline">You paid for the house. <span>The county still sends a bill.</span></h1>
         <p class="summary-copy">Montana 2028 starts there. End property taxes for Montanans. The home, the farm, the ranch, the shop. Then end state income tax for Montanans. The replacement is voluntary. Keep what you have, buy used or stick to essentials, and you can pay zero in Flux Tax.</p>
+        <p id="starting-point"><strong>This is a starting point.</strong> Montana 2028 is a living proposal. It may never be 100% finished. <a href="#questions">Questions and criticism are welcome.</a></p>
         <p id="bill-intro"><strong>Would you pay more or less?</strong> Plug your taxes and spending into the Flux Tax calculator to see the yearly difference and where you’d break even.</p>
         <div class="actions">
           <a href="#numbers" class="action" aria-describedby="bill-intro">Run your bill</a>
@@ -160,17 +161,38 @@
           <div>
             <p>Replacing every dollar of individual income and property taxes takes about $5.01 billion a year in the fiscal 2027 estimate. That includes what schools and local governments already receive. The example gives no credit yet for taxes Montana could keep collecting from nonresidents.</p>
             <p>Resource charges and the AI example bring the gap to $4.88 billion. Put the $71.5 million tied to oil and coal exports toward debt and the gap is $4.95 billion.</p>
-            <p>Divide that by $21.85 billion in estimated taxable sales and the example rate is <strong>22.65%</strong>. Find $500 million in annual savings and it falls to 20.36%. If taxable purchases fall 10% instead, it rises to 25.17%.</p>
+            <p>Divide that by $21.85 billion in estimated taxable sales and the example rate is <strong>22.65%</strong>. What if Montana found another $500 million in annual savings? It would fall to 20.36%. If taxable purchases fell 10% instead, it would rise to 25.17%.</p>
             <p>At that original spending level, every $219 million in new income or verified savings available for tax relief cuts roughly one point off the rate.</p>
           </div>
           <div>
-            <p><strong>22.65% is a starting example.</strong> Corporate tax relief could raise that figure. Keeping some nonresident tax revenue and counting additional taxable business purchases could bring it down. The statewide totals are still open.</p>
+            <p><strong>Montana 2028 hasn’t picked a rate.</strong> Corporate tax relief could raise that figure. Keeping some nonresident tax revenue and counting additional taxable business purchases could bring it down. The statewide totals are still open.</p>
             <p>Montana’s <a href="https://mca.legmt.gov/bills/mca/title_0000/article_0080/part_0010/section_0160/0000-0080-0010-0160.html">Constitution</a> caps a general statewide sales or use tax at 4%. At that rate, the same purchases raise about $874 million, leaving $4.08 billion unfunded in the example.</p>
             <p>Going above that cap would take a constitutional change approved by voters. Montanans get the final say. No Flux Tax rate has been adopted.</p>
             <a href="flux-tax.html#calculator" class="detail">Change the statewide numbers and check the sources</a>
           </div>
         </div>
       </aside>
+      <div id="questions">
+        <h3>What if you like the goal and hate the math?</h3>
+        <p>Say so. Montanans will find ways to save money that nobody has thought of yet. Some will uncover fraud. That’s why <a href="bounty-hunters.html#local">Bounty Hunters</a> is part of the plan. Others will spot costs this proposal missed. <strong>The numbers have to change either way.</strong></p>
+        <details>
+          <summary>Why put this out before it’s finished?</summary>
+          <p>Because the person who knows exactly where a county wastes money might be driving its snowplow. That person deserves a say now. And if the next good idea comes five years from now, why stop listening?</p>
+        </details>
+        <details>
+          <summary>Where did that $500 million come from?</summary>
+          <p>It’s a way to test what a big cut in spending would do to the rate. That money hasn’t been found. The 22.65% example starts with <strong>$0 in other annual savings</strong>. It includes a separate estimate for the AI pilot. You can switch that off in the <a href="flux-tax.html#calculator">statewide calculator</a>.</p>
+        </details>
+        <details>
+          <summary>What happens when a Montanan uncovers fraud?</summary>
+          <p>Under the proposal, <a href="bounty-hunters.html#oversight">independent reviewers would check the evidence</a>. Someone who helps prove fraud and recover public money could earn a share of what comes back.</p>
+          <p>Getting last year’s duplicate payment back helps once. Stopping the same overpayment every year could lower Flux Tax as long as those savings hold up after expenses and rewards.</p>
+        </details>
+        <details>
+          <summary>What if I see a problem but don’t know how to fix it?</summary>
+          <p>Ask the question anyway. “Did you count that money twice?” is enough. Highlight the passage and choose <strong>Blab on this</strong>. If the same dollar shows up twice, the proposal needs to show the correction and what it does to the rate. <a href="#how">How to join the discussion</a>.</p>
+        </details>
+      </div>
     </div>
   </section>
   <section id="numbers">
@@ -197,7 +219,7 @@
           <label for="rate">Flux Tax rate
             <span class="field"><input id="rate" inputmode="decimal" value="22.65" autocomplete="off"><span aria-hidden="true">%</span></span>
           </label>
-          <p id="rate-info">22.65% is the two-tax example. <a href="flux-tax.html#calculator">Try other assumptions in the statewide calculator.</a></p>
+          <p id="rate-info">22.65% is one example. No rate has been chosen. <a href="flux-tax.html#calculator">Try other assumptions in the statewide calculator.</a></p>
           <button type="button" id="restore">Reset example</button>
         </div>
         <noscript>The figures below are an example. Enable JavaScript to change the numbers.</noscript>
@@ -284,7 +306,7 @@
           <a class="detail" href="education.html">The school proposal</a>
         </article>
         <article>
-          <h3>Bounty hunters</h3>
+          <h3>Bounty Hunters</h3>
           <p>A road grader billed to two counties deserves a closer look. Reward people who prove fraud out of money actually recovered. End the duplicate payments. Only the checks that stop going out year after year count as recurring savings.</p>
           <a class="detail" href="bounty-hunters.html">How a recovery works</a>
         </article>
@@ -367,7 +389,7 @@
       <div id="how">
         <h3>Question everything. Including this platform.</h3>
         <p>Everyone is welcome to comment. Highlight a passage and choose <strong>Blab on this</strong>. After posting, choose <strong>Blab another passage</strong> and highlight the next one. Select a highlighted passage to read the discussion.</p>
-        <p>Have an idea for the whole proposal? Leave it on the <a href="property-tax.html#policy-comments">Property Tax</a> or <a href="flux-tax.html#policy-comments">Flux Tax</a> page. If there’s a better way, lay it out.</p>
+        <p>Know a better way to do the job? Tell Montanans what it costs now, what you’d change and what it could save. Leave a question or criticism on the <a href="property-tax.html#policy-comments">Property Tax</a>, <a href="flux-tax.html#policy-comments">Flux Tax</a> or <a href="bounty-hunters.html#policy-comments">Bounty Hunters</a> page. Keep names, accusations and private records out of public comments.</p>
       </div>
     </div>
   </section>

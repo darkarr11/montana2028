@@ -8,6 +8,8 @@ First priority · Property tax
 
 Montana 2028 starts there. End property taxes for Montanans. The home, the farm, the ranch, the shop. Then end state income tax for Montanans. The replacement is voluntary. Keep what you have, buy used or stick to essentials, and you can pay zero in Flux Tax.
 
+**This is a starting point.** Montana 2028 is a living proposal. It may never be 100% finished. [Questions and criticism are welcome.](https://montana2028.com/#questions)
+
 **Would you pay more or less?** Plug your taxes and spending into the Flux Tax calculator to see the yearly difference and where you’d break even.
 
 Notice of property tax
@@ -104,17 +106,39 @@ Replacing every dollar of individual income and property taxes takes about $5.01
 
 Resource charges and the AI example bring the gap to $4.88 billion. Put the $71.5 million tied to oil and coal exports toward debt and the gap is $4.95 billion.
 
-Divide that by $21.85 billion in estimated taxable sales and the example rate is **22.65%**. Find $500 million in annual savings and it falls to 20.36%. If taxable purchases fall 10% instead, it rises to 25.17%.
+Divide that by $21.85 billion in estimated taxable sales and the example rate is **22.65%**. What if Montana found another $500 million in annual savings? It would fall to 20.36%. If taxable purchases fell 10% instead, it would rise to 25.17%.
 
 At that original spending level, every $219 million in new income or verified savings available for tax relief cuts roughly one point off the rate.
 
-**22.65% is a starting example.** Corporate tax relief could raise that figure. Keeping some nonresident tax revenue and counting additional taxable business purchases could bring it down. The statewide totals are still open.
+**Montana 2028 hasn’t picked a rate.** Corporate tax relief could raise that figure. Keeping some nonresident tax revenue and counting additional taxable business purchases could bring it down. The statewide totals are still open.
 
 Montana’s [Constitution](https://mca.legmt.gov/bills/mca/title_0000/article_0080/part_0010/section_0160/0000-0080-0010-0160.html) caps a general statewide sales or use tax at 4%. At that rate, the same purchases raise about $874 million, leaving $4.08 billion unfunded in the example.
 
 Going above that cap would take a constitutional change approved by voters. Montanans get the final say. No Flux Tax rate has been adopted.
 
 [Change the statewide numbers and check the sources](https://montana2028.com/flux-tax.html#calculator)
+
+### What if you like the goal and hate the math?
+
+Say so. Montanans will find ways to save money that nobody has thought of yet. Some will uncover fraud. That’s why [Bounty Hunters](https://montana2028.com/bounty-hunters.html#local) is part of the plan. Others will spot costs this proposal missed. **The numbers have to change either way.**
+
+### Why put this out before it’s finished?
+
+Because the person who knows exactly where a county wastes money might be driving its snowplow. That person deserves a say now. And if the next good idea comes five years from now, why stop listening?
+
+### Where did that $500 million come from?
+
+It’s a way to test what a big cut in spending would do to the rate. That money hasn’t been found. The 22.65% example starts with **$0 in other annual savings**. It includes a separate estimate for the AI pilot. You can switch that off in the [statewide calculator](https://montana2028.com/flux-tax.html#calculator).
+
+### What happens when a Montanan uncovers fraud?
+
+Under the proposal, [independent reviewers would check the evidence](https://montana2028.com/bounty-hunters.html#oversight). Someone who helps prove fraud and recover public money could earn a share of what comes back.
+
+Getting last year’s duplicate payment back helps once. Stopping the same overpayment every year could lower Flux Tax as long as those savings hold up after expenses and rewards.
+
+### What if I see a problem but don’t know how to fix it?
+
+Ask the question anyway. “Did you count that money twice?” is enough. Highlight the passage and choose **Blab on this**. If the same dollar shows up twice, the proposal needs to show the correction and what it does to the rate. [How to join the discussion](https://montana2028.com/#how).
 
 Your numbers
 
@@ -130,7 +154,7 @@ New taxable purchases for the year — $6,000. Leave out essentials and used goo
 
 Flux Tax rate — 22.65%.
 
-22.65% is the two-tax example. [Try other assumptions in the statewide calculator.](https://montana2028.com/flux-tax.html#calculator)
+22.65% is one example. No rate has been chosen. [Try other assumptions in the statewide calculator.](https://montana2028.com/flux-tax.html#calculator)
 
 ### Today
 
@@ -206,7 +230,7 @@ Every Montana student gets the same base funding in an account the parent direct
 
 [The school proposal](https://montana2028.com/education.html)
 
-### Bounty hunters
+### Bounty Hunters
 
 A road grader billed to two counties deserves a closer look. Reward people who prove fraud out of money actually recovered. End the duplicate payments. Only the checks that stop going out year after year count as recurring savings.
 
@@ -487,14 +511,16 @@ For fiscal 2027, replacing the [individual income tax](https://static.legmt.gov/
 
 After the proposed resource charges and the estimated AI savings below, the consumption tax would have to raise **$4.88 billion**. Put the $71.5 million tied to oil and coal exports toward debt instead, and the tax has to raise **$4.95 billion**. The calculator starts with that choice.
 
-**22.65% is the estimate for those two taxes alone.** It assumes people keep buying the same amount. Find $500 million in annual savings and the estimate falls to **20.36%**. If taxable spending drops 10% without any extra savings, the estimate rises to **25.17%**.
+**22.65% is one estimate for replacing those two taxes.** It assumes people keep buying the same amount. If taxable spending drops 10% without any extra savings, the estimate rises to **25.17%**.
+
+**What if Montanans find another $500 million a year in savings?** At the original spending level, the estimate falls to **20.36%**. That’s a scenario you can test. The starting calculation assumes $0 in additional annual savings.
 
 The full replacement example assumes Montana gives up all individual income and property tax revenue, including what nonresidents pay. The [nonresident proposal](https://montana2028.com/paying-down-debt.html#nonresidents) would reduce the amount to replace. The rules, legal changes and dollars are still open. Two more figures affect the rate.
 
 - **Corporate income tax.** Montana [projects $319.7 million](https://static.legmt.gov/Divisions/LFD/Revenue/Volume-2/2029-Biennium/Vol2-Revenue-Estimate-as-Adopted-29Bi.pdf#page=11) for fiscal 2027. If every dollar had to be replaced, the estimate would rise to 24.12% at the original spending level. The actual share depends on which companies qualify.
 - **Business purchases.** Count eligible purchases for a company’s own use once. Any sales beyond the household and visitor estimate spread the cost over more purchases, bringing the rate down.
 
-The calculator lets you test both. Montana2028 has yet to set a starting rate.
+The calculator lets you test both. Montana 2028 has yet to set a starting rate. [What if you disagree with the numbers?](https://montana2028.com/index.html#questions)
 
 Once public services and reserves are funded, a surplus could support a dividend for Montanans. The break-even estimates above leave no money for a dividend.
 
@@ -524,7 +550,9 @@ What if a Montana business found the same fraud in six states? [Bounty Hunters c
 
 ## What would bring the rate down?
 
-Start with the cost of replacing both taxes in full. This comparison assumes no retained nonresident revenue. Try corporate tax relief, business purchases, savings, outside earnings or a drop in spending.
+**This is a starting point.** The example replaces both taxes in full and assumes no retained nonresident revenue. Change the assumptions and see what happens to the rate.
+
+“Other annual savings” starts at $0. Try a savings idea of your own. The [AI pilot estimate](https://montana2028.com/flux-tax.html#oversight) is separate. To leave it out, open “Public earnings, debt and AI savings” and choose “No pilot or savings.”
 
 At 4%, the two-tax estimate collects $874 million toward a $4.95 billion need before corporate relief or extra business purchases. The workbook below also works without browser scripts.
 
@@ -918,6 +946,16 @@ Somebody who runs a grader for a living might catch that before anybody in Helen
 **Montana2028 calls them Bounty Hunters.** An individual could bring in evidence. A Montana business could put together a team and make a living finding fraud nationwide.
 
 Every level of government is fair game. School districts, courts, county offices, state agencies, federal programs and the contractors they pay.
+
+## What if nobody stole a dime?
+
+Say two counties each lease a grader that sits idle most of the year. The operator thinks one machine could handle both routes. Compare the leases, fuel, travel time and what happens when both counties need it on the same day. If sharing still saves money, put that idea on the table. Nobody has to commit a crime for Montanans to find a better deal.
+
+Now take those 32 hours on one grader. Was it a typo? Did somebody send the same bill twice? Did somebody do it on purpose? Under the **Bounty Hunters proposal**, independent reviewers would [check the records](https://montana2028.com/bounty-hunters.html#oversight). Proving fraud and getting public money back could earn a [share of the recovery](https://montana2028.com/bounty-hunters.html#reward).
+
+The next savings idea could come from the person in the cab. Work out what Montana would save each year after expenses. That’s the number to try in the [Flux Tax calculator](https://montana2028.com/flux-tax.html#calculator).
+
+**These comments are public.** Discuss ways to cut waste or improve the proposal here. Keep names, accusations and private records out of the discussion.
 
 ## What if the fraud happens in another state?
 

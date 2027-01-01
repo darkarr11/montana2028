@@ -105,7 +105,7 @@ async function navigation(page) {
   await page.goto(home);
   const order = await page.evaluate(ids => [...document.querySelectorAll('[id]')].map(n => n.id).filter(id => ids.includes(id)), story);
   assert.deepEqual(order, story, 'Homepage reading order');
-  for (const id of [...story, 'issues', 'how']) {
+  for (const id of [...story, 'issues', 'how', 'questions']) {
     const selector = 'a[href$="#' + id + '"]';
     const menu = page.locator('header :is(button[aria-expanded=false],details:not([open]) > summary):visible').first();
     if (await page.locator('header ' + selector).count() || story.includes(id)) {
@@ -118,7 +118,7 @@ async function navigation(page) {
         await page.goto(home + '#' + id);
       }
     } else {
-      // The article pages can be the only callers of these two anchors.
+      // Some anchors are only linked from the articles.
       const anchor = page.locator(selector + ':visible').first();
       if (await anchor.isVisible()) await anchor.click();
       else await page.goto(home + '#' + id);
@@ -130,6 +130,15 @@ async function navigation(page) {
       const rect = target.getBoundingClientRect();
       return rect.top >= -2 && rect.top < innerHeight && rect.bottom >= 0;
     }, id);
+    if (id === 'questions') {
+      const answers = page.locator('#questions details');
+      assert(await answers.count() > 0, 'Questions should include answers');
+      for (const answer of await answers.all()) {
+        await answer.locator('summary').click();
+        assert(await answer.locator('p').first().isVisible(), 'Question should expand');
+        assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'Answer overflows');
+      }
+    }
     if (id === 'numbers') {
       const field = page.locator('input#property-tax');
       await page.waitForFunction(() => {
@@ -190,7 +199,12 @@ async function numbers(page) {
   const rate = page.locator('#needed-rate');
   assert.equal(await rate.textContent(), '22.65%', 'State base rate');
   assert.equal(await page.locator('#to-debt').textContent(), '$71.5 million');
+  assert.equal(await page.locator('#other-savings').textContent(), '$0', 'No assumed additional savings');
   await page.locator('details:has(#debt) > summary').click();
+  await page.locator('#prevention').selectOption('off');
+  assert.equal(await page.locator('#ai-net').textContent(), '$0', 'Pilot excluded');
+  await page.locator('#prevention').selectOption('10');
+  assert.notEqual(await page.locator('#ai-net').textContent(), '$0', 'Separate pilot estimate');
   await page.locator('#debt').fill('0');
   assert.equal(await rate.textContent(), '22.33%', 'Export share used for services');
   assert.equal(await page.locator('#to-debt').textContent(), '$0');

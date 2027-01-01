@@ -119,6 +119,8 @@ button, summary { cursor: pointer; }
 .story h1 { text-wrap: balance; font-size: clamp(3.25rem,6.25vw,4.5rem); line-height: 1; letter-spacing: -.025em; margin-top: 1rem; }
 .story h1 span { display: block; margin-top: .5rem; }
 .opening .summary-copy { margin-top: 1.5rem; max-width: 36rem; }
+#starting-point { max-width: 36rem; border-left: 3px solid var(--rust); padding-left: .85rem; margin-top: 1.25rem; }
+#starting-point strong { color: var(--pine); }
 .opening #bill-intro { margin-top: 1.25rem; max-width: 36rem; }
 .actions { margin-top: 1rem; gap: .75rem; align-items: stretch; }
 .actions .action { min-height: 3rem; padding-inline: 1.25rem; font-size: 1rem; }
@@ -161,6 +163,13 @@ button, summary { cursor: pointer; }
 .columns p + p { margin-top: 0; }
 .columns div p + p { margin-top: .75rem; }
 .price .columns > div + div { border-left: 1px solid #ffffff42; padding-left: 2rem; }
+#questions { max-width: 46rem; margin-top: 2.5rem; }
+#questions > p { margin-block: .65rem 1.25rem; font-size: 1.125rem; }
+#questions details { border-top: 1px solid var(--line); }
+#questions details:last-child { border-bottom: 1px solid var(--line); }
+#questions summary { color: var(--pine); font-weight: 700; padding-block: .85rem; }
+#questions summary:hover { text-decoration: underline; }
+#questions details p:last-child { margin-bottom: 1.25rem; }
 #household { margin-top: 2rem; padding: 2rem; border: 1px solid var(--line); }
 @media (min-width: 48rem) {
   .fields { grid-template-columns: repeat(3,minmax(0,1fr)); }

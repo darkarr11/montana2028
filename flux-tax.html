@@ -83,13 +83,14 @@
 <h2>How high would it start?</h2>
 <p>For fiscal 2027, replacing the <a href="https://static.legmt.gov/Divisions/LFD/Revenue/Volume-2/2029-Biennium/Vol2-Revenue-Estimate-as-Adopted-29Bi.pdf#page=11">individual income tax</a> and <a href="https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=240">property taxes statewide</a> takes about <strong>$5.01 billion a year</strong>. That includes money schools and local governments rely on.</p>
 <p>After the proposed resource charges and the estimated AI savings below, the consumption tax would have to raise <strong>$4.88 billion</strong>. Put the $71.5 million tied to oil and coal exports toward debt instead, and the tax has to raise <strong>$4.95 billion</strong>. The calculator starts with that choice.</p>
-<p><strong>22.65% is the estimate for those two taxes alone.</strong> It assumes people keep buying the same amount. Find $500 million in annual savings and the estimate falls to <strong>20.36%</strong>. If taxable spending drops 10% without any extra savings, the estimate rises to <strong>25.17%</strong>.</p>
+<p><strong>22.65% is one estimate for replacing those two taxes.</strong> It assumes people keep buying the same amount. If taxable spending drops 10% without any extra savings, the estimate rises to <strong>25.17%</strong>.</p>
+<p><strong>What if Montanans find another $500 million a year in savings?</strong> At the original spending level, the estimate falls to <strong>20.36%</strong>. That’s a scenario you can test. The starting calculation assumes $0 in additional annual savings.</p>
 <p>The full replacement example assumes Montana gives up all individual income and property tax revenue, including what nonresidents pay. The <a href="paying-down-debt.html#nonresidents">nonresident proposal</a> would reduce the amount to replace. The rules, legal changes and dollars are still open. Two more figures affect the rate.</p>
 <ul>
   <li><strong>Corporate income tax.</strong> Montana <a href="https://static.legmt.gov/Divisions/LFD/Revenue/Volume-2/2029-Biennium/Vol2-Revenue-Estimate-as-Adopted-29Bi.pdf#page=11">projects $319.7 million</a> for fiscal 2027. If every dollar had to be replaced, the estimate would rise to 24.12% at the original spending level. The actual share depends on which companies qualify.</li>
   <li><strong>Business purchases.</strong> Count eligible purchases for a company’s own use once. Any sales beyond the household and visitor estimate spread the cost over more purchases, bringing the rate down.</li>
 </ul>
-<p>The calculator lets you test both. Montana2028 has yet to set a starting rate.</p>
+<p>The calculator lets you test both. Montana 2028 has yet to set a starting rate. <a href="index.html#questions">What if you disagree with the numbers?</a></p>
 <p>Once public services and reserves are funded, a surplus could support a dividend for Montanans. The break-even estimates above leave no money for a dividend.</p>
 <p>Montana's <a href="https://mca.legmt.gov/bills/mca/title_0000/article_0080/part_0010/section_0160/0000-0080-0010-0160.html">constitution</a> limits a general statewide sales or use tax to 4%. If that limit applies to Flux Tax, a higher rate would require <a href="https://archive.legmt.gov/content/Committees/Interim/2025-2026/RIC/Meetings/November_12_13_2025/Constitutional-Limit-on-Sales-Tax-FINAL.pdf#page=2">voters to approve a constitutional amendment</a>. At 4%, the original purchases would bring in around $874 million, leaving <strong>$4.08 billion unfunded</strong>.</p>
 <p>For comparison, the <a href="https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=235">levy on class 4.1 primary residences</a> alone is about $594 million. A 2.72% rate could cover that amount on the original sales estimate. This narrower option keeps income tax and other property taxes, including separately classified agricultural homes and rentals. It assumes a way to send replacement funds back to each affected community.</p>
@@ -109,7 +110,8 @@
 
 <section id="calculator" aria-labelledby="calc-heading">
   <h2 id="calc-heading">What would bring the rate down?</h2>
-  <p>Start with the cost of replacing both taxes in full. This comparison assumes no retained nonresident revenue. Try corporate tax relief, business purchases, savings, outside earnings or a drop in spending.</p>
+  <p><strong>This is a starting point.</strong> The example replaces both taxes in full and assumes no retained nonresident revenue. Change the assumptions and see what happens to the rate.</p>
+  <p>“Other annual savings” starts at $0. Try a savings idea of your own. The <a href="#oversight">AI pilot estimate</a> is separate. To leave it out, open “Public earnings, debt and AI savings” and choose “No pilot or savings.”</p>
   <form id="budget-controls" hidden>
     <fieldset>
       <legend>Which taxes should the example replace?</legend>
@@ -137,8 +139,9 @@
       <input type="range" min="0" max="10000" step="10" value="0" id="business-sales" aria-describedby="business-note">
       <div class="budget-limits" id="business-note">Enter new sales after collection costs, before any drop in spending. Exclude resale inventory and purchases already counted.</div>
       <label class="budget-slider" for="savings">Other annual savings <output id="savings-label" for="savings"></output></label>
-      <input type="range" min="0" max="1000" step="1" value="0" id="savings">
+      <input type="range" min="0" max="1000" step="1" value="0" id="savings" aria-describedby="savings-note">
       <div class="budget-limits" aria-hidden="true"><span>$0</span><span>$1 billion</span></div>
+      <p class="budget-limits" id="savings-note">Count only savings that repeat each year after costs. Leave out one-time recoveries, the AI estimate and anything already counted.</p>
       <details class="budget-method">
       <summary>Public earnings, debt and AI savings</summary>
       <label class="budget-check"><input type="checkbox" id="royalties" checked> Include proposed resource charges</label>
@@ -202,12 +205,12 @@
     <p>The AI test treats 90% of the state's fiscal 2025 general fund Medicaid spending as claims. It applies Montana's historical 2.5% monetary loss estimate and tests additional prevention beyond current controls. The comparison excludes new land management costs, assumes no net change in tax administration costs and counts no speculative staff time savings.</p>
   </details>
   <p><a href="Montana2028-Resource-Revenue.xlsx" download>Download the state budget, household calculator and sources (Excel)</a></p>
-  <div class="ask"><strong>What would you change to bring the rate down?</strong> Where could Montana earn more or spend less? Share your idea and what you think it could be worth each year.</div>
+  <div class="ask"><strong>What did this estimate miss?</strong> A way to save money? A cost that would drive the rate up? <a href="#policy-comments">Ask a question or challenge a number.</a> If you have a source, include it.</div>
 </section>
 <section id="policy-comments" data-doc="montana2028_flux_tax" data-title="Flux Tax"></section>
 <section id="how">
 <h2>How This Works</h2>
-<p class="tag">You have a say in every proposal.</p>
+<p class="tag">Montana 2028 is a living proposal. You have a say in it.</p>
 <p>Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.</p>
 <p>There are no big rallies, no fundraising emails and no consultants. Montanans build the platform in public.</p>
 <p><a href="paying-down-debt.html">Someone Else Pays · How outside money can lower Flux Tax and pay down debt</a></p>
