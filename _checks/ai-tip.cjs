@@ -47,7 +47,14 @@ async function check(browser, width) {
   assert.deepEqual(await page.evaluate(() => window.writes), []);
   await copy.click();
   const [text] = await page.evaluate(() => window.writes);
-  assert.match(text, /https:\/\/montana2028\.com\/(?=\s|$)/);
+  assert.match(text, /^Read the full Montana 2028 plan at https:\/\/montana2028\.com\/montana2028\.md\./);
+  const markdownLink = tip.getByRole('link', { name: 'Full plan (.md)' });
+  assert.equal(await markdownLink.getAttribute('href'), 'montana2028.md');
+  const markdown = fs.readFileSync(path.join(root, 'montana2028.md'), 'utf8');
+  assert.match(markdown, /^<!-- proposal: overview -->\r?\n# Montana 2028/);
+  for (const section of ['cost-of-living', 'law-and-order', 'paying-for-montana']) {
+    assert(markdown.includes('<!-- proposal: ' + section + ' -->'));
+  }
   assert.doesNotMatch(text, /mt-site\.test|private-ref|43\.21|#numbers|9,?123,?456,?789/);
   await page.locator('#ai-dismiss').click();
   assert(await tip.isHidden());
@@ -61,11 +68,13 @@ async function check(browser, width) {
   await manual.waitFor({ state: 'visible' });
   const fallback = await manual.inputValue();
   assert(fallback.includes('https://montana2028.com/housing.html'));
+  assert(fallback.includes('https://montana2028.com/montana2028.md'));
   assert.doesNotMatch(fallback, /mt-site\.test|private-ref|#new-construction/);
   assert.deepEqual(await page.evaluate(() => window.writes), []);
   assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
-  await tip.locator('a[href="ai/"]').click();
+  await page.locator('footer a[href="ai/"]').click();
   await page.waitForURL(origin + '/ai/');
+  assert.equal(await page.getByRole('link', { name: 'Download Markdown' }).getAttribute('download'), '');
   for (const href of await page.locator('a[href]').evaluateAll(links => links.map(a => a.href))) {
     const url = new URL(href);
     if (url.origin !== origin) continue;

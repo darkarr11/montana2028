@@ -5,7 +5,7 @@
 ## Platform
 
 - [Overview](https://montana2028.com/)
-- [All proposals in one Markdown file](https://montana2028.com/llms-full.txt)
+- [All proposals in one Markdown file](https://montana2028.com/montana2028.md)
 
 ## Proposals
 
@@ -22,6 +22,9 @@
 - [Citizen Judges](https://montana2028.com/citizen-judges.html): How could AI help a citizen judge while Montana simplifies its laws?
 - [Lawyers as Judges](https://montana2028.com/lawyers-on-the-bench.html): Montana2028 would bar attorneys from serving as judges.
 - [Replacing Judges](https://montana2028.com/replacing-judges.html): When should voters be able to remove a judge before the term ends?
+- [Cost of Living](https://montana2028.com/cost-of-living.html): Explore Montana2028 proposals for Property Tax, Housing, Education and Platform Voting, and how they could affect a family’s budget.
+- [Law & Order](https://montana2028.com/law-and-order.html): Explore Montana2028 proposals for citizen judges, who can serve on the bench, when voters can replace a judge and who should own Montana land.
+- [Paying for Montana](https://montana2028.com/paying-for-montana.html): Explore Flux Tax, public lands, power and computing, Bounty Hunters and ways to bring in outside money and pay down public debt.
 
 ## Tools and sources
 

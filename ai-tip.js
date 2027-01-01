@@ -1,17 +1,17 @@
 (() => {
   'use strict';
   const page = document.querySelector('meta[property="og:url"]').content;
+  const plan = 'montana2028.md';
   const key = 'montana2028.aiTipDismissed';
   const tip = document.createElement('aside');
   tip.id = 'ai-tip';
   tip.setAttribute('aria-label', 'Ask your AI');
   tip.innerHTML = `
     <div class="page-width">
-      <p><strong>There’s a lot of information here.</strong> Try sharing this page with your AI.
-        The site is built to help it answer your questions and point you to the sources.</p>
+      <p>Give your AI the full Montana 2028 plan.</p>
       <div class="ai-actions">
+        <a href="montana2028.md">Full plan (.md)</a>
         <button type="button" id="ai-copy">Copy AI prompt</button>
-        <a href="ai/">AI tools &amp; MCP</a>
       </div>
       <button type="button" id="ai-dismiss" aria-label="Dismiss AI tip">×</button>
       <p id="ai-status" role="status"></p>
@@ -23,15 +23,17 @@
   const copy = tip.querySelector('#ai-copy');
   const status = tip.querySelector('#ai-status');
   const prompt = tip.querySelector('#ai-prompt');
-  // Only share the public page URL. A visitor's inputs, search and selection stay local.
-  prompt.value = `Read ${page} and use the Montana 2028 proposal index at https://montana2028.com/llms.txt for related topics. Explain the answer in plain English and link to the relevant passages. Distinguish proposals from current law and estimates from actual results. Flag open questions. If you can't open the page, ask me to paste it.\n\nMy question is `;
+  // Use public URLs only. A visitor's inputs, search and selection stay local.
+  const pageFocus = new URL(page).pathname === '/' ? '' : ` Pay particular attention to ${page}.`;
+  const planUrl = new URL(plan, page).href;
+  prompt.value = `Read the full Montana 2028 plan at ${planUrl}. Tell me what works, what you would challenge, and why. Cite the original pages.${pageFocus}`;
   copy.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(prompt.value);
       prompt.hidden = true;
-      status.textContent = 'Copied. Paste into your AI and add your question.';
+      status.textContent = 'Copied. Paste into your AI.';
     } catch {
-      status.textContent = 'Copy the text below, paste it into your AI and add your question.';
+      status.textContent = 'Copy the text below and paste it into your AI.';
       prompt.hidden = false;
       prompt.focus();
       prompt.select();

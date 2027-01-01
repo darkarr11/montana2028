@@ -1285,3 +1285,48 @@ The [Judicial Standards Commission](https://mca.legmt.gov/bills/2025/mca/title_0
 Two district judges, one attorney and two citizens who are neither judges nor attorneys sit on that commission. Should ordinary citizens hold a majority? Changing that mix would take a constitutional amendment.
 
 What if a clerk uncovers a payment to fix a case? The [Bounty Hunters proposal](https://montana2028.com/bounty-hunters.html#oversight) would give citizens a way to bring evidence to independent reviewers outside the office involved.
+
+<!-- proposal: cost-of-living -->
+# Cost of Living
+Source: https://montana2028.com/cost-of-living.html
+
+- [Property Tax →](https://montana2028.com/property-tax.html)
+- [Housing →](https://montana2028.com/housing.html)
+- [Education →](https://montana2028.com/education.html)
+- [Platform Voting →](https://montana2028.com/platform-voting.html)
+
+## Other proposals that affect this section
+
+- [Flux Tax](https://montana2028.com/flux-tax.html) A family could keep more of each paycheck and pay more at the checkout counter. Which change would make the bigger difference at home?
+- [Bounty Hunters](https://montana2028.com/bounty-hunters.html#connections) Stopping a county from paying twice for the same work could ease pressure on local property taxes.
+
+<!-- proposal: law-and-order -->
+# Law & Order
+Source: https://montana2028.com/law-and-order.html
+
+- [Citizen Judges →](https://montana2028.com/citizen-judges.html)
+- [Lawyers as Judges →](https://montana2028.com/lawyers-on-the-bench.html)
+- [Replacing Judges →](https://montana2028.com/replacing-judges.html)
+- [Land Ownership and Sovereignty →](https://montana2028.com/land-ownership.html)
+
+## Other proposals that affect this section
+
+- [Bounty Hunters](https://montana2028.com/bounty-hunters.html#oversight) If payment records point to a judge taking a bribe, a Bounty Hunter could take the evidence to independent reviewers outside that court.
+- [Platform Voting](https://montana2028.com/platform-voting.html) If Montanans vote for a platform that opens the bench to citizen judges, the officials they elect would have two years to carry out that plan.
+
+<!-- proposal: paying-for-montana -->
+# Paying for Montana
+Source: https://montana2028.com/paying-for-montana.html
+
+- [Flux Tax →](https://montana2028.com/flux-tax.html)
+- [Public Lands and Resources →](https://montana2028.com/public-lands.html)
+- [Power, AI and Space →](https://montana2028.com/power-and-computing.html)
+- [Bounty Hunters →](https://montana2028.com/bounty-hunters.html)
+- [Someone Else Pays →](https://montana2028.com/paying-down-debt.html)
+
+## Other proposals that affect this section
+
+- [Education](https://montana2028.com/education.html#interstate) Tuition from students outside Montana could help cover school costs that local families now pay through property taxes.
+- [Housing](https://montana2028.com/housing.html#new-construction) The five-year exemption would cut the cost of building a qualifying home and reduce the revenue Montana could collect from new construction.
+- [Property Tax](https://montana2028.com/property-tax.html) The amount Montana needs to raise depends on which property taxes disappear and what local services still cost.
+- [Land Ownership and Sovereignty](https://montana2028.com/land-ownership.html#federal-lands) If Montana takes title to a forest, who gets the timber receipts and who pays the wildfire bills?

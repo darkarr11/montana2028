@@ -6,6 +6,7 @@ const assert = require('node:assert/strict');
 const { chromium } = require('playwright');
 const root = path.resolve(__dirname, '..');
 const site = 'https://montana2028.com/';
+const sections = ['cost-of-living.html', 'law-and-order.html', 'paying-for-montana.html'];
 
 // A detached document keeps the export independent of scripts, browser state and comments.
 function extract({html, url}) {
@@ -82,7 +83,7 @@ async function main() {
     }
     const files = await read('overview', 'index.html');
     assert(files.length && new Set(files).size === files.length, 'Check the #issues directory');
-    for (const file of files) {
+    for (const file of new Set([...files, ...sections])) {
       assert.match(file, /^[a-z0-9-]+\.html$/, 'Expected a public proposal filename');
       await read(file.slice(0, -5), file);
     }
@@ -95,7 +96,7 @@ async function main() {
     '> A public policy platform for Montana. The proposals describe possible changes. Calculator figures are examples and assumptions can change.', '',
     '## Platform', '',
     '- [Overview](' + site + ')',
-    '- [All proposals in one Markdown file](' + site + 'llms-full.txt)', '',
+    '- [All proposals in one Markdown file](' + site + 'montana2028.md)', '',
     '## Proposals', '',
     ...pages.slice(1).map(p => '- [' + p.title + '](' + p.url + '): ' + p.description), '',
     '## Tools and sources', '',
@@ -106,13 +107,13 @@ async function main() {
   ].join('\n');
   const excluded = /#policy-comments|blabbertree|<script|mailto:|[\w.+-]+@[\w.-]+\.\w+|https:\/\/montana2028\.com\/flux-tax\//i;
   assert(!excluded.test(index + full), 'Check for comments, email addresses or unlisted material');
-  for (const [name, content] of [['llms.txt', index], ['llms-full.txt', full]]) {
+  for (const [name, content] of [['llms.txt', index], ['llms-full.txt', full], ['montana2028.md', full]]) {
     const file = path.join(root, name);
     if (process.argv.includes('--check')) {
-      assert(fs.existsSync(file) && fs.readFileSync(file, 'utf8') === content,
+      assert(fs.existsSync(file) && fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n') === content,
         name + ' is stale. Run node _checks/export-ai.cjs');
     } else fs.writeFileSync(file, content);
-    console.log(name, Buffer.byteLength(content), 'bytes, overview and', pages.length - 1, 'proposals');
+    console.log(name, Buffer.byteLength(content), 'bytes,', pages.length, 'public pages');
   }
 }
 main().catch(error => { console.error(error.message); process.exitCode = 1; });
