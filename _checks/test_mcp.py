@@ -45,6 +45,8 @@ async def check(mode, live):
             ("property-tax", "Long-Term Rentals"),
             ("montana-works-act", "Montana Works Act"),
             ("montana-transparency-act", "Montana Transparency Act"),
+            ("paying-down-debt", "industrial hemp"),
+            ("housing", "interlocking hemp-lime blocks"),
         ]:
             search = await client.call_tool("search_proposals", {"query": query})
             assert f"{slug} | Source: https://montana2028.com/{slug}.html" in search.content[0].text

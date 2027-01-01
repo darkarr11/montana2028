@@ -72,6 +72,8 @@ Go after waste, too. Which programs have outlived their purpose? What could a sc
 
 Picture a teacher in Plains [selling a class to a family in Phoenix](https://montana2028.com/education.html#interstate). The kid stays in Phoenix. The check comes to Plains.
 
+Grow hemp in Montana. Pair it with Montana lumber. [Sell a truckload of finished wall panels to a builder in Spokane.](https://montana2028.com/paying-down-debt.html#hemp) Keep the farm, the mill and the manufacturing jobs here.
+
 Build [nuclear power plants](https://montana2028.com/power-and-computing.html#nuclear). Sell surplus electricity and [AI services](https://montana2028.com/power-and-computing.html#computing) across state lines. Invest a share of Montana’s [mineral wealth](https://montana2028.com/public-lands.html) the way [Alaska and Wyoming](https://montana2028.com/paying-down-debt.html#permanent-funds) do. Use earnings after expenses to cut taxes or pay down debt.
 
 Take your kid fishing. Leave your wallet in the truck. [Cover the license cost for Montanans.](https://montana2028.com/paying-down-debt.html#visitor-fees) Keep charging visitors. Give them good fishing and a reason to come back.
@@ -150,7 +152,7 @@ What changes on your bill?
 | Household needs | You pay for necessities out of take-home income. | Groceries for home, gasoline, medicine, rent, basic utilities, childcare and school are exempt. |
 | When you pay | When you own property or earn taxable income. | At checkout on a new, nonessential purchase. Buy used and pay zero. |
 | Federal income tax | Congress sets the tax. | Montana’s U.S. senators would pursue a [federal tax credit](https://montana2028.com/flux-tax.html#federal) in Congress. |
-| Outside money | Some property tax bills go to out-of-state addresses. | Visitors pay on qualifying purchases. Montana can also sell education, power and computing across state lines. |
+| Outside money | Some property tax bills go to out-of-state addresses. | Visitors pay on qualifying purchases. Montana can also sell hemp products, education, power and computing across state lines. |
 
 ### What if you like the goal and hate the math?
 
@@ -346,7 +348,7 @@ The school bus still has to run Monday. The [Montana Transparency Act](https://m
 
 ## Bring money into Montana.
 
-Collect royalties on [natural resources](https://montana2028.com/public-lands.html). Sell [electricity and AI services](https://montana2028.com/power-and-computing.html) across state lines. Sell a class in Plains to a family in Phoenix. Keep charging [visitors to fish](https://montana2028.com/paying-down-debt.html#visitor-fees). Use Montana’s share after expenses to [pay down debt or lower taxes](https://montana2028.com/paying-down-debt.html).
+Collect royalties on [natural resources](https://montana2028.com/public-lands.html). Sell [electricity and AI services](https://montana2028.com/power-and-computing.html) across state lines. Ship [Montana hemp wall panels](https://montana2028.com/paying-down-debt.html#hemp) to Spokane. Sell a class in Plains to a family in Phoenix. Keep charging [visitors to fish](https://montana2028.com/paying-down-debt.html#visitor-fees). Use Montana’s share after expenses to [pay down debt or lower taxes](https://montana2028.com/paying-down-debt.html).
 
 [Flux Tax](https://montana2028.com/flux-tax.html) would cover the gap. It applies only to new, nonessential purchases. Buy used and pay zero. Groceries for home, medicine, gasoline, rent and other essentials would be exempt. The starting rate could be high. [Run your own numbers.](https://montana2028.com/index.html#numbers)
 
@@ -767,6 +769,16 @@ The five years apply to the exemption itself. The minimum residency period and w
 ### What would need legal review?
 
 The residency rule would treat some newer residents differently. It would need review under [Montana's equal protection guarantee](https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0040/0000-0020-0010-0040.html) and the [federal right to travel between states](https://tile.loc.gov/storage-services/service/ll/usrep/usrep526/usrep526489/usrep526489.pdf).
+
+## How much of a house can Montana grow?
+
+Build one in Sanders County and find out. The proposal is to use as much Montana hemp as possible, all the way down to the baseboards.
+
+Try interlocking hemp-lime blocks with channels for wiring, a plaster finish and removable hemp baseboards that give a plumber access to the water lines. **A pipe leaks on Tuesday. How much of the wall do you have to tear out on Wednesday?**
+
+Test wall sections for rain, freezing, leaks and drying before anyone moves in. Start with an engineered frame carrying the roof. The [International Residential Code’s hemp-lime appendix](https://shop.iccsafe.org/media/wysiwyg/material/3100S24-TOC.pdf#page=13) describes hempcrete as insulating infill. Structural hemp components would need separate testing.
+
+Build a conventional wall beside the hemp wall. Publish the material bills, labor hours, heating costs and repair results, including failures. Which parts would a local builder buy again? Which ones could a Montana manufacturer [sell across the country](https://montana2028.com/paying-down-debt.html#hemp)?
 
 ## How would Montanans know it worked?
 
@@ -1272,6 +1284,24 @@ Remove needless restrictions on logging, mining and oil and gas production. Let 
 
 Which ground pays its way? The [25-million-acre example](https://montana2028.com/public-lands.html#management) leaves a $205.9 million annual shortfall once Montana takes on firefighting, land management and payments to counties. Show the costs and the bids for each project before promising a dime of tax relief.
 
+## Montana grows the hemp. Who gets paid to build the wall?
+
+[IND HEMP](https://www.indhemp.com/about-where-we-work) processes industrial hemp in Fort Benton. [Hempitecture](https://www.indhemp.com/case-studies/hempitecture-hemp-insulation) turns that fiber into insulation in Idaho. That’s already money coming into Montana.
+
+**Now go after the next order.** Say a builder in Spokane needs walls for twenty houses. Can a local shop pair Montana hemp insulation with timber frames from a Montana mill and deliver the panels ready to install? Get a price on the whole job, freight included. Then ask the builder what it would take to order twenty more.
+
+One stalk gives a manufacturer two things to sell. The long outer fiber can go into insulation or [clothing](https://www.indhemp.com/case-studies/smith-and-rogue-benton-hemp-cotton-shirt). The woody core, called hurd, can go into hemp-lime blocks. Test molded packaging, too. Where can hemp replace plastic, and how much plastic would the finished product still contain?
+
+Start with a [demonstration house in Sanders County](https://montana2028.com/housing.html#hemp-house). Invite builders to walk through it, see the test results and price a truckload of the parts that work.
+
+**What’s in it for the farmer?** Before a single acre of barley goes to hemp, get a signed contract. Spell out the price per ton, how much the buyer will take, the quality requirements and who pays the freight. Compare what the farmer keeps per acre after planting, harvest and delivery. If barley pays better, come back with a better offer.
+
+Now work backward from a year’s worth of orders. How many acres would keep a Montana plant running year-round? How close to the fields would it need to be for the freight to make sense?
+
+That order from Spokane could pay a grower, a sawmill, a factory crew and a trucker here. The people buying the houses can stay in Spokane.
+
+**What does that do to Flux Tax?** The builder’s check belongs to the businesses that earned it. New [taxable purchases by those businesses](https://montana2028.com/flux-tax.html#businesses) could spread the cost of government over more sales. Count only additional taxable spending and verified public savings after costs. The [calculator](https://montana2028.com/flux-tax.html#calculator) assumes zero new revenue from hemp.
+
 ## Montana can build new resources, too.
 
 Oregon’s [Portland General Electric](https://montana2028.com/power-and-computing.html) already owns part of a wind farm in eastern Montana and buys power from the rest. On the next deal, how much of the plant could Montanans own?
@@ -1582,7 +1612,7 @@ Source: https://montana2028.com/paying-for-montana.html
 ## Other proposals that affect this section
 
 - [Education](https://montana2028.com/education.html#interstate) Tuition from students outside Montana could help cover school costs that local families now pay through property taxes.
-- [Housing](https://montana2028.com/housing.html#new-construction) The five-year exemption would cut the cost of building a qualifying home and reduce the revenue Montana could collect from new construction.
+- [Housing](https://montana2028.com/housing.html#new-construction) The five-year exemption would cut the cost of building a qualifying home and reduce the revenue Montana could collect from new construction. A [hemp house in Sanders County](https://montana2028.com/housing.html#hemp-house) could help local manufacturers sell wall panels to out-of-state builders.
 - [Montana Works Act](https://montana2028.com/montana-works-act.html#fund) Would payroll contributions cover the proposed fund’s health care, training and emergency costs? Show the receipts.
 - [Property Tax](https://montana2028.com/property-tax.html) The amount Montana needs to raise depends on which property taxes disappear and what local services still cost.
 - [Land Ownership and Sovereignty](https://montana2028.com/land-ownership.html#federal-lands) If Montana takes title to a forest, who gets the timber receipts and who pays the wildfire bills?
