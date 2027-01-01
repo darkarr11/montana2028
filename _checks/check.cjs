@@ -215,6 +215,15 @@ async function numbers(page) {
   await page.goto(url('flux-tax') + '?plan=primary#calculator');
   assert(await page.locator('input[value=primary]').isChecked());
   assert.equal(await rate.textContent(), '2.72%', 'Primary residence comparison');
+  await page.goto(url('housing') + '#rent');
+  const cut = field('rent-cut');
+  assert.equal(await cut.inputValue(), '150', 'Default rent reduction');
+  for (const [amount, rent, gain] of [[150,'$1,650',150],[0,'$1,800',300],[100,'$1,700',200],[300,'$1,500',0]]) {
+    if (amount !== 150) await cut.fill(String(amount));
+    assert.deepEqual(await page.locator('#new-rent, #owner-rent, #tenant-gain, #owner-gain').allTextContents(),
+      [rent, rent, '$' + amount, '$' + gain], 'Monthly rent cut of $' + amount);
+    assert.equal(await cut.getAttribute('aria-valuetext'), '$' + amount + ' off the monthly rent');
+  }
 }
 
 async function comment(page, slug) {
@@ -400,7 +409,7 @@ async function run() {
         }
       }
       log(errors.length === before ? 'PASS' : 'FAIL', width + 'px' +
-        (blabsOnly ? '' : ', ' + pages.length + ' pages, anchor navigation and both calculators') +
+        (blabsOnly ? '' : ', ' + pages.length + ' pages, anchor navigation, both tax calculators and rent slider') +
         ([1280,390].includes(width) ? ', repeated Blabs, mouse drag with snapshots and general comments' : ''));
       if (!json && errors.length > before) console.error(errors.slice(before).join('\n'));
     }

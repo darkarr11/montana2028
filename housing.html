@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Housing | Montana 2028</title>
-<meta name="description" content="Montana2028 proposes a five-year Flux Tax exemption on materials and labor for Montanans building a modest home to live in. See who would qualify.">
+<meta name="description" content="Could a renter pay less while the landlord keeps more? See how property tax relief, Flux Tax and a five-year homebuilding exemption could give Montanans more choices.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://montana2028.com/housing.html">
 <meta property="og:title" content="Housing | Montana 2028">
-<meta property="og:description" content="Montana2028 proposes a five-year Flux Tax exemption on materials and labor for Montanans building a modest home to live in. See who would qualify.">
+<meta property="og:description" content="Could a renter pay less while the landlord keeps more? See how property tax relief, Flux Tax and a five-year homebuilding exemption could give Montanans more choices.">
 <meta property="og:image" content="https://montana2028.com/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -17,7 +17,8 @@
 <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261231f">
-<link rel="stylesheet" href="montana.css?v=20270101d">
+<link rel="stylesheet" href="montana.css?v=20270101e">
+<script defer src="rent.js?v=20270101e"></script>
 <script defer src="navigation.js?v=20270101a"></script>
 <script defer src="ai-tip.js?v=20270101d"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
@@ -48,13 +49,76 @@
 </header>
 <main class="wrap discussion"><article id="policy" data-doc="montana2028_housing" data-title="Housing">
 <a class="back-link" href="cost-of-living.html">Cost of Living</a>
-<h1>The Goal</h1>
+<h1>What if landlords had to compete for you?</h1>
+<p class="headline">You could pay $150 less in rent every month and your landlord could still come out $150 ahead.</p>
+<p>It takes more than cutting a tax bill. The landlord needs room to lower the rent. You need another place you’d actually want to live.</p>
+<p class="jump"><a href="#rent">Run the rent example</a> · <a href="#competition">How it fits together</a> · <a href="#timing">How long?</a> · <a href="#new-construction">The five-year exemption</a></p>
+<div class="bt-guide"><span>Highlight a passage to comment.</span> <a href="https://blabbertree.com/">powered by <strong>blabbertree</strong></a></div>
+
+<h2 id="rent">Your rent goes down. Your landlord keeps more.</h2>
+<p>Say you rent a house for $1,800 a month. The owner pays $3,600 a year in property tax. That’s $300 a month. Under Montana 2028, that tax would go away on a qualifying long-term rental.</p>
+<p>The tax break alone doesn’t change your lease. Now suppose the owner down the street offers a similar house for $1,650. Your lease is up. You’d rather stay. <strong>“Will you match it?”</strong></p>
+<div class="rent-example" data-no-blab>
+  <table class="levy-table">
+    <caption>One house · Monthly figures</caption>
+    <thead><tr><th scope="col">Monthly amount</th><th scope="col">Today</th><th scope="col">New lease</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Rent you pay</th><td>$1,800</td><td id="new-rent">$1,650</td></tr>
+      <tr><th scope="row">Property tax the owner pays</th><td>$300</td><td>$0</td></tr>
+      <tr><th scope="row">Rent the owner keeps after property tax</th><td>$1,500</td><td id="owner-rent">$1,650</td></tr>
+    </tbody>
+  </table>
+  <form id="rent-control" hidden>
+    <label for="rent-cut">Try a different monthly rent cut</label>
+    <input id="rent-cut" type="range" min="0" max="300" step="10" value="150">
+    <div aria-hidden="true"><span>$0</span><span>$300</span></div>
+  </form>
+  <p role="status" aria-atomic="true"><strong>You save <span id="tenant-gain">$150</span> a month. The owner keeps <span id="owner-gain">$150</span> more a month.</strong></p>
+</div>
+<p>That example assumes the house stays rented and all other costs stay the same. The owner still covers insurance, repairs and any mortgage payments. How much of the savings reaches you depends on the deal you can make.</p>
+
+<h2>Why would the owner say yes?</h2>
+<p>One empty month can cost more than a year’s worth of rent cuts. Look at rent collected alone, even before any change in taxes.</p>
+<table class="levy-table">
+  <caption>What one vacancy can cost</caption>
+  <thead><tr><th scope="col">Monthly rent</th><th scope="col">Months rented</th><th scope="col">Annual rent collected</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">$1,800</th><td>11</td><td>$19,800</td></tr>
+    <tr><th scope="row">$1,700</th><td>12</td><td>$20,400</td></tr>
+  </tbody>
+</table>
+<p>Take $100 less a month and keep a good tenant all year. If that avoids a month of vacancy, the owner collects <strong>$600 more</strong>.</p>
+
+<h2 id="competition">Where does the competition come from?</h2>
+<p class="lead">The house a family builds for themselves could help lower the rent you pay across town.</p>
+<ol class="steps">
+  <li><strong>The owner gets room to negotiate.</strong> Ending <a href="property-tax.html#repeal">property taxes on qualifying long-term rentals</a> lowers the cost of keeping a home on the rental market.</li>
+  <li><strong>A vacation rental could become a home again.</strong> An out-of-state owner who still pays property tax on <a href="paying-down-debt.html#nonresidents">nightly vacation rentals</a> could qualify for relief by renting year-round. That could tip the decision toward a long-term lease.</li>
+  <li><strong>A renter gets closer to a down payment.</strong> End Montana’s individual income tax for residents. If a family saves more in state income tax than it pays in <a href="flux-tax.html">Flux Tax</a>, it can put the difference toward a home. Rent itself would be exempt.</li>
+  <li><strong>More families could afford to build.</strong> For the first five years, qualifying Montanans would pay <a href="#new-construction">no Flux Tax on materials or labor</a> to build a modest primary home.</li>
+  <li><strong>Their old place opens up.</strong> When that family moves into the new house, the owner of their old apartment needs a tenant. If the vacation home goes up for rent, too, two owners could be competing for your next lease.</li>
+</ol>
+<p><strong>That’s why the whole package matters.</strong> The tax break gives your landlord room to lower the rent. Another place you can afford gives your landlord a reason to do it. You could benefit even if you never plan to buy a house.</p>
+
+<h2 id="timing">How long could it take?</h2>
+<p>Here’s what to watch for after the changes take effect. These are estimates. Every town starts with a different number of available homes.</p>
+<ul>
+  <li><strong>First 6 months.</strong> Owners with empty units could lower asking rents or offer a free month to fill them.</li>
+  <li><strong>6 to 12 months.</strong> More leases come up for renewal. Tenants can bring a cheaper listing to the table and ask the owner to match it.</li>
+  <li><strong>1 to 3 years.</strong> If more homes switch to long-term rentals, competition could spread beyond a few buildings.</li>
+  <li><strong>3 to 5 years.</strong> As renters finish building and move out, more of their old homes could come back on the rental market.</li>
+</ul>
+<p><strong>What if people move in as fast as homes open up?</strong> Rents could keep climbing. Even a town full of empty luxury apartments offers little leverage to a family that can’t afford one. The choices have to be in your price range.</p>
+<aside class="connections">
+  <h2>What happened in Bozeman?</h2>
+  <p>In June 2025, <a href="https://montanafreepress.org/2025/06/23/has-bozemans-rental-market-finally-flipped/">Montana Free Press reported</a> that Bozeman had added more than 3,000 rentals since 2021. At the Oxbow Apartments, a leasing agent reported 39 available units and a drop in one-bedroom rents from $2,200 to $1,800 a month.</p>
+  <p>That’s an example of competition as supply grew in one market. It doesn’t predict what a tax cut would do to your rent.</p>
+</aside>
+
+<h2 id="ownership">What if you want to own?</h2>
 <p class="headline">Every Montanan who doesn't own a home should have a realistic chance to buy one.</p>
 <p>That includes the person renting an apartment, the family starting over after selling a home and the couple who own a piece of land but can't afford to build on it.</p>
 <p>Montana2028 aims to put this plan into effect in <strong>February 2029.</strong></p>
-<p class="jump"><a href="#new-construction">See the five-year exemption and who would qualify</a></p>
-<div class="bt-guide"><span>Highlight a passage to comment.</span> <a href="https://blabbertree.com/">powered by <strong>blabbertree</strong></a></div>
-<h2>The result</h2>
 <p>Why should your neighbor have to lose equity in a house she spent thirty years paying for so you can afford to buy one?</p>
 <p>A house can become more affordable without the price dropping a dime. You keep more of your paycheck while you're saving for the down payment. Once you buy, there's no annual property tax bill. Your neighbor gets that relief, too.</p>
 <p>And if the cheapest house for sale is still out of reach, you ought to have another option. Build a modest home you can afford.</p>
@@ -81,6 +145,7 @@
   <p>The residency rule would treat some newer residents differently. It would need review under <a href="https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0040/0000-0020-0010-0040.html">Montana's equal protection guarantee</a> and the <a href="https://tile.loc.gov/storage-services/service/ll/usrep/usrep526/usrep526489/usrep526489.pdf">federal right to travel between states</a>.</p>
 </details>
 <h2>How would Montanans know it worked?</h2>
+<p>Compare rents people actually sign for, including renewals and free months, on similar homes in the same town. Track how many are available in each price range and how long they sit empty. Count how many vacation rentals switch to year-round leases.</p>
 <p>Count how many Montanans who didn't own a home bought or built one. Compare what they paid up front, what it costs them each month and how much of their income that takes. A town can issue twice as many building permits and still leave the same people renting.</p>
 <div class="ask"><strong>How long should you or your family have lived in Montana to qualify?</strong> Which family members should count? <a href="#policy-comments">Leave a comment.</a></div>
 </article>

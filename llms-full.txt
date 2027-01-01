@@ -56,7 +56,9 @@ No annual tax on the value of the place. Homes, farms, ranches, businesses. Impr
 
 Say you pay $3,600 a year in property tax on your home. **That’s $300 a month you keep** before counting what you spend on new purchases. Special assessments are separate.
 
-If you rent, the landlord’s tax goes down. Your lease doesn’t rewrite itself. Nobody gets to claim you saved a dime on rent until you actually do.
+**If you rent, you could pay $150 less a month and your landlord could still come out $150 ahead.** Suppose that same $300 tax bill disappears on a qualifying rental. The owner has room to cut the rent. What gives the owner a reason to do it?
+
+Competition. The tax break alone won’t change your lease. But say the family down the street uses the five-year exemption to build a home. Their old landlord lists the place for $150 less than you pay. When it’s time to renew, you can ask yours to match it. [See how both of you could come out ahead.](https://montana2028.com/housing.html#rent)
 
 Why give an out-of-state investor the same break on a nightly vacation rental? [Keep collecting on that property.](https://montana2028.com/paying-down-debt.html#nonresidents) Protect qualifying long-term rentals and working farms and ranches, even if the owner lives elsewhere.
 
@@ -194,9 +196,9 @@ How the rate comes down
 
 ### Housing
 
-A Montanan who doesn’t own a home should have a real chance to buy or build one. For five years, qualifying residents pay no Flux Tax on materials and labor for a modest primary home. Bozeman and Noxon still decide what gets built. How many people who rented last year own their home this year?
+What could a new house do for somebody who plans to keep renting? Say a couple saves more of each paycheck, uses the five-year construction exemption and moves into a home of their own. Their old apartment comes up for rent. A vacation rental switches to a year-round lease. Now two more landlords need tenants.
 
-[The five-year exemption](https://montana2028.com/housing.html)
+[How the proposals work together](https://montana2028.com/housing.html#competition)
 
 ### Education
 
@@ -361,7 +363,9 @@ Say you pay $3,600 a year in property tax on your Montana home. That’s $300 a 
 
 [Run your household numbers](https://montana2028.com/index.html#numbers) and see how much you could spend before you break even.
 
-And if you rent? Your landlord’s tax bill goes down. Your lease doesn’t automatically change. Nobody gets to claim you saved a dime on rent until you actually do.
+**What if you rent?** Take that same $300 a month off a qualifying rental. The landlord could drop the rent from $1,800 to $1,650 and still keep $150 more each month after property tax, with the place occupied and other costs unchanged.
+
+Why would the landlord cut the rent? Because the owner down the street just did, and your lease is up next month. [See what an empty month costs and how the housing plan could give you more places to choose from.](https://montana2028.com/housing.html#rent)
 
 ## 4. Who pays for the school bus?
 
@@ -443,6 +447,8 @@ Keep the kitchen table you have. Buy one secondhand. Either way, you pay zero. C
 
 Building a home? The [five-year construction exemption](https://montana2028.com/housing.html#new-construction) would cover materials and labor for qualifying Montanans building a modest primary residence.
 
+**Planning to keep renting?** The family upstairs could use that exemption to build a home. When they move out, their apartment could be the one you use to negotiate a better deal. [See how the proposals work together.](https://montana2028.com/housing.html#competition) The household calculator assumes your rent stays the same.
+
 ## What comes off the bill?
 
 End [property taxes](https://montana2028.com/property-tax.html#repeal) and state individual income tax for Montanans. Protect qualifying long-term rentals and working farms and ranches. Special assessments stay separate.
@@ -458,6 +464,10 @@ What about lumber that becomes part of a finished product? How to handle materia
 **Montana-owned corporations would owe zero state corporate income tax.** An out-of-state company could earn the same treatment by investing here. Suppose a family from Idaho reopens a sawmill in Sanders County. What investment should qualify? How much Montana ownership should count?
 
 Those terms still need work. The state would have to change [its corporate tax rules](https://revenue.mt.gov/taxes/corporate-income-tax) and address [constitutional limits on different treatment of out-of-state companies](https://archive.legmt.gov/content/Committees/Interim/2017-2018/Revenue-and-Transportation/Taxes-Changing-Economy/Meetings/Jan-2018/2018-01-16-memo-to-joint-subcomm-on-federal-const-provisions.pdf#page=3).
+
+But remember, Montanans can change state law and even [amend the Montana Constitution](https://mca.legmt.gov/bills/mca/title_0000/article_0140/part_0010/section_0090/0000-0140-0010-0090.html). Changing the [U.S. Constitution](https://www.archives.gov/federal-register/constitution) takes ratification by 38 states.
+
+**We still have the power to change any of it. If we don’t wait too long.**
 
 ## What about federal income tax?
 
@@ -536,15 +546,79 @@ The AI test treats 90% of the state's fiscal 2025 general fund Medicaid spending
 # Housing
 Source: https://montana2028.com/housing.html
 
-## The Goal
+## What if landlords had to compete for you?
+
+You could pay $150 less in rent every month and your landlord could still come out $150 ahead.
+
+It takes more than cutting a tax bill. The landlord needs room to lower the rent. You need another place you’d actually want to live.
+
+## Your rent goes down. Your landlord keeps more.
+
+Say you rent a house for $1,800 a month. The owner pays $3,600 a year in property tax. That’s $300 a month. Under Montana 2028, that tax would go away on a qualifying long-term rental.
+
+The tax break alone doesn’t change your lease. Now suppose the owner down the street offers a similar house for $1,650. Your lease is up. You’d rather stay. **“Will you match it?”**
+
+One house · Monthly figures
+
+| Monthly amount | Today | New lease |
+| --- | --- | --- |
+| Rent you pay | $1,800 | $1,650 |
+| Property tax the owner pays | $300 | $0 |
+| Rent the owner keeps after property tax | $1,500 | $1,650 |
+
+**You save $150 a month. The owner keeps $150 more a month.**
+
+That example assumes the house stays rented and all other costs stay the same. The owner still covers insurance, repairs and any mortgage payments. How much of the savings reaches you depends on the deal you can make.
+
+## Why would the owner say yes?
+
+One empty month can cost more than a year’s worth of rent cuts. Look at rent collected alone, even before any change in taxes.
+
+What one vacancy can cost
+
+| Monthly rent | Months rented | Annual rent collected |
+| --- | --- | --- |
+| $1,800 | 11 | $19,800 |
+| $1,700 | 12 | $20,400 |
+
+Take $100 less a month and keep a good tenant all year. If that avoids a month of vacancy, the owner collects **$600 more**.
+
+## Where does the competition come from?
+
+The house a family builds for themselves could help lower the rent you pay across town.
+
+1. **The owner gets room to negotiate.** Ending [property taxes on qualifying long-term rentals](https://montana2028.com/property-tax.html#repeal) lowers the cost of keeping a home on the rental market.
+2. **A vacation rental could become a home again.** An out-of-state owner who still pays property tax on [nightly vacation rentals](https://montana2028.com/paying-down-debt.html#nonresidents) could qualify for relief by renting year-round. That could tip the decision toward a long-term lease.
+3. **A renter gets closer to a down payment.** End Montana’s individual income tax for residents. If a family saves more in state income tax than it pays in [Flux Tax](https://montana2028.com/flux-tax.html), it can put the difference toward a home. Rent itself would be exempt.
+4. **More families could afford to build.** For the first five years, qualifying Montanans would pay [no Flux Tax on materials or labor](https://montana2028.com/housing.html#new-construction) to build a modest primary home.
+5. **Their old place opens up.** When that family moves into the new house, the owner of their old apartment needs a tenant. If the vacation home goes up for rent, too, two owners could be competing for your next lease.
+
+**That’s why the whole package matters.** The tax break gives your landlord room to lower the rent. Another place you can afford gives your landlord a reason to do it. You could benefit even if you never plan to buy a house.
+
+## How long could it take?
+
+Here’s what to watch for after the changes take effect. These are estimates. Every town starts with a different number of available homes.
+
+- **First 6 months.** Owners with empty units could lower asking rents or offer a free month to fill them.
+- **6 to 12 months.** More leases come up for renewal. Tenants can bring a cheaper listing to the table and ask the owner to match it.
+- **1 to 3 years.** If more homes switch to long-term rentals, competition could spread beyond a few buildings.
+- **3 to 5 years.** As renters finish building and move out, more of their old homes could come back on the rental market.
+
+**What if people move in as fast as homes open up?** Rents could keep climbing. Even a town full of empty luxury apartments offers little leverage to a family that can’t afford one. The choices have to be in your price range.
+
+## What happened in Bozeman?
+
+In June 2025, [Montana Free Press reported](https://montanafreepress.org/2025/06/23/has-bozemans-rental-market-finally-flipped/) that Bozeman had added more than 3,000 rentals since 2021. At the Oxbow Apartments, a leasing agent reported 39 available units and a drop in one-bedroom rents from $2,200 to $1,800 a month.
+
+That’s an example of competition as supply grew in one market. It doesn’t predict what a tax cut would do to your rent.
+
+## What if you want to own?
 
 Every Montanan who doesn't own a home should have a realistic chance to buy one.
 
 That includes the person renting an apartment, the family starting over after selling a home and the couple who own a piece of land but can't afford to build on it.
 
 Montana2028 aims to put this plan into effect in **February 2029.**
-
-## The result
 
 Why should your neighbor have to lose equity in a house she spent thirty years paying for so you can afford to buy one?
 
@@ -588,6 +662,8 @@ The five years apply to the exemption itself. The minimum residency period and w
 The residency rule would treat some newer residents differently. It would need review under [Montana's equal protection guarantee](https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0040/0000-0020-0010-0040.html) and the [federal right to travel between states](https://tile.loc.gov/storage-services/service/ll/usrep/usrep526/usrep526489/usrep526489.pdf).
 
 ## How would Montanans know it worked?
+
+Compare rents people actually sign for, including renewals and free months, on similar homes in the same town. Track how many are available in each price range and how long they sit empty. Count how many vacation rentals switch to year-round leases.
 
 Count how many Montanans who didn't own a home bought or built one. Compare what they paid up front, what it costs them each month and how much of their income that takes. A town can issue twice as many building permits and still leave the same people renting.
 
@@ -950,6 +1026,8 @@ Say someone in Idaho owns two houses in Montana. A family in town rents one year
 **Take the property tax off the family’s home.** Otherwise, the landlord can pass it right back to Montanans in the rent. Protect [qualifying long-term rentals and working farms and ranches](https://montana2028.com/property-tax.html#repeal), including land leased to a local producer.
 
 **Keep collecting property tax from out-of-state owners, starting with that vacation rental.** Keep collecting income tax on [Montana income already taxable to nonresidents](https://revenue.mt.gov/taxes/individual-income-tax/residency), including the taxable profit from renting that house. What the owner earns working back in Idaho is Idaho’s business.
+
+Suppose the owner runs the numbers and decides a steady lease with the property tax break beats another season of nightly bookings. [A Montana family gets another home to choose from](https://montana2028.com/housing.html#competition) without waiting for a single house to be built.
 
 **Keep taxing vacation stays.** Montana already collects [8% in state lodging taxes](https://revenue.mt.gov/taxes/miscellaneous/lodging-facility) on a taxable booking. That’s $24 on a $300 night. Look at the whole bill, including local taxes, fees and any overlap with Flux Tax, before adding a dime.
 
