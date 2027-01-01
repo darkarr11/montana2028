@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const get = id => document.getElementById(id);
-  const inputs = [...get('household').querySelectorAll('input')];
+  const inputs = ['property-tax', 'income-tax', 'spending', 'rate'].map(get);
   const money = n => '$' + n.toLocaleString('en-US', {
     minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2
   });
@@ -27,13 +27,12 @@
       show('input-error', 'Use zero or a positive amount below $10 billion, and a rate from 0 to 100%. Enter at most two decimal places.');
       return;
     }
-    const [property, income, garbage, spending, rate] = values;
-    const today = Math.round((property + income + garbage) * 100);
+    const [property, income, spending, rate] = values;
+    const today = Math.round((property + income) * 100);
     const flux = Math.round(Math.round(spending * 100) * Math.round(rate * 100) / 10000);
     const delta = today - flux;
     show('today-property', money(property));
     show('today-income', money(income));
-    show('today-garbage', money(garbage));
     show('today-total', money(today / 100));
     show('flux-total', money(flux / 100));
     show('paid', money(flux / 100));

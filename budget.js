@@ -24,7 +24,6 @@
     const target = full ? inputs.full : inputs.primary;
     const corporateShare = full ? Number(get('corporate-share').value) : 0;
     const corporateCost = inputs.corporateReceipts * corporateShare / 100;
-    const garbage = full ? Number(get('garbage-cost').value) * 1e6 : 0;
     const businessSales = full ? Number(get('business-sales').value) * 1e6 : 0;
     const share = Number(get('debt').value) / 100;
     const profit = (withResources ? inputs.netResources : 0) + otherProfit;
@@ -33,7 +32,7 @@
     const saved = full && prevention !== 'off'
       ? inputs.exposure * Number(prevention) / 100 - inputs.pilotCost : 0;
     const savings = full ? Number(get('savings').value) * 1e6 : 0;
-    const need = target + corporateCost + garbage - profit + forDebt - saved - savings;
+    const need = target + corporateCost - profit + forDebt - saved - savings;
     const spendingShare = 1 - Number(get('purchases').value) / 100;
     const taxableSales = (inputs.sales + businessSales) * spendingShare;
     const rate = Number(rateInput.value) / 100;
@@ -49,8 +48,6 @@
     write('purchase-label', get('purchases').value + '%');
     write('corporate-label', corporateShare + '%');
     get('corporate-share').setAttribute('aria-valuetext', corporateShare + '% of receipts, ' + money(corporateCost));
-    write('garbage-label', garbage ? '$' + get('garbage-cost').value + 'M' : '$0');
-    get('garbage-cost').setAttribute('aria-valuetext', money(garbage) + ' per year');
     write('business-label', businessSales ? '$' + Number(get('business-sales').value).toLocaleString('en-US') + 'M' : '$0');
     get('business-sales').setAttribute('aria-valuetext', money(businessSales) + ' per year');
     write('savings-label', savings ? '$' + get('savings').value + 'M' : '$0');
@@ -61,7 +58,6 @@
     write('target-label', full ? 'Individual income and property taxes' : 'Primary home levy');
     write('tax-target', money(target));
     write('corporate-cost', money(corporateCost));
-    write('garbage-total', money(garbage));
     write('sales-base', money(taxableSales));
     write('business-base', money(businessSales * spendingShare));
     write('net-resources', money(profit));
@@ -75,12 +71,11 @@
     write('needed-rate', percent(required));
     const excluded = [];
     if (!corporateCost) excluded.push('corporate tax relief');
-    if (!garbage) excluded.push('extra garbage funding');
     if (!businessSales) excluded.push('extra business sales');
     const omitted = excluded.length > 1 ? excluded.slice(0, -1).join(', ') + ' and ' + excluded[excluded.length - 1] : excluded[0];
     write('scenario-basis', !full ? 'Primary home levy only.'
       : omitted ? 'This estimate leaves out ' + omitted + '.'
-        : 'Includes all three of your assumptions.');
+        : 'Includes your corporate tax and business purchase estimates.');
     get('household-link').hidden = !full;
     get('household-rate').href = 'index.html?rate=' + (required * 100).toFixed(2) + '#numbers';
     write('household-rate', 'Try the ' + percent(required) + ' estimate on your household bill');

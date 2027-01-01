@@ -166,15 +166,13 @@ async function amounts(page, expected, label) {
 async function numbers(page) {
   await page.goto(home + '#numbers');
   const field = id => page.locator('input#' + id);
-  for (const [id, amount] of Object.entries({'property-tax':3600, 'income-tax':2800, garbage:240, spending:6000})) {
+  for (const [id, amount] of Object.entries({'property-tax':3600, 'income-tax':2800, spending:6000})) {
     assert.equal(Number((await field(id).inputValue()).replace(/,/g,'')), amount, 'Example value for ' + id);
     assert(await field(id).evaluate(el => el.labels.length || el.hasAttribute('aria-label') || el.hasAttribute('aria-labelledby')), 'Missing label ' + id);
   }
-  await amounts(page, [6640, 1359, 5281, 6640/.2265], 'Household example');
+  await amounts(page, [6400, 1359, 5041, 6400/.2265], 'Household example');
   await field('spending').fill('40000');
-  await amounts(page, [9060, 2420], 'Household pays more');
-  await field('garbage').fill('0');
-  await amounts(page, [6400, 2660], 'No garbage charge');
+  await amounts(page, [9060, 2660], 'Household pays more');
   await field('spending').fill('0');
   await field('property-tax').fill('0');
   await field('income-tax').fill('3125');
@@ -187,14 +185,19 @@ async function numbers(page) {
   await field('rate').fill('-1');
   assert(await page.locator('#input-error').isVisible(), 'Negative rate must be rejected');
   await page.locator('#restore').click();
-  await amounts(page, [6640, 1359, 5281, 6640/.2265], 'Reset household');
+  await amounts(page, [6400, 1359, 5041, 6400/.2265], 'Reset household');
   await page.goto(url('flux-tax') + '#calculator');
   const rate = page.locator('#needed-rate');
   assert.equal(await rate.textContent(), '22.65%', 'State base rate');
+  assert.equal(await page.locator('#to-debt').textContent(), '$71.5 million');
+  await page.locator('details:has(#debt) > summary').click();
+  await page.locator('#debt').fill('0');
+  assert.equal(await rate.textContent(), '22.33%', 'Export share used for services');
+  assert.equal(await page.locator('#to-debt').textContent(), '$0');
+  await page.locator('#debt').fill('100');
   for (const [id, value, expected] of [
     ['corporate-share','100','24.12%'],
-    ['garbage-cost','100','24.57%'],
-    ['business-sales','1000','23.50%']
+    ['business-sales','1000','23.06%']
   ]) {
     await page.locator('#' + id).fill(value);
     assert.equal(await rate.textContent(), expected, 'State ' + id);
@@ -208,7 +211,7 @@ async function numbers(page) {
   assert.equal(Number(new URL(await transfer.getAttribute('href'), page.url()).searchParams.get('rate')), 20.36);
   await transfer.click();
   await page.waitForURL(u => u.hash === '#numbers' && Number(u.searchParams.get('rate')) === 20.36);
-  await amounts(page, [6000*.2036, 6640-6000*.2036, 6640/.2036], 'State rate applied to household');
+  await amounts(page, [6000*.2036, 6400-6000*.2036, 6400/.2036], 'State rate applied to household');
   await page.goto(url('flux-tax') + '?plan=primary#calculator');
   assert(await page.locator('input[value=primary]').isChecked());
   assert.equal(await rate.textContent(), '2.72%', 'Primary residence comparison');

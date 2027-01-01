@@ -140,6 +140,10 @@ button, summary { cursor: pointer; }
 .columns div p + p { margin-top: .75rem; }
 .price .columns > div + div { border-left: 1px solid #ffffff42; padding-left: 2rem; }
 #household { margin-top: 2rem; padding: 2rem; border: 1px solid var(--line); }
+@media (min-width: 48rem) {
+  .fields { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  #household .fields label { display: grid; grid-template-rows: subgrid; grid-row: span 3; row-gap: 0; }
+}
 #household label { display: block; font-weight: 600; min-width: 0; }
 .field { display: flex; align-items: center; padding-inline: .75rem; gap: .55rem; border: 1px solid #a69f92; color: var(--muted); margin-block: .25rem; font-weight: 400; }
 .field:focus-within { outline: 2px solid var(--pine); }

@@ -10,4 +10,4 @@ Run `node _checks/check.cjs` with Chrome and Playwright available. Add `--blabs-
 
 ## Estimating a rate
 
-Use the Scenario worksheet for added corporate tax relief, garbage funding and new taxable business purchases. Enter amounts above the existing tax and sales base only. Keep `budget-defaults.js` in sync with the workbook. Update the article and household example when the underlying estimates change. The household calculator accepts a rate through the URL and keeps personal amounts on the device.
+Use the Scenario worksheet for corporate tax relief and new taxable business purchases. Enter amounts above the existing tax and sales base only. Keep `budget-defaults.js` in sync with the workbook. Update the article and household example when the underlying estimates change. The household calculator accepts a rate through the URL and keeps personal amounts on the device.
