@@ -1,0 +1,71 @@
+/* The deadline and the first assignment share the opening spread. */
+.story section { padding-block: clamp(3rem, 6vw, 5rem); }
+.story .opening { padding-block: clamp(2rem, 5vw, 4rem); }
+.opening .page-width { grid-template-columns: minmax(0, 1.48fr) minmax(20rem, 1fr); gap: clamp(2rem, 6vw, 5rem); }
+.deadline { font-weight: 650; color: var(--rust); font-size: clamp(1.125rem, 2.05vw, 1.48rem); line-height: 1.22; text-wrap: balance; }
+.deadline strong { font-weight: 800; white-space: nowrap; }
+.story h1 { font-size: clamp(4rem, 7.5vw, 5.75rem); line-height: .98; letter-spacing: -.04em; max-width: 11ch; }
+.answer { font: 600 clamp(1.4rem, 2.5vw, 1.9rem)/1.24 var(--display); margin-top: .75rem; color: var(--pine); text-wrap: balance; }
+.opening .answer + p { margin-top: 1.5rem; max-width: 30rem; }
+.prompt, #starting-point { font-size: 1.125rem; }
+#starting-point strong { display: block; }
+.opening .actions { margin-top: 1.5rem; flex-wrap: wrap; }
+.notice { padding: clamp(1.25rem, 2.55vw, 2rem); color: var(--pine); border-color: var(--pine); box-shadow: 6px 6px var(--pine); background: #fcf9f2; margin-right: 6px; }
+.notice-head { display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid; padding-bottom: 1rem; }
+.story .notice .kicker { color: var(--pine); font-size: .8125rem; font-weight: 700; }
+.story .notice h2 { font-size: clamp(1.7rem, 3.1vw, 2.4rem); line-height: 1.14; letter-spacing: -.02em; color: var(--ink); margin-block: 1.35rem; }
+.byline { font-size: 1.05rem; font-weight: 650; color: var(--rust); }
+.deliverables { list-style: none; counter-reset: job; margin-block: .65rem 1.2rem; }
+.deliverables li { display: flex; gap: 1rem; padding-block: .72rem; border-block-start: 1px solid var(--line); font-size: 1.0625rem; color: var(--ink); }
+.deliverables li::before { counter-increment: job; content: counter(job,decimal-leading-zero); font: 600 1rem/1.55 var(--display); color: var(--rust); }
+.when { border-top: 2px solid; padding-top: 1rem; }
+.authority { background: var(--pine); color: var(--paper); }
+.story .authority { padding-block: clamp(2rem, 4vw, 3.5rem); }
+.authority a { color: inherit; }
+.authority :focus-visible { outline-color: white; }
+.authority .page-width, .two-part { display: grid; grid-template-columns: 1fr 1.25fr; gap: clamp(2rem, 6vw, 5rem); font-size: 1.1rem; }
+.story .authority blockquote { margin: 0; border-color: #e6b15f; align-self: center; }
+.story .authority blockquote p { text-wrap: balance; font-size: clamp(1.5rem, 2.7vw, 2.1rem); }
+.authority cite { display: block; font-size: .95rem; margin-top: .75rem; font-style: normal; }
+#bill h2 { line-height: 1.06; }
+.story .moves, .story .connected { margin-top: 2rem; }
+.moves li, .connected article, .price, #federal .columns { font-size: 1.08rem; }
+.price .action { border: 1px solid var(--paper); margin-top: 1rem; }
+#household { margin-top: 1.5rem; }
+.expand { margin-top: 1.5rem; }
+.expand summary { font-size: 1.05rem; font-weight: 650; text-decoration: underline; text-underline-offset: .24em; padding-block: .7rem; }
+.expand .compare { margin-top: 1rem; }
+.expand.district { padding-block: .6rem; }
+.expand.district[open] { padding-bottom: 1.4rem; }
+.expand .kicker { margin-top: .8rem; }
+#rest .connected article { padding-inline: 0 2rem; border-width: 1px 0 0; }
+#rest .connected h3, #federal .columns h3 { color: var(--pine); text-wrap: balance; }
+#federal .columns { gap: 2.5rem; }
+#federal h3 + p { margin-top: .625rem; }
+#issues { border-color: #b9ae9b; }
+.letter { background-color: #fcf9f2; border-block: 1px solid var(--line); max-width: 48rem; margin-top: 1.5rem; padding: clamp(1rem, 3vw, 2rem); }
+.letter blockquote { margin: 0; border: 0; padding: 0; }
+.story .letter blockquote p { font: 500 clamp(1.2rem,2vw,1.45rem)/1.45 var(--display); }
+.letter-tools:not(:has(button[hidden])) { margin-top: 1rem; display: flex; gap: .85rem; align-items: center; flex-wrap: wrap; }
+.letter-tools .action { border: none; font-size: 1rem; }
+.letter-tools .action[hidden] { display: none; }
+#copy-notice { color: var(--pine); font-weight: 600; }
+#copy-notice:has(textarea) { flex-basis: 100%; }
+#manual-message { width: 100%; font: inherit; resize: vertical; color: var(--ink); padding: .6rem; }
+.challenge { margin-top: 3.5rem; color: var(--pine); }
+.challenge p { font-size: 1.2rem; }
+.story .challenge h2 { margin-top: .3rem; color: var(--rust); line-height: 1.12; }
+@media (max-width: 55rem) {
+  .opening .page-width { grid-template-columns: minmax(0,1.25fr) minmax(0,1fr); gap: 1.5rem; }
+  .opening .actions { flex-direction: column; }
+}
+@media (max-width: 47.99rem) {
+  .opening .page-width, .authority .page-width, .two-part { grid-template-columns: minmax(0,1fr); gap: 2rem; }
+  .story h1 { font-size: clamp(3.35rem,14vw,4.25rem); }
+  .opening .actions { margin-top: 1.25rem; }
+  .opening .answer + p { margin-top: 1.2rem; }
+  .opening .bt-guide { margin-top: 1rem; }
+  .story .connected { gap: 0; }
+  #rest .connected article { padding: 1.2rem 0; }
+  #federal .columns { gap: 1.5rem; }
+}

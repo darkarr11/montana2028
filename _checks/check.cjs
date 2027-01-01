@@ -157,6 +157,30 @@ async function navigation(page) {
   }
 }
 
+async function assignment(page) {
+  await page.goto(home);
+  assert.match(await page.locator('.deadline').innerText(), /It’s a deadline/);
+  await page.locator('.opening a[href="#ask"]').click();
+  await page.waitForURL(home + '#ask');
+  const copy = page.locator('#copy-assignment');
+  const message = await page.locator('#assignment').textContent();
+  assert(message.includes('by 2028'));
+  assert(message.includes('What year will I get my last property tax bill?'));
+  await page.evaluate(() => {
+    Object.defineProperty(navigator, 'clipboard', { value: {
+      async writeText(text) {
+        if (window.sentText) throw new Error('Clipboard denied');
+        window.sentText = text;
+      }
+    } });
+  });
+  await copy.click();
+  assert.equal(await page.evaluate(() => window.sentText), message);
+  await copy.click();
+  assert.equal(await page.locator('#manual-message[readonly]').inputValue(), message);
+  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+}
+
 async function summary(page) {
   await page.goto(home);
   await page.locator('header .plan-link').click();
@@ -442,12 +466,13 @@ async function run() {
           await test('Legacy bookmarks', () => bookmarks(page));
         }
         await test('Navigation ' + width, () => navigation(page));
+        await test('Copy legislator message ' + width, () => assignment(page));
         await test('Summary ' + width, () => summary(page));
         await test('Numbers ' + width, () => numbers(page));
       }
       if ([1280,390].includes(width)) {
         if (width === 1280) await test('Mouse down on previous Housing highlight, panel open + three snapshots', () => overlappingDrag(page));
-        for (const slug of ['index','summary','property-tax','housing']) {
+        for (const slug of ['index','summary','property-tax','housing','flux-tax','paying-down-debt','bounty-hunters']) {
           for (const drag of [false,true]) await test((drag ? 'Mouse + snapshots ' : 'Selection ') + slug + ' ' + width, async () => {
             await page.goto(url(slug));
             assert(await page.evaluate(() => window.montanaPreview === true));
