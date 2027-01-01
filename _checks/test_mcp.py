@@ -41,8 +41,13 @@ async def check(mode, live):
             slug, body = entry.split(" -->\n", 1)
             result = await client.call_tool("read_proposal", {"slug": slug})
             assert not result.is_error and result.content[0].text == body.strip(), slug
-        search = await client.call_tool("search_proposals", {"query": "Long-Term Rentals"})
-        assert "https://montana2028.com/property-tax.html" in search.content[0].text
+        for slug, query in [
+            ("property-tax", "Long-Term Rentals"),
+            ("montana-works-act", "Montana Works Act"),
+            ("montana-transparency-act", "Montana Transparency Act"),
+        ]:
+            search = await client.call_tool("search_proposals", {"query": query})
+            assert f"{slug} | Source: https://montana2028.com/{slug}.html" in search.content[0].text
         assert (await client.call_tool("search_proposals", {"query": "  "})).is_error
         assert (await client.call_tool("read_proposal", {"slug": "https://invalid.example"})).is_error
         print(f"PASS {mode} stdio, {len(entries)} pages, search and invalid arguments")

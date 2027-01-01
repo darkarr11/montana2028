@@ -12,6 +12,7 @@ const home = origin + '/';
 const pages = fs.readdirSync(root).filter(f => f.endsWith('.html')).map(f => f.slice(0, -5));
 const topics = pages.filter(slug => !['index','summary','cost-of-living','paying-for-montana','law-and-order'].includes(slug));
 const hasComments = slug => slug === 'summary' || topics.includes(slug);
+const acts = ['montana-works-act', 'montana-transparency-act'];
 const story = ['bill', 'deal', 'numbers', 'pays', 'ask'];
 const linkGraph = new Map();
 const scripts = new Set(), errors = [];
@@ -48,6 +49,8 @@ async function inspect(page, slug, width) {
     const policy = document.querySelector('#policy');
     return {
       fixture: window.montanaPreview === true,
+      flag: document.querySelector('header.mast .wordmark img[src="banner.jpg"]')?.alt,
+      mastHeight: document.querySelector('header.mast')?.offsetHeight,
       ids: [...document.querySelectorAll('[id]')].map(el => el.id),
       links: [...document.links].map(a => a.href),
       key: policy?.dataset.doc,
@@ -65,6 +68,8 @@ async function inspect(page, slug, width) {
   });
   const where = slug + ' at ' + width + 'px';
   assert(info.fixture, where + ' Firebase stub not installed');
+  assert.equal(info.flag, 'Montana 2028', where + ' needs the Montana flag header');
+  assert(info.mastHeight > 0 && info.mastHeight <= 72, where + ' header overlaps anchor offset');
   assert(info.h1 && info.heading, where + ' needs a title and heading');
   assert(info.overflow <= 1, where + ' page overflows by ' + info.overflow + 'px');
   assert.deepEqual(info.images, [], where + ' broken images');
@@ -154,6 +159,22 @@ async function navigation(page) {
       });
       assert(await field.isEditable(), 'First household input is not editable');
     }
+  }
+}
+
+async function actNavigation(page) {
+  await page.goto(home + '#issues');
+  for (const slug of acts) {
+    await page.locator('#issues a[href="' + slug + '.html"]').click();
+    await page.waitForURL(url(slug));
+    const prompt = await page.locator('#ai-prompt').inputValue();
+    assert(prompt.includes('https://montana2028.com/' + slug + '.html'), slug + ' AI prompt points to the wrong page');
+    const draft = page.locator('#policy a[href="https://blabbertree.com/tree.html?doc=' + slug + '"]').first();
+    assert(await draft.isVisible(), slug + ' needs a link to its original bill');
+    const menu = page.locator('#toggle-nav');
+    if (await menu.isVisible()) await menu.click();
+    await page.locator('header a[href="index.html#issues"]').click();
+    await page.waitForURL(home + 'index.html#issues');
   }
 }
 
@@ -466,13 +487,14 @@ async function run() {
           await test('Legacy bookmarks', () => bookmarks(page));
         }
         await test('Navigation ' + width, () => navigation(page));
+        await test('Bill navigation ' + width, () => actNavigation(page));
         await test('Copy legislator message ' + width, () => assignment(page));
         await test('Summary ' + width, () => summary(page));
         await test('Numbers ' + width, () => numbers(page));
       }
       if ([1280,390].includes(width)) {
         if (width === 1280) await test('Mouse down on previous Housing highlight, panel open + three snapshots', () => overlappingDrag(page));
-        for (const slug of ['index','summary','property-tax','housing','flux-tax','paying-down-debt','bounty-hunters']) {
+        for (const slug of ['index','summary','property-tax','housing','flux-tax','paying-down-debt','bounty-hunters',...acts]) {
           for (const drag of [false,true]) await test((drag ? 'Mouse + snapshots ' : 'Selection ') + slug + ' ' + width, async () => {
             await page.goto(url(slug));
             assert(await page.evaluate(() => window.montanaPreview === true));

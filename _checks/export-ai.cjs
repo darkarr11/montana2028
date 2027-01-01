@@ -108,7 +108,9 @@ async function main() {
     '- [AI and MCP setup](' + site + 'ai/)', ''
   ].join('\n');
   const excluded = /#policy-comments|blabbertree|<script|mailto:|[\w.+-]+@[\w.-]+\.\w+|https:\/\/montana2028\.com\/flux-tax\//i;
-  assert(!excluded.test(index + full), 'Check for comments, email addresses or unlisted material');
+  // These exact links cite the public bill drafts and policy summary. Never fetch their comments.
+  const draftLinks = /\]\(https:\/\/blabbertree\.com\/tree\.html\?doc=(?:montana-(?:works|transparency)-act|party-x-bills)\)/g;
+  assert(!excluded.test((index + full).replace(draftLinks, ']()')), 'Check for comments, email addresses or unlisted material');
   for (const [name, content] of [['llms.txt', index], ['llms-full.txt', full], ['montana2028.md', full]]) {
     const file = path.join(root, name);
     if (process.argv.includes('--check')) {

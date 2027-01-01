@@ -62,7 +62,7 @@ That bus has to run Monday morning. [Show every district where the money’s com
 
 [How Bounty Hunters get paid](https://montana2028.com/bounty-hunters.html)
 
-Two counties paid for the same road grader? Find out why. Use AI to flag suspicious payments. Have people check the evidence. Pay [Bounty Hunters](https://montana2028.com/bounty-hunters.html#reward) a share of what they recover from proven fraud.
+Two counties paid for the same road grader? [Ask who signed both checks.](https://montana2028.com/montana-transparency-act.html#search) The Montana Transparency Act would let you search the books in plain English. Use AI to flag suspicious payments. Have people check the evidence. Pay [Bounty Hunters](https://montana2028.com/bounty-hunters.html#reward) a share of what they recover from proven fraud.
 
 Go after waste, too. Which programs have outlived their purpose? What could a school or county stop doing tomorrow without anybody missing it?
 
@@ -90,7 +90,7 @@ The price
 
 It is. That’s one [statewide estimate](https://montana2028.com/flux-tax.html#calculator) for replacing property and individual income taxes. No rate has been chosen. Going above Montana’s [4% cap on a general statewide sales tax](https://mca.legmt.gov/bills/mca/title_0000/article_0080/part_0010/section_0160/0000-0080-0010-0160.html) requires voters to amend the state Constitution.
 
-The example gives no credit for a federal deal. Replacing license fees and cutting corporate taxes could raise the rate. Keeping some nonresident taxes could lower it.
+This estimate leaves out federal tax relief and the cost of [replacing federal funding](https://montana2028.com/paying-down-debt.html#independence). Covering license fees and cutting corporate taxes could raise the rate. Keeping some nonresident taxes could lower it.
 
 Say you pay $6,400 a year in property and state income taxes. At that example rate, $6,000 in taxable purchases costs you $1,359 in Flux Tax. **You keep $5,041.** Spend enough and you could pay more.
 
@@ -214,6 +214,18 @@ Give every student the same base funding. [Let parents choose the teachers.](htt
 
 How do you measure results in woodworking? Hand the kid a stack of lumber. Come back when the dresser’s done. **Open the drawers.**
 
+### Who signed the paycheck?
+
+Two crews bid on a roof. One boss pays the promised wage. The other shorts every worker $7 an hour. Who wins the bid?
+
+The [Montana Works Act](https://montana2028.com/montana-works-act.html) takes on immigration from both ends of the paycheck. Hold employers to their word. Give workers already here a [way to earn citizenship](https://montana2028.com/montana-works-act.html#citizenship) through changes in federal law.
+
+### How about a seat in the room?
+
+Imagine spending a month alongside the governor. Sit in on meetings. Ask who picked the contractor. Write down what happened.
+
+Under the [Montana Transparency Act](https://montana2028.com/montana-transparency-act.html#oversight), a lottery would pick the citizen observer. You could say no. Say yes and the governor couldn’t edit a word of your report.
+
 ### Put citizens on the bench.
 
 [Citizen judges](https://montana2028.com/citizen-judges.html) would have to explain decisions in plain English. [Lawyers could argue the case.](https://montana2028.com/lawyers-on-the-bench.html) They couldn’t be the judge in state or local court.
@@ -242,7 +254,7 @@ Today, [valid federal law takes precedence](https://www.archives.gov/founding-do
 
 Go right ahead. Pass the hat. Let the next guy pass it along empty.
 
-[Take responsibility for Montana’s own bills.](https://montana2028.com/paying-down-debt.html#independence) Put both of Montana’s U.S. senators to work negotiating a [federal income tax break](https://montana2028.com/flux-tax.html#federal) for Montanans. When federal fraud is proven, [fight to get Montana’s share back](https://montana2028.com/bounty-hunters.html#interstate).
+[Reject all federal funding for Montana government programs.](https://montana2028.com/paying-down-debt.html#independence) Schools included. Put both of Montana’s U.S. senators to work negotiating a [federal income tax break](https://montana2028.com/flux-tax.html#federal) for Montanans. When federal fraud is proven, [fight to get Montana’s share back](https://montana2028.com/bounty-hunters.html#interstate).
 
 Want to keep Social Security? Keep it. Want out? Give Montanans a [buyout option](https://montana2028.com/flux-tax.html#social-security) covering both sides of the Social Security and Medicare payroll tax, plus interest. That takes federal action.
 
@@ -330,7 +342,7 @@ Who runs Montana? We do. We run it the way we want. If you could set up Montana�
 
 Montana 2028 would end [property taxes](https://montana2028.com/property-tax.html) for Montanans and let them keep the state income tax now coming out of their paychecks. Out-of-state investors would still pay property tax on [nightly vacation rentals](https://montana2028.com/paying-down-debt.html#nonresidents).
 
-The school bus still has to run Monday. Open the books. Cut programs that have outlived their purpose. Use AI to flag suspicious payments. Have people check the evidence. Give [Bounty Hunters](https://montana2028.com/bounty-hunters.html) a share of the money they recover from proven fraud.
+The school bus still has to run Monday. The [Montana Transparency Act](https://montana2028.com/montana-transparency-act.html) would let you see who got paid and who signed the check. Use AI to flag suspicious bills. Have people check the evidence. Give [Bounty Hunters](https://montana2028.com/bounty-hunters.html) a share of the money they recover from proven fraud.
 
 ## Bring money into Montana.
 
@@ -342,7 +354,9 @@ Collect royalties on [natural resources](https://montana2028.com/public-lands.ht
 
 The kid who grew up down the hall should be able to live down the road. For five years, qualifying Montanans could [build a modest primary home](https://montana2028.com/housing.html#new-construction) without paying Flux Tax on materials or labor.
 
-Give every student the same base funding. [Parents choose the teachers.](https://montana2028.com/education.html) Kids move ahead when they can show what they’ve learned, whether that’s reading a book or building a dresser.
+Reject all federal funding for Montana government programs. Fund every student’s base allowance here. [Parents choose the teachers.](https://montana2028.com/education.html) Kids move ahead when they can show what they’ve learned, whether that’s reading a book or building a dresser.
+
+The [Montana Works Act](https://montana2028.com/montana-works-act.html) would hold employers to the wages they promise and seek a federal path to citizenship for qualifying undocumented workers already here.
 
 In court, [citizen judges](https://montana2028.com/citizen-judges.html) would have to explain decisions in plain English. [Attorneys could represent you](https://montana2028.com/lawyers-on-the-bench.html) but couldn’t serve as state or local judges. [Who should be able to remove a judge](https://montana2028.com/replacing-judges.html) who abuses that power?
 
@@ -609,13 +623,13 @@ Start with one practical test. Compare Medicaid claims against prior payments to
 
 Using the [state general fund share of Medicaid](https://archive.legmt.gov/content/Publications/fiscal/2027-Biennium/Committees/Section-B/DPHHS-Dept-Updates-Dec2025.pdf#page=7) and a [historical estimate of payment losses](https://www.cms.gov/files/document/2024-medicaid-chip-supplemental-improper-payment-data.pdf#page=52), an extra 10% reduction in losses would save about $1.04 million. Subtract $750,000 for staff and systems and about **$294,000 remains**. At 5% prevention the pilot loses about $228,000. At 20% it saves about $1.34 million after costs. The pilot would have to prove what it actually saves.
 
-Publish what auditors prevented, recovered and spent. Count only verified savings beyond current safeguards. Apply the same test to contracts, duplicate invoices and subscriptions agencies no longer use.
+Use the [Montana Transparency Act’s public ledger](https://montana2028.com/montana-transparency-act.html#ledger) to show what auditors prevented, recovered and spent. Count only verified savings beyond current safeguards. Apply the same test to contracts, duplicate invoices and subscriptions agencies no longer use.
 
 What if a Montana business found the same fraud in six states? [Bounty Hunters could earn money nationwide](https://montana2028.com/bounty-hunters.html#nationwide). Only recurring savings that Montana keeps after expenses could lower the rate year after year.
 
 ## What would bring the rate down?
 
-**This is a starting point.** The example replaces both taxes in full and assumes no retained nonresident revenue. Change the assumptions and see what happens to the rate.
+**This is a starting point.** The example replaces both taxes in full and assumes no retained nonresident revenue. It leaves out the net cost of [rejecting federal funding](https://montana2028.com/paying-down-debt.html#independence) and the costs of the Montana Works and Transparency proposals. Change the assumptions and see what happens to the rate.
 
 “Other annual savings” starts at $0. Try a savings idea of your own. The [AI pilot estimate](https://montana2028.com/flux-tax.html#oversight) is separate. To leave it out, open “Public earnings, debt and AI savings” and choose “No pilot or savings.”
 
@@ -800,7 +814,9 @@ When teachers set their own rates and operate independently, competition drives 
 
 Lower cost per pupil, higher pay for good teachers, and less overhead. The math works because taxpayers would stop paying for a bureaucracy that exists to protect itself.
 
-Every Montana student would receive the same base funding allowance. State and federal dollars go directly into an education account managed by you, the parent. The money follows your child to the teacher or program you select.
+**Montana pays for Montana kids.** Every student would receive the same base allowance in an education account you control. The money follows your child to the teacher or program you choose. Montana 2028 would [reject all federal funding](https://montana2028.com/paying-down-debt.html#independence), including school grants.
+
+What happens to the reading specialist your kid depends on if a federal grant pays her salary? Show what it costs to keep her and where Montana will get the money. Put the numbers for each district on the [public ledger](https://montana2028.com/montana-transparency-act.html#ledger). A federal tax break on your paycheck doesn’t pay hers.
 
 Families from other states can enroll physically or remotely by paying market tuition. That out of state money flows directly into Montana's economy and subsidizes local school costs.
 
@@ -1000,6 +1016,146 @@ Open land offers room for short research flights and recovery of experiments. An
 
 The [budget calculator](https://montana2028.com/flux-tax.html#calculator) starts with zero new public profit from these projects. Count only Montana's share after costs, then show how much goes toward public debt.
 
+<!-- proposal: montana-works-act -->
+# Montana Works Act
+Source: https://montana2028.com/montana-works-act.html
+
+Two crews bid on the same roof. One boss pays what he promised. The other pockets $7 an hour off every worker on the crew. Guess who can bid lower?
+
+Four workers. Forty hours apiece. That’s **$1,120 in one week.** The crew gets shorted. The honest contractor loses the job. Why the hell does the guy who signed the checks get a pass?
+
+Talk about immigration and everybody asks the same question. Who’s here illegally? Here’s another one. **Who’s hiring them?**
+
+The Montana Works Act would give undocumented workers already in Montana a way to come forward, work legally and earn a path to citizenship. Make the employer put the wage in writing and prove it got paid.
+
+**This is a proposal.** The state work card and the citizenship plan would need federal action before they could work as described.
+
+## Who gets a shot?
+
+Under the draft, someone already in Montana without lawful immigration status on the day the act takes effect would have 90 days to apply in person. A Montana employer would have to sign first.
+
+1. **Show up.** Bring the job offer to one of eight registration offices. Provide a photo and fingerprints. Pass a criminal background check and gang screening.
+2. **Put the deal on paper.** Both sides commit to an hourly wage and minimum weekly hours. The employer reports actual pay every quarter.
+3. **Keep the deal.** Renew the Montana Work Card every year for the first 20 years, then every five. The draft allows up to 60 days between jobs in a 12-month period, with separate rules for seasonal work, caregiving and medical hardship.
+
+What if the nearest office is a three-hour drive and the applicant works six days a week? Would a traveling registration team make more sense in rural Montana?
+
+## The boss signs, too.
+
+Promise $25 an hour and pay $18? Open the payroll records. The proposal would make wage theft a felony. Employers who knowingly hire outside the system could lose their business licenses. A Montana worker who can prove the violation cost them pay or a job could sue for damages.
+
+Sell a fake sponsorship? The draft calls for a $25,000 penalty for each one and a permanent ban on state contracts.
+
+There’s a catch in the original wording. Section 5 locks the wage in *both* directions. It allows one change a year with a 30-day wait. What happens when the best roofer on the crew earns a raise in June? What about overtime? The final bill needs to answer both.
+
+The draft would publish workers’ names, card numbers, employers, wages, hours and compliance status. Home addresses and fingerprints would stay private. **How much does the public need to see to catch a crooked employer?** Montana’s [constitutional right to privacy](https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0100/0000-0020-0010-0100.html) matters here.
+
+## What happens after five years?
+
+Montana 2028 proposes a path to lawful residency and a chance to apply for U.S. citizenship after five years in the program. Learn English. Pass a civics test. Keep a clean record. Show steady work and pay the taxes owed. **No voting before citizenship.**
+
+That’s the goal Montana’s two U.S. senators would take to Congress. Today, [the usual five-year naturalization clock](https://www.law.cornell.edu/uscode/text/8/1427) runs from lawful permanent residence. Time on a Montana card alone wouldn’t count.
+
+The earlier bill gives adults five years for English and ten for civics, with possible extensions. The newer five-year proposal would require an earlier civics test for anyone applying at year five. Passing either test alone grants no immigration status.
+
+## Who pays the doctor?
+
+Employers would withhold a share of participants’ wages for the **Montana Works Fund**. It would pay for health care, English classes, job training and emergency help for participants and qualifying dependents. The draft would exclude registrants from specified state benefit programs.
+
+Set the contribution rate from actual costs and review it every year. If the fund falls short, raise contributions, reduce benefits or both. No borrowing. No taxpayer bailout. [No federal funding.](https://montana2028.com/paying-down-debt.html#independence)
+
+**Prove the numbers.** Publish what came in, what went out and what it cost to run. The rate hasn’t been priced. The draft separately sets aside up to $2 million in state money for legal defense. Count that exposure, too.
+
+The proposal would also bar participants from sending earnings abroad while they hold the card. That restriction still needs legislative language and legal review.
+
+## A kid’s job is school.
+
+For school-age participants, the draft counts school as work. It calls for at least 90% attendance and passing grades or measurable improvement. A parent losing a card wouldn’t automatically cancel the child’s registration. Citizen children keep their rights.
+
+Those are proposed program rules. A child’s immigration status cannot be used to [deny access to public K–12 education](https://tile.loc.gov/storage-services/service/ll/usrep/usrep457/usrep457202/usrep457202.pdf).
+
+## What has to change first?
+
+[Federal law](https://uscode.house.gov/us/usc/t8/s1324a/) bars knowingly hiring someone without work authorization and limits state penalties for unauthorized hiring, with an exception for licensing and similar laws. A state card can’t replace federal permission to work or [Form I-9 verification](https://www.uscis.gov/i-9). An [individual taxpayer identification number](https://www.irs.gov/tin/itin/individual-taxpayer-identification-number-itin) is for taxes. It doesn’t authorize work.
+
+The draft calls for revoking cards for violations and referring cases to federal authorities. The state registration rules would have to address the [Supreme Court’s ruling on state immigration laws](https://tile.loc.gov/storage-services/service/ll/usrep/usrep567/usrep567387/usrep567387.pdf#page=17). The proposed exclusion of participants from state district counts also needs review under [Montana’s equal-population requirement](https://mca.legmt.gov/bills/mca/title_0000/article_0050/part_0010/section_0140/0000-0050-0010-0140.html).
+
+Compare the [February 22, 2026 proposal summary](https://blabbertree.com/tree.html?doc=party-x-bills) with the [original 19-section bill](https://blabbertree.com/tree.html?doc=montana-works-act). The five-year citizenship proposal, the restriction on sending money abroad and the felony provision for wage theft still need to be written into the bill.
+
+## Did that roofing crew get paid?
+
+Say it was the roof of a public school. The [Montana Transparency Act](https://montana2028.com/montana-transparency-act.html#ledger) would show who got the contract and who approved the checks. Compare the invoices with payroll evidence. If the contractor also billed the district for work nobody did, that’s a lead for [Bounty Hunters](https://montana2028.com/bounty-hunters.html#local).
+
+<!-- proposal: montana-transparency-act -->
+# Montana Transparency Act
+Source: https://montana2028.com/montana-transparency-act.html
+
+Buy your own lunch in Helena and it’s nobody’s damn business. Put it on the state card and it’s everybody’s.
+
+You ought to be able to see the $14 lunch from your kitchen table in Kalispell. And if the guy who bought it just signed a $4 million contract, you ought to be able to see that, too.
+
+**Who got the money? Who approved it? What did Montana get?**
+
+Start with [Montana’s checkbook today](https://transparency.mt.gov/). The proposed Montana Transparency Act goes further. Put the receipts online, let anybody question the spending and give ordinary Montanans a seat in the room before the deal is done.
+
+## How fast can you see the receipt?
+
+Under the draft, anyone authorized to spend public money would use a Montana Government Card for purchases. Personal reimbursements would be limited to documented emergencies. No cash advances.
+
+1. **Within minutes** the Montana Public Ledger would show who used the card, where, when and how much.
+2. **Within 24 hours** the cardholder would explain the public purpose. The same deadline applies to posting other transactions, including contracts, grants and payroll.
+3. **Within 48 hours** the cardholder would have to attach the receipt. Still no explanation? Flag it in public and notify the supervisor.
+
+State agencies, counties, towns, school districts and special districts would all use the ledger. Look up a payment and see the vendor, approving official, budget line and contract number where applicable. Download the records for free.
+
+## Ask it like you’d ask the road boss.
+
+**“How much did the county pay to grade my road last year? Show me every payment to that contractor.”**
+
+The proposed Citizen Intelligence System would let you ask in plain English. The AI would have to link each answer to the public records behind it. If a contract covers half the county and the invoices never name your road, the answer had better say so. No guessing.
+
+Montana would own and run the equipment in Montana. No charge, no login, no tracking who asks. Anyone could check the AI’s answer against the originals.
+
+Spot the same grader billing two counties for [32 hours in one day](https://montana2028.com/bounty-hunters.html#local)? That’s a reason to check the logs. People would have to prove fraud and recover money before a [Bounty Hunter could earn a share](https://montana2028.com/bounty-hunters.html#reward).
+
+## How about a month in the governor’s office?
+
+Every month a proposed Department of Citizen Oversight would draw names from eligible registered voters across Montana. The governor, attorney general and other senior officials would each get a citizen observer. **They don’t get to pick who watches them.**
+
+If your name comes up, you can pass. Say yes and you’d get paid, with your job protected while you serve. Sit in on working meetings. Read the documents. Ask why the contractor got the job. Offer advice. The official still makes the decision.
+
+Within ten business days of finishing, you’d file a report. Include every time somebody shut the door on you and the reason they gave. The department would publish your report unedited within five business days. The official could answer alongside it.
+
+## “Let’s take this offline.”
+
+Fine. Take a walk. If you agree to spend public money on that walk, put the decision in writing within 48 hours.
+
+The draft requires official channels for government business. Get an unsolicited text about the deal on your personal phone? Move the conversation to the government system and record what came in within 24 hours. Public messages would be searchable within 72 hours and kept for at least ten years.
+
+Montana’s Constitution protects both [the right to know](https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0090/0000-0020-0010-0090.html) and [individual privacy](https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0100/0000-0020-0010-0100.html). The draft allows exceptions for sensitive records, including investigations where disclosure could put someone in danger. An office withholding a record would have 48 hours to explain what it withheld, why and for how long. Publish that explanation.
+
+One question the draft still has to settle is how to protect private information before a receipt or an unedited report goes online. You should see what a school paid a specialist. A child’s diagnosis is none of your business.
+
+## What if they hide it anyway?
+
+The draft proposes a $1,000 civil penalty per transaction for every day an official knowingly keeps it off the ledger. Deliberately posting false figures would be a felony.
+
+Knowingly use a prohibited channel for public business? The first conviction would bring a fine and unpaid suspension. A second within five years would mean jail. A third within ten years would be a felony with prison time and a permanent ban on holding elected or appointed office in Montana.
+
+Montanans could sue over violations and recover reasonable legal fees if they win. Employees could report a violation anonymously and seek reinstatement and back pay if a supervisor retaliates.
+
+## Start by showing the cost of this law.
+
+Price the servers, staff, local setup, privacy checks and citizens’ time. Montana would pay its own way under the [proposal to reject all federal funding](https://montana2028.com/paying-down-debt.html#independence). There’s no cost estimate here yet. Count only verified, recurring savings after expenses toward a lower [Flux Tax rate](https://montana2028.com/flux-tax.html#calculator).
+
+[Read the original 15-section draft](https://blabbertree.com/tree.html?doc=montana-transparency-act) and comment on the wording. The deadlines and penalties above are proposals.
+
+## Where else would you use it?
+
+Under the [Education proposal](https://montana2028.com/education.html#buildings), a school gym could earn money after hours. Show the rental income beside the extra heat, cleanup and repairs. What did the kids actually gain?
+
+Under the [Montana Works Act](https://montana2028.com/montana-works-act.html), could the proposed fund cover its own bills? Publish the receipts and expenses so anyone can check.
+
 <!-- proposal: bounty-hunters -->
 # Bounty Hunters
 Source: https://montana2028.com/bounty-hunters.html
@@ -1009,6 +1165,8 @@ One road grader. Two counties. Thirty-two hours of work in one day. Who got paid
 Somebody who runs a grader for a living might catch that before anybody in Helena does. If that person can prove fraud and get taxpayers their money back, why the hell shouldn't they get a cut?
 
 **Montana2028 calls them Bounty Hunters.** An individual could bring in evidence. A Montana business could put together a team and make a living finding fraud nationwide.
+
+The [Montana Transparency Act](https://montana2028.com/montana-transparency-act.html#search) would let you ask for every payment to the same contractor and see the records behind the answer.
 
 Every level of government is fair game. School districts, courts, county offices, state agencies, federal programs and the contractors they pay.
 
@@ -1162,7 +1320,9 @@ That first $100 is already in the budget. [State law generally sets license mone
 
 Want to help California build a train? Go right ahead. **Leave your neighbor’s wallet out of it.** Same deal in reverse. If Montana wants a project, Montana pays for it.
 
-Put Montana’s two U.S. senators to work securing a [federal income tax credit](https://montana2028.com/flux-tax.html#federal) through Congress. As Montana phases out federal funding, cut the paperwork and close offices that no longer have a job. Show what it costs to keep each service running here.
+**Reject federal funds. All of them.** That includes grants for [schools](https://montana2028.com/education.html#funding), roads and every other state and local program. The proposal to [keep individual Social Security benefits or choose a buyout](https://montana2028.com/flux-tax.html#social-security) is a separate decision for each Montanan.
+
+Put Montana’s two U.S. senators to work securing a [federal income tax credit](https://montana2028.com/flux-tax.html#federal) through Congress. Cut the paperwork and close offices that no longer have a job. For every program, [publish the numbers](https://montana2028.com/montana-transparency-act.html#ledger). How much funding goes away? What costs go away with it? Where does Montana get the money to keep each service it wants?
 
 Say Montana gives up $100 million a year in grants and Montanans keep $80 million in federal taxes. Can Montana deliver the same services for $20 million less a year after expenses? That’s what it takes to break even in this example. **The credit lands in your pocket.** The state still has to show where it gets the other $80 million.
 
@@ -1389,12 +1549,14 @@ Source: https://montana2028.com/cost-of-living.html
 ## Other proposals that affect this section
 
 - [Flux Tax](https://montana2028.com/flux-tax.html) A family could keep more of each paycheck and pay more at the checkout counter. Which change would make the bigger difference at home?
+- [Montana Works Act](https://montana2028.com/montana-works-act.html#paycheck) A contractor who wins a bid by shorting the crew hurts the workers and every honest business that bid against them.
 - [Bounty Hunters](https://montana2028.com/bounty-hunters.html#connections) Stopping a county from paying twice for the same work could ease pressure on local property taxes.
 
 <!-- proposal: law-and-order -->
 # Law & Order
 Source: https://montana2028.com/law-and-order.html
 
+- [Immigration · Montana Works Act →](https://montana2028.com/montana-works-act.html)
 - [Citizen Judges →](https://montana2028.com/citizen-judges.html)
 - [Lawyers as Judges →](https://montana2028.com/lawyers-on-the-bench.html)
 - [Replacing Judges →](https://montana2028.com/replacing-judges.html)
@@ -1402,6 +1564,7 @@ Source: https://montana2028.com/law-and-order.html
 
 ## Other proposals that affect this section
 
+- [Montana Transparency Act](https://montana2028.com/montana-transparency-act.html#oversight) What if a citizen could sit in on meetings with the attorney general and publish an independent report?
 - [Bounty Hunters](https://montana2028.com/bounty-hunters.html#oversight) If payment records point to a judge taking a bribe, a Bounty Hunter could take the evidence to independent reviewers outside that court.
 - [Platform Voting](https://montana2028.com/platform-voting.html) If Montanans vote for a platform that opens the bench to citizen judges, the officials they elect would have two years to carry out that plan.
 
@@ -1412,6 +1575,7 @@ Source: https://montana2028.com/paying-for-montana.html
 - [Flux Tax →](https://montana2028.com/flux-tax.html)
 - [Public Lands and Resources →](https://montana2028.com/public-lands.html)
 - [Power, AI and Space →](https://montana2028.com/power-and-computing.html)
+- [Montana Transparency Act →](https://montana2028.com/montana-transparency-act.html)
 - [Bounty Hunters →](https://montana2028.com/bounty-hunters.html)
 - [Someone Else Pays →](https://montana2028.com/paying-down-debt.html)
 
@@ -1419,5 +1583,6 @@ Source: https://montana2028.com/paying-for-montana.html
 
 - [Education](https://montana2028.com/education.html#interstate) Tuition from students outside Montana could help cover school costs that local families now pay through property taxes.
 - [Housing](https://montana2028.com/housing.html#new-construction) The five-year exemption would cut the cost of building a qualifying home and reduce the revenue Montana could collect from new construction.
+- [Montana Works Act](https://montana2028.com/montana-works-act.html#fund) Would payroll contributions cover the proposed fund’s health care, training and emergency costs? Show the receipts.
 - [Property Tax](https://montana2028.com/property-tax.html) The amount Montana needs to raise depends on which property taxes disappear and what local services still cost.
 - [Land Ownership and Sovereignty](https://montana2028.com/land-ownership.html#federal-lands) If Montana takes title to a forest, who gets the timber receipts and who pays the wildfire bills?
