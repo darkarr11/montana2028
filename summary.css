@@ -1,0 +1,39 @@
+.summary-tools:not([hidden]) {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 0 1.5rem;
+  font-size: .95rem; color: var(--pine); border-block: 1px solid var(--line);
+}
+.summary-tools button {
+  background: none; border: 0; min-height: 44px; font-weight: 700;
+  text-decoration: underline; text-underline-offset: .2em;
+}
+.summary-tools button:hover { color: var(--rust); }
+#copy-status input { padding: .3rem; width: 100%; }
+.summary-page h1 { text-wrap: balance; margin-top: 1.5rem; font-size: clamp(2.3rem, 5vw, 3.55rem); }
+.summary-page h2 { text-wrap: balance; }
+.summary-page .summary-close { margin-top: 2.5rem; padding-left: 1.2rem; border-left: 4px solid var(--rust); }
+.summary-page .summary-close h2 { margin: 0; }
+.summary-close p { margin-top: .25rem; color: var(--pine); font: 600 clamp(1.55rem,3vw,2rem)/1.2 var(--display); }
+.print-address { display: none; }
+
+@page { margin: .55in; }
+@media print {
+  body.summary-page { background: white; color: black; }
+  body.summary-page > :not(main), .summary-page main > :not(#policy),
+  .summary-page .summary-tools:not([hidden]), .summary-page .bt-guide,
+  .summary-page .m28-badge { display: none; }
+  .summary-page main, .summary-page #policy { padding: 0; max-width: none; }
+  .summary-page #policy { font-size: 11.25pt; line-height: 1.25; }
+  .summary-page #policy a, .summary-page mark.m28-hl {
+    color: inherit; text-decoration: none; background: none; border: 0; padding: 0;
+  }
+  .summary-page #policy h1 { font-size: 26pt; line-height: 1.05; margin: 0 0 9pt; }
+  .summary-page #policy .headline { font: 500 14pt/1.2 var(--display); }
+  .summary-page #policy p { margin-top: 5pt; }
+  .summary-page #policy h2 { font-size: 14pt; margin: 11pt 0 0; line-height: 1.15; }
+  .summary-page .summary-close {
+    display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 6pt;
+    padding: 0; margin: 12pt 0 0; border: 0; border-top: 1pt solid currentColor;
+  }
+  .summary-page #policy .summary-close :is(p,h2) { font: 600 15pt/1.1 var(--display); margin: 7pt 0 0; }
+  .summary-page .print-address { display: block; font-size: 10.5pt; margin-top: 6pt; font-weight: 700; }
+}

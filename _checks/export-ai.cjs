@@ -23,7 +23,7 @@ function extract({html, url}) {
     return '[' + label + '](' + target.href + ')';
   };
 
-  doc.querySelectorAll('nav, script, style, form, button, .bt-guide, .back-link, .actions, .jump, .ask, #how, #policy-comments, #household noscript, a[href^="mailto:"]').forEach(el => el.remove());
+  doc.querySelectorAll('nav, script, style, form, button, .bt-guide, .back-link, .actions, .jump, .ask, .print-address, #how, #policy-comments, #household noscript, a[href^="mailto:"]').forEach(el => el.remove());
   doc.querySelectorAll('br').forEach(el => el.replaceWith(' '));
   doc.querySelectorAll('a[href]').forEach(a => a.replaceWith(link(text(a), a.getAttribute('href'))));
   doc.querySelectorAll('strong, em').forEach(el => {
@@ -82,6 +82,7 @@ async function main() {
       return data.issues;
     }
     const files = await read('overview', 'index.html');
+    await read('summary', 'summary.html');
     assert(files.length && new Set(files).size === files.length, 'Check the #issues directory');
     for (const file of new Set([...files, ...sections])) {
       assert.match(file, /^[a-z0-9-]+\.html$/, 'Expected a public proposal filename');
@@ -96,9 +97,10 @@ async function main() {
     '> A public policy platform for Montana. The proposals describe possible changes. Calculator figures are examples and assumptions can change.', '',
     '## Platform', '',
     '- [Overview](' + site + ')',
+    '- [Montana 2028 in 2 minutes](' + site + 'summary.html)',
     '- [All proposals in one Markdown file](' + site + 'montana2028.md)', '',
     '## Proposals', '',
-    ...pages.slice(1).map(p => '- [' + p.title + '](' + p.url + '): ' + p.description), '',
+    ...pages.slice(2).map(p => '- [' + p.title + '](' + p.url + '): ' + p.description), '',
     '## Tools and sources', '',
     '- [Household calculator](' + site + '#numbers)',
     '- [Statewide calculator and assumptions](' + site + 'flux-tax.html#calculator)',

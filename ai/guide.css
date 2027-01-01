@@ -1,5 +1,6 @@
 .discussion h1, .headline { text-wrap: balance; }
 .mast .action { padding-inline: .8rem; }
+@media (max-width: 28rem) { .mast .action { display: none; } }
 .discussion ol li + li { margin-top: .8rem; }
 code { font-size: .9em; overflow-wrap: anywhere; }
 .config { padding: clamp(.9rem, 3vw, 1.5rem); background: var(--shade); }

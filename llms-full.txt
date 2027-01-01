@@ -82,7 +82,7 @@ Keep your kitchen table. Buy one used. Either way, you pay nothing. Choose a new
 
 The choice to buy is **100% voluntary.** The tax applies when a person or business buys a new, nonessential good or service for use. A store stocking a TV for resale pays nothing on that purchase. The customer buying the new TV pays once.
 
-Groceries for home, medical care, rent, mortgage payments, basic utilities, childcare and education are exempt. Buy nothing taxable and you owe zero Flux Tax.
+Groceries for home, gasoline, medicine, medical care, rent, mortgage payments, basic utilities, childcare and education are exempt. Buy nothing taxable and you owe zero Flux Tax.
 
 For the first five years, qualifying Montanans building a modest primary home also pay no Flux Tax on [materials and labor](https://montana2028.com/housing.html#new-construction).
 
@@ -150,7 +150,7 @@ Property tax you paid — $3,600. Leave out fees and special assessments. Rentin
 
 Montana income tax you paid — $2,800. Use your annual state individual income tax. Leave out federal taxes.
 
-New taxable purchases for the year — $6,000. Leave out essentials and used goods. Enter zero to try a year without taxable purchases.
+New taxable purchases for the year — $6,000. Leave out used goods and essentials like groceries, gasoline and medicine. Enter zero to try a year without taxable purchases.
 
 Flux Tax rate — 22.65%.
 
@@ -187,7 +187,7 @@ What changes on your bill?
 | --- | --- | --- |
 | Property tax | Due every year, even after the mortgage is gone. | Gone for Montanans, qualifying long-term rentals and working farms and ranches. Retained on out-of-state owners’ vacation rentals. |
 | State income tax | Based on taxable income. | Gone for Montanans and Montana-owned corporations. Outside firms could qualify through investment. [Nonresident taxes face legal hurdles.](https://montana2028.com/paying-down-debt.html#nonresidents) |
-| Household needs | You pay for necessities out of take-home income. | Groceries for home, medicine, rent, basic utilities, childcare and school are exempt. |
+| Household needs | You pay for necessities out of take-home income. | Groceries for home, gasoline, medicine, rent, basic utilities, childcare and school are exempt. |
 | When you pay | When you own property or earn taxable income. | At checkout on a new, nonessential purchase. Buy used and pay zero. |
 | Federal income tax | Congress sets the tax. | A separate proposal would reduce it. A change in Montana law alone cannot cut it. |
 | Outside money | Some property tax bills go to out-of-state addresses. | Visitors pay on qualifying purchases. Montana can also sell education, power and computing across state lines. |
@@ -312,6 +312,48 @@ Some of the ideas here come from outside the building the box is sitting in.
 **The rest of the country can figure out their own shit.**
 
 **MONTANANS DECIDE.**
+
+<!-- proposal: summary -->
+# Montana 2028 in 2 minutes
+Source: https://montana2028.com/summary.html
+
+You finally pay off the house. The county still sends a bill. And the kid who grew up in that house can’t afford to live down the road.
+
+What would it take for both of you to stay?
+
+## Start with the bill.
+
+Montana 2028 would end [property taxes](https://montana2028.com/property-tax.html) for Montanans and let them keep the state income tax now coming out of their paychecks. Out-of-state investors would still pay property tax on [nightly vacation rentals](https://montana2028.com/paying-down-debt.html#nonresidents).
+
+So who pays for the school bus, the snowplow and the fire department? First, show Montanans where every dollar goes. Which rules make the job more expensive? Which programs have outlived their purpose? Did two counties pay the same contractor for the same work?
+
+Use AI to flag suspicious payments. Have people check the evidence. Give [Bounty Hunters](https://montana2028.com/bounty-hunters.html) a share of the money they help recover from proven fraud.
+
+## Bring money into Montana.
+
+Collect royalties on [natural resources](https://montana2028.com/public-lands.html). Sell [electricity and AI services](https://montana2028.com/power-and-computing.html) across state lines. Let Montana teachers sell classes nationwide. Use Montana’s share after expenses to [pay down debt or lower taxes](https://montana2028.com/paying-down-debt.html).
+
+[Flux Tax](https://montana2028.com/flux-tax.html) would cover the gap. It applies only to new, nonessential purchases. Buy used and pay zero. Groceries for home, medicine, gasoline, rent and other essentials would be exempt. The starting rate could be high. [Run your own numbers.](https://montana2028.com/index.html#numbers)
+
+## What changes down the road?
+
+For five years, qualifying Montanans could [build a modest primary home](https://montana2028.com/housing.html#new-construction) without paying Flux Tax on materials or labor. When your kid moves out of a rental, another family gets a shot at it. More choices give renters room to negotiate.
+
+Give every student the same base funding. [Parents choose the teachers.](https://montana2028.com/education.html) Kids move ahead when they can show what they’ve learned, whether that’s reading a book or building a dresser.
+
+In court, [citizen judges](https://montana2028.com/citizen-judges.html) would have to explain decisions in plain English. [Attorneys could represent you](https://montana2028.com/lawyers-on-the-bench.html) but couldn’t serve as state or local judges. [Who should be able to remove a judge](https://montana2028.com/replacing-judges.html) who abuses that power?
+
+## Who gets the final say?
+
+When Helena or Washington says “you have to,” ask who gave them that authority. Make Washington [prove its claim to Montana land](https://montana2028.com/land-ownership.html#federal-lands). Under this proposal, Washington would need Montana’s consent for any federal requirement the U.S. Constitution doesn’t specifically spell out.
+
+With [Platform Voting](https://montana2028.com/platform-voting.html), Montanans would choose the plan first. Then they’d elect the people who have to follow it for the next two years.
+
+## Who runs Montana?
+
+We do. We run it the way we want.
+
+This is a living proposal. [Read the details.](https://montana2028.com/index.html#issues) Question the numbers. What would you change?
 
 <!-- proposal: property-tax -->
 # Property Tax
@@ -467,7 +509,9 @@ What if you could choose to pay zero in Flux Tax?
 
 Keep the kitchen table you have. Buy one secondhand. Either way, you pay zero. Choose a brand-new table and the store collects the tax once, at checkout.
 
-**The choice to make a taxable purchase is completely voluntary.** Flux Tax would apply only to the first retail sale of new, nonessential goods and services. Groceries for home, medical care, housing costs such as rent and mortgage payments, basic utilities, childcare and education would be exempt. If you make no taxable purchases, you owe no Flux Tax.
+**The choice to make a taxable purchase is completely voluntary.** Flux Tax would apply only to the first retail sale of new, nonessential goods and services. Groceries for home, medicine, medical care, housing costs such as rent and mortgage payments, basic utilities, childcare and education would be exempt. If you make no taxable purchases, you owe no Flux Tax.
+
+**Gasoline is an essential, too.** If you drive 30 miles to pick up a prescription, you’d pay zero Flux Tax on the medicine and zero on the gas. The budget example already excludes fuel. It assumes no change to existing gasoline taxes.
 
 Building a home? The [five-year construction exemption](https://montana2028.com/housing.html#new-construction) would cover materials and labor for qualifying Montanans building a modest primary residence.
 

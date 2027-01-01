@@ -10,7 +10,8 @@ const stub = fs.readFileSync(path.join(__dirname, 'preview-bt.js'), 'utf8');
 const origin = 'https://mt-site.test';
 const home = origin + '/';
 const pages = fs.readdirSync(root).filter(f => f.endsWith('.html')).map(f => f.slice(0, -5));
-const topics = pages.filter(slug => !['index','cost-of-living','paying-for-montana','law-and-order'].includes(slug));
+const topics = pages.filter(slug => !['index','summary','cost-of-living','paying-for-montana','law-and-order'].includes(slug));
+const hasComments = slug => slug === 'summary' || topics.includes(slug);
 const story = ['bill', 'deal', 'numbers', 'pays', 'ask'];
 const linkGraph = new Map();
 const scripts = new Set(), errors = [];
@@ -71,7 +72,11 @@ async function inspect(page, slug, width) {
   assert.equal(info.ids.length, new Set(info.ids).size, where + ' duplicate IDs ' + info.ids.filter((id,i) => info.ids.indexOf(id) !== i));
   assert(info.guide && info.blab === 1, where + ' missing Blabbertree credit or selection control');
   assert.equal(info.key, 'montana2028_' + (slug === 'index' ? 'home' : slug.replaceAll('-', '_')), where + ' discussion key');
-  if (topics.includes(slug)) assert.equal(info.comment, info.key, where + ' comment form');
+  if (hasComments(slug)) assert.equal(info.comment, info.key, where + ' comment form');
+  if (slug !== 'summary') {
+    const summary = page.locator('header a[href="summary.html"]');
+    assert(await summary.isVisible(), where + ' needs a visible summary link');
+  }
   if (width === 1280) linkGraph.set(slug + '.html', {ids:new Set(info.ids), links:info.links,directory:info.directory});
 }
 
@@ -150,6 +155,34 @@ async function navigation(page) {
       assert(await field.isEditable(), 'First household input is not editable');
     }
   }
+}
+
+async function summary(page) {
+  await page.goto(home);
+  await page.locator('header .plan-link').click();
+  await page.waitForURL(url('summary'));
+  const canonical = 'https://montana2028.com/summary.html';
+  await page.evaluate(() => {
+    Object.defineProperty(navigator, 'clipboard', { value: {
+      async writeText(text) {
+        if (window.copied) throw new Error('Clipboard denied');
+        window.copied = text;
+      }
+    } });
+    window.print = () => { window.printRequested = true; };
+  });
+  await page.locator('#copy-plan').click();
+  assert.equal(await page.evaluate(() => window.copied), canonical);
+  await page.locator('#copy-plan').click();
+  assert.equal(await page.locator('#copy-status input').inputValue(), canonical);
+  await page.locator('#print-plan').click();
+  assert(await page.evaluate(() => window.printRequested), 'Print button');
+  await page.emulateMedia({media:'print'});
+  try {
+    assert(await page.locator('.print-address').isVisible());
+    for (const selector of ['.summary-tools', '#policy-comments', '.mast', '#ai-tip'])
+      assert(await page.locator(selector).isHidden(), 'Print should exclude ' + selector);
+  } finally { await page.emulateMedia({media:'screen'}); }
 }
 
 async function bookmarks(page) {
@@ -409,16 +442,17 @@ async function run() {
           await test('Legacy bookmarks', () => bookmarks(page));
         }
         await test('Navigation ' + width, () => navigation(page));
+        await test('Summary ' + width, () => summary(page));
         await test('Numbers ' + width, () => numbers(page));
       }
       if ([1280,390].includes(width)) {
         if (width === 1280) await test('Mouse down on previous Housing highlight, panel open + three snapshots', () => overlappingDrag(page));
-        for (const slug of ['index','property-tax','housing']) {
+        for (const slug of ['index','summary','property-tax','housing']) {
           for (const drag of [false,true]) await test((drag ? 'Mouse + snapshots ' : 'Selection ') + slug + ' ' + width, async () => {
             await page.goto(url(slug));
             assert(await page.evaluate(() => window.montanaPreview === true));
             await blabs(page, slug, drag);
-            if (!drag && topics.includes(slug)) await comment(page, slug);
+            if (!drag && hasComments(slug)) await comment(page, slug);
           });
         }
       }

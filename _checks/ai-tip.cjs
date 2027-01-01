@@ -52,7 +52,7 @@ async function check(browser, width) {
   assert.equal(await markdownLink.getAttribute('href'), 'montana2028.md');
   const markdown = fs.readFileSync(path.join(root, 'montana2028.md'), 'utf8');
   assert.match(markdown, /^<!-- proposal: overview -->\r?\n# Montana 2028/);
-  for (const section of ['cost-of-living', 'law-and-order', 'paying-for-montana']) {
+  for (const section of ['summary', 'cost-of-living', 'law-and-order', 'paying-for-montana']) {
     assert(markdown.includes('<!-- proposal: ' + section + ' -->'));
   }
   assert.doesNotMatch(text, /mt-site\.test|private-ref|43\.21|#numbers|9,?123,?456,?789/);
@@ -74,6 +74,7 @@ async function check(browser, width) {
   assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
   await page.locator('footer a[href="ai/"]').click();
   await page.waitForURL(origin + '/ai/');
+  assert(await page.locator('header a[href="../summary.html"]').isVisible());
   assert.equal(await page.getByRole('link', { name: 'Download Markdown' }).getAttribute('download'), '');
   for (const href of await page.locator('a[href]').evaluateAll(links => links.map(a => a.href))) {
     const url = new URL(href);
