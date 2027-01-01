@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI tools &amp; MCP | Montana 2028</title>
+<meta name="description" content="Ask your AI about Montana 2028. Get the proposal index, download the full text with sources or connect a read-only MCP server.">
+<meta name="theme-color" content="#f3efe6">
+<link rel="stylesheet" href="../style.css?v=20261231f">
+<link rel="stylesheet" href="../montana.css?v=20270101d">
+<link rel="stylesheet" href="guide.css">
+<script defer src="guide.js"></script>
+</head>
+<body id="top">
+<a href="#guide" class="skip">Skip to content</a>
+<header class="mast">
+  <div class="page-width">
+    <a class="wordmark" href="../">Montana 2028</a>
+    <a class="action" href="../#issues">All proposals</a>
+  </div>
+</header>
+<main id="guide" class="wrap discussion">
+<article>
+  <a href="../" class="back-link">Montana 2028</a>
+  <h1>Ask your AI about Montana 2028.</h1>
+  <p class="headline">“I rent my home. What would Flux Tax change for me, and which parts of the plan are still up for debate?”</p>
+  <p>Give your AI a question like that and a link to the proposal you’re reading. Ask it to show where it found each answer. Check the original text, especially when an answer depends on a proposed law or an estimated tax rate.</p>
+  <div class="actions">
+    <a href="../llms-full.txt" download class="action">Download the full text</a>
+    <a href="#mcp" class="action outline">Set up MCP</a>
+  </div>
+
+  <h2>Give your AI the sources</h2>
+  <p>If your AI can open links, share the <a href="../llms.txt">proposal index</a>. If it can read files, attach the <a href="../llms-full.txt">full text</a>. Both use plain text with Markdown links, so you can also paste a passage directly into a chat.</p>
+  <p>The full text includes the overview, proposals and source links. It leaves out reader comments and personal calculator entries. For the assumptions behind the numbers, use the <a href="../Montana2028-Resource-Revenue.xlsx" download>financial workbook</a>.</p>
+
+  <h2 id="mcp">Connect with MCP</h2>
+  <p>The Montana 2028 <a href="https://modelcontextprotocol.io/">Model Context Protocol</a> server lets an AI app search the platform and read individual proposals with links back to the site.</p>
+  <p><strong>Local · read-only · stdio</strong></p>
+  <p>You’ll need an app that can launch local MCP servers. If your app only accepts a remote server URL, use the text files above. No Montana 2028 account or API key is needed.</p>
+  <ol>
+    <li>Install <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> if you don’t have it. The first run may download Python and the required packages.</li>
+    <li><a href="montana2028.py" download>Download montana2028.py</a>, review the script and keep it in a folder where it can stay.</li>
+    <li>In your app’s MCP settings, set the command to <code>uv</code>. Use two arguments, <code>run</code> and the full path to the downloaded script. For apps that use <code>mcpServers</code> JSON, enter the path below and merge the entry into your existing configuration.</li>
+  </ol>
+  <div class="config">
+    <label for="script-path">Full path to montana2028.py</label>
+    <input id="script-path" type="text" placeholder="/absolute/path/to/montana2028.py" autocomplete="off" spellcheck="false" dir="ltr">
+    <small>The path stays in this browser. Replace the example path before using the configuration.</small>
+    <pre><code id="json">{
+  "mcpServers": {
+    "montana2028": {
+      "command": "uv",
+      "args": ["run", "/absolute/path/to/montana2028.py"]
+    }
+  }
+}</code></pre>
+    <button type="button" class="action" hidden>Copy configuration</button>
+    <span role="status"></span>
+  </div>
+  <p>Reload your app’s MCP tools and ask it to find the passages on long-term rentals, then open the Property Tax proposal and cite the source.</p>
+  <ul>
+    <li><code>list_proposals</code> lists the overview and available proposals.</li>
+    <li><code>search_proposals</code> looks for words or phrases across the text.</li>
+    <li><code>read_proposal</code> opens a proposal by its short name, such as <code>property-tax</code>.</li>
+  </ul>
+  <aside class="connections">
+    <h2>What leaves your device?</h2>
+    <p>The connector downloads the public text from Montana2028.com and searches it locally. It sends no questions or calculator entries to Montana 2028. Your AI app handles your conversation under its own privacy settings.</p>
+  </aside>
+</article>
+</main>
+<footer class="end"><div class="page-width">
+  <a class="wordmark" href="../">Montana 2028</a>
+  <p><a href="../#issues">All proposals</a> · <a href="../#how">How to comment</a> · <a href="https://blabbertree.com/">powered by blabbertree</a></p>
+</div></footer>
+</body>
+</html>

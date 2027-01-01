@@ -1,0 +1,31 @@
+# Montana 2028
+
+> A public policy platform for Montana. The proposals describe possible changes. Calculator figures are examples and assumptions can change.
+
+## Platform
+
+- [Overview](https://montana2028.com/)
+- [All proposals in one Markdown file](https://montana2028.com/llms-full.txt)
+
+## Proposals
+
+- [Property Tax](https://montana2028.com/property-tax.html): We’re taking Montana back, starting with property taxes. See what ending property taxes for Montanans would mean for your home, your town and the people you elected.
+- [Flux Tax](https://montana2028.com/flux-tax.html): See how you could pay zero in Flux Tax, why the rate would start high and how ideas from Montanans could bring it down.
+- [Housing](https://montana2028.com/housing.html): Montana2028 proposes a five-year Flux Tax exemption on materials and labor for Montanans building a modest home to live in. See who would qualify.
+- [Education](https://montana2028.com/education.html): What if you could change your child's math class without changing schools?
+- [Platform Voting](https://montana2028.com/platform-voting.html): Ever vote for somebody and then wonder who they went to work for?
+- [Public Lands and Resources](https://montana2028.com/public-lands.html): If Montana managed more public land, how much would be left after fighting fires and funding county services?
+- [Power, AI and Space](https://montana2028.com/power-and-computing.html): How could Montana earn money from selling electricity, computing time and flight testing to customers in other states?
+- [Bounty Hunters](https://montana2028.com/bounty-hunters.html): Who cashed the checks, who kept approving them and how can other states spot the same fraud?
+- [Someone Else Pays](https://montana2028.com/paying-down-debt.html): Who helps replace the taxes Montanans stop paying? Sell power and AI services across state lines, keep a share of resource wealth and collect from vacation rentals.
+- [Montana Land Ownership and Sovereignty](https://montana2028.com/land-ownership.html): Who owns Montana? A proposal to end foreign land ownership, protect working farms and ranches, hold polluters accountable and challenge federal land claims.
+- [Citizen Judges](https://montana2028.com/citizen-judges.html): How could AI help a citizen judge while Montana simplifies its laws?
+- [Lawyers as Judges](https://montana2028.com/lawyers-on-the-bench.html): Montana2028 would bar attorneys from serving as judges.
+- [Replacing Judges](https://montana2028.com/replacing-judges.html): When should voters be able to remove a judge before the term ends?
+
+## Tools and sources
+
+- [Household calculator](https://montana2028.com/#numbers)
+- [Statewide calculator and assumptions](https://montana2028.com/flux-tax.html#calculator)
+- [Revenue workbook and sources](https://montana2028.com/Montana2028-Resource-Revenue.xlsx)
+- [AI and MCP setup](https://montana2028.com/ai/)

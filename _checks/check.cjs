@@ -357,6 +357,10 @@ async function blabs(page, slug, drag) {
 }
 
 async function run() {
+  if (!blabsOnly) {
+    require('node:child_process').execFileSync(process.execPath,
+      [path.join(__dirname, 'export-ai.cjs'), '--check'], {stdio: ['ignore', 'ignore', 'pipe']});
+  }
   const browser = await chromium.launch({channel:'chrome',headless:true,args:['--disable-background-networking','--host-resolver-rules=MAP * ~NOTFOUND']});
   try {
     const context = await browser.newContext({serviceWorkers:'block', reducedMotion:'reduce'});
