@@ -9,6 +9,8 @@
     '#judicial-title': 'law-and-order.html',
     '#cost-of-living': 'cost-of-living.html',
     '#paying-for-montana': 'paying-for-montana.html',
+    '#law-and-order': 'law-and-order.html',
+    '#property-tax': 'property-tax.html',
     '#cost': 'cost-of-living.html',
     '#funding': 'paying-for-montana.html'
   };

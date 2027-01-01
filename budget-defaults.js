@@ -8,5 +8,6 @@ window.montanaBudget = Object.freeze({
   "netResources": 128276181.93739879,
   "linked": 71534470.6607465,
   "pilotCost": 750000,
-  "exposure": 10444299.232500002
+  "exposure": 10444299.232500002,
+  "corporateReceipts": 319713000
 });

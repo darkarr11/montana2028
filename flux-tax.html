@@ -13,31 +13,40 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=20261231d">
+<meta name="theme-color" content="#f3efe6">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20261231f">
+<link rel="stylesheet" href="montana.css?v=20270101a">
+<script defer src="navigation.js?v=20270101a"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
-<script defer src="blab.js?v=20261231d"></script>
+<script defer src="blab.js?v=20270101a"></script>
 <script defer src="comments.js?v=20261119"></script>
-<script defer src="budget-defaults.js?v=20261220"></script>
-<script defer src="budget.js?v=20261220c"></script>
+<script defer src="budget-defaults.js?v=20270101a"></script>
+<script defer src="budget.js?v=20270101a"></script>
 </head>
-<body>
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html">MONTANA 2028</a>
-    <nav aria-label="Main">
-      <a href="index.html#issues">All issues</a>
-      <a class="how-link" href="index.html#how">How to comment</a>
+<body id="top">
+<a href="#policy" class="skip">Skip to content</a>
+<header class="mast">
+  <div class="page-width">
+    <a class="wordmark" href="index.html">Montana 2028</a>
+    <button id="toggle-nav" type="button" hidden aria-label="Open menu" aria-controls="page-nav" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <nav id="page-nav" aria-label="Page">
+      <a href="index.html#bill">The bill</a>
+      <a href="index.html#deal">The deal</a>
+      <a href="index.html#numbers">Your numbers</a>
+      <a href="index.html#pays">Who pays</a>
+      <a href="index.html#ask">Ask them</a>
+      <a href="index.html#issues">All proposals</a>
+      <a class="small-only" href="index.html#how">How to comment</a>
     </nav>
+    <a class="action nav-cta" href="index.html#numbers">Run your bill</a>
   </div>
 </header>
-
-<div class="banner">
-  <img src="banner.jpg" width="2056" height="765" alt="Montana 2028">
-  <p class="banner-tagline">Government exists to protect your freedom, not to manage your life.</p>
-</div>
-
 <main class="wrap discussion">
 <article id="policy" data-doc="montana2028_flux_tax" data-title="Flux Tax">
 <a class="back-link" href="paying-for-montana.html">Paying for Montana</a>
@@ -47,23 +56,41 @@
 <p>Keep the kitchen table you have. Buy one secondhand. Either way, you pay zero. Choose a brand-new table and the store collects the tax once, at checkout.</p>
 <p><strong>The choice to make a taxable purchase is completely voluntary.</strong> Flux Tax would apply only to the first retail sale of new, nonessential goods and services. Groceries for home, medical care, housing costs such as rent and mortgage payments, basic utilities, childcare and education would be exempt. If you make no taxable purchases, you owe no Flux Tax.</p>
 <p>Building a home? The <a href="housing.html#new-construction">five-year construction exemption</a> would cover materials and labor for qualifying Montanans building a modest primary residence.</p>
-<p>Montana2028 proposes ending property taxes and the state individual income tax. Montana would collect royalties on commercial use of its resources and use Flux Tax to cover what the budget still needs. Federal taxes and other taxes outside the proposal would still apply.</p>
-<p class="jump"><a href="#calculator">Test your idea in the calculator</a> or <a href="#oversight">see what AI could save</a>.</p>
+<p class="jump"><a href="index.html#numbers">Run your household numbers</a> or <a href="#calculator">balance the state budget</a>.</p>
+
+<h2>What comes off the bill?</h2>
+<p>End <a href="property-tax.html#repeal">property taxes statewide</a>. End Montana’s individual income tax. Pay for garbage service out of Flux Tax, so the truck still comes and the separate charge goes away. Other special assessments stay separate.</p>
+
+<h2 id="businesses">Does a business pay?</h2>
+<p>A store buys ten new TVs to resell. No Flux Tax on the inventory. Moving a TV between stores under the same ownership doesn’t trigger it either. Sell one to a customer in Montana and the tax applies once. Put a new one in the store’s own break room and the business pays it.</p>
+<p>What about lumber that becomes part of a finished product? How to handle materials like that is still open.</p>
+<p><strong>Montana-owned corporations would owe zero state corporate income tax.</strong> An out-of-state company could earn the same treatment by investing here. Suppose a family from Idaho reopens a sawmill in Sanders County. What investment should qualify? How much Montana ownership should count?</p>
+<p>Those terms still need work. The state would have to change <a href="https://revenue.mt.gov/taxes/corporate-income-tax">its corporate tax rules</a> and address <a href="https://archive.legmt.gov/content/Committees/Interim/2017-2018/Revenue-and-Transportation/Taxes-Changing-Economy/Meetings/Jan-2018/2018-01-16-memo-to-joint-subcomm-on-federal-const-provisions.pdf#page=3">constitutional limits on different treatment of out-of-state companies</a>.</p>
+
+<h2 id="federal">What about federal income tax?</h2>
+<p>Montana2028 also proposes cutting federal income tax so it covers only spending the Montana Legislature determines is constitutionally authorized. <a href="https://www.archives.gov/milestone-documents/16th-amendment">Congress has the power to tax income.</a> Montana cannot make that change on its own. Neither calculator assumes a federal tax cut.</p>
 
 <h2>Why would the rate come down?</h2>
-<p><strong>Replacing both taxes at once would take a high starting rate.</strong> What happens next depends in part on the ideas Montanans bring forward. A power plant could sell electricity across state lines. A county could share expensive equipment with its neighbors. Someone who does the work every day may know a better way to get it done.</p>
+<p><strong>Replacing property taxes and Montana’s individual income tax at once would take a high starting rate.</strong> What happens next depends in part on the ideas Montanans bring forward. A power plant could sell electricity across state lines. A county could share expensive equipment with its neighbors. Someone who does the work every day may know a better way to get it done.</p>
 <p>Each budget review would show what those ideas earned or saved after costs. As the amount left for Flux Tax to cover shrinks, the rate would come down, assuming taxable purchases hold steady. Money used to pay down debt would count toward debt only. The public could check the math behind each change.</p>
 <p>At the spending level in this example, every <strong>$219 million a year</strong> in new income or savings available for tax relief cuts roughly <strong>one percentage point</strong> off the required rate. If more people buy used, taxable sales fall and the same budget takes a higher rate.</p>
 
 <h2>How high would it start?</h2>
-<p>For fiscal 2027, replacing the <a href="https://static.legmt.gov/Divisions/LFD/Revenue/Volume-2/2029-Biennium/Vol2-Revenue-Estimate-as-Adopted-29Bi.pdf#page=11">individual income tax</a> and <a href="https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=240">property taxes statewide</a> takes about <strong>$5.01 billion a year</strong>. That includes money schools and local governments rely on. Corporate taxes, special assessments and separate fees stay in place in this calculation.</p>
+<p>For fiscal 2027, replacing the <a href="https://static.legmt.gov/Divisions/LFD/Revenue/Volume-2/2029-Biennium/Vol2-Revenue-Estimate-as-Adopted-29Bi.pdf#page=11">individual income tax</a> and <a href="https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=240">property taxes statewide</a> takes about <strong>$5.01 billion a year</strong>. That includes money schools and local governments rely on.</p>
 <p>After the proposed resource charges and the estimated AI savings below, the consumption tax would have to raise <strong>$4.88 billion</strong>. Put the $71.5 million tied to oil and coal exports toward debt instead, and the tax has to raise <strong>$4.95 billion</strong>. The calculator starts with that choice.</p>
-<p>That works out to about <strong>22.65%</strong> if people keep buying the same amount. Find $500 million in annual savings and the estimate falls to <strong>20.36%</strong>. If taxable spending drops 10% without any extra savings, the estimate rises to <strong>25.17%</strong>. These examples show how the rate would move. Montana2028 has yet to set a starting rate.</p>
+<p><strong>22.65% is the estimate for those two taxes alone.</strong> It assumes people keep buying the same amount. Find $500 million in annual savings and the estimate falls to <strong>20.36%</strong>. If taxable spending drops 10% without any extra savings, the estimate rises to <strong>25.17%</strong>.</p>
+<p>What would the whole plan cost? Three figures are still open.</p>
+<ul>
+  <li><strong>Corporate income tax.</strong> Montana <a href="https://static.legmt.gov/Divisions/LFD/Revenue/Volume-2/2029-Biennium/Vol2-Revenue-Estimate-as-Adopted-29Bi.pdf#page=11">projects $319.7 million</a> for fiscal 2027. If every dollar had to be replaced, the estimate would rise to 24.12% before the next two changes. The actual share depends on which companies qualify.</li>
+  <li><strong>Garbage service.</strong> <a href="https://mca.legmt.gov/bills/mca/title_0070/chapter_0130/part_0410/section_0080/0070-0130-0410-0080.html">Cities can use fees or levies.</a> Count only what’s left after removing any costs already covered in the property tax figure. Every extra $100 million adds about 0.46 percentage points at the original spending level.</li>
+  <li><strong>Business purchases.</strong> Count eligible purchases for a company’s own use once. Any sales beyond the household and visitor estimate spread the cost over more purchases, bringing the rate down.</li>
+</ul>
+<p>The calculator lets you test all three. Montana2028 has yet to set a starting rate.</p>
 <p>Once public services and reserves are funded, a surplus could support a dividend for Montanans. The break-even estimates above leave no money for a dividend.</p>
 <p>Montana's <a href="https://mca.legmt.gov/bills/mca/title_0000/article_0080/part_0010/section_0160/0000-0080-0010-0160.html">constitution</a> limits a general statewide sales or use tax to 4%. If that limit applies to Flux Tax, a higher rate would require <a href="https://archive.legmt.gov/content/Committees/Interim/2025-2026/RIC/Meetings/November_12_13_2025/Constitutional-Limit-on-Sales-Tax-FINAL.pdf#page=2">voters to approve a constitutional amendment</a>. At 4%, the original purchases would bring in around $874 million, leaving <strong>$4.08 billion unfunded</strong>.</p>
 <p>For comparison, the <a href="https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=235">levy on class 4.1 primary residences</a> alone is about $594 million. A 2.72% rate could cover that amount on the original sales estimate. This narrower option keeps income tax and other property taxes, including separately classified agricultural homes and rentals. It assumes a way to send replacement funds back to each affected community.</p>
 
-<h2>How much comes from outside Montana?</h2>
+<h2 id="outside">How much comes from outside Montana?</h2>
 <p>Visitors spent an estimated <a href="https://scholarworks.umt.edu/itrr_pubs/503/">$5.64 billion in Montana in 2025</a>. If 65% of their purchases qualify, a 4% tax could bring in about $137 million after collection losses. That money is already in the consumption tax total.</p>
 <p>The <a href="public-lands.html">resource proposal</a> could raise about $128 million a year after costs and a reserve. Roughly $72 million of that estimate relates to oil and coal shipped outside Montana. Producers would owe the charge. How much they could pass on to buyers is unknown.</p>
 <p>Together, about <strong>$209 million</strong> is tied to visitors and exports. How much would Montana actually gain? Full repeal also gives up taxes people outside Montana already pay. In 2025, <a href="https://www.bber.umt.edu/pubs/seminars/2026/SalesTaxJeffMichael2026.pdf#page=10">22% of residential property tax payments</a> came from bills mailed to out-of-state addresses. A mailing address can differ from a person's residence. The net change in outside money is still uncertain.</p>
@@ -78,7 +105,7 @@
 
 <section id="calculator" aria-labelledby="calc-heading">
   <h2 id="calc-heading">What would bring the rate down?</h2>
-  <p>Try an idea for saving money. Then see what happens if more people choose secondhand goods. You can also test new earnings and decide how much goes toward debt.</p>
+  <p>Start with the workbook estimate for two taxes. Add your assumptions about corporate tax relief, garbage service and business purchases. Then try savings, outside earnings or a drop in spending.</p>
   <form id="budget-controls" hidden>
     <fieldset>
       <legend>Which taxes would go away?</legend>
@@ -88,8 +115,8 @@
       </div>
     </fieldset>
     <label class="budget-slider" for="flux-rate">Rate to test <output id="flux-rate-label" for="flux-rate"></output></label>
-    <input type="range" min="0" max="35" step="0.01" value="4" id="flux-rate" aria-describedby="rate-notice">
-    <div class="budget-limits" aria-hidden="true"><span>0%</span><span>35%</span></div>
+    <input type="range" min="0" max="40" step="0.01" value="4" id="flux-rate" aria-describedby="rate-notice">
+    <div class="budget-limits" aria-hidden="true"><span>0%</span><span>40%</span></div>
     <div class="budget-limits" id="rate-notice">Rates above the 4% general statewide limit are hypothetical.</div>
     <button type="button" id="try-required">Round up to cover costs</button>
     <button type="button" id="try-limit">Try 4%</button>
@@ -97,7 +124,17 @@
     <input type="range" min="0" max="30" step="1" value="0" id="purchases">
     <div class="budget-limits" aria-hidden="true"><span>0%</span><span>30%</span></div>
     <fieldset id="full-controls">
-      <legend>Full repeal assumptions</legend>
+      <legend>What would change the estimate?</legend>
+      <p>These three amounts are still unknown. Each starts at zero so you can see how much it changes the rate.</p>
+      <label class="budget-slider" for="corporate-share">Share of corporate income tax to replace <output id="corporate-label" for="corporate-share"></output></label>
+      <input type="range" min="0" max="100" step="1" value="0" id="corporate-share" aria-describedby="corporate-note">
+      <div class="budget-limits" id="corporate-note">100% replaces all $319.7 million in projected receipts.</div>
+      <label class="budget-slider" for="garbage-cost">Additional annual cost of garbage service <output id="garbage-label" for="garbage-cost"></output></label>
+      <input type="range" min="0" max="500" step="1" value="0" id="garbage-cost" aria-describedby="garbage-note">
+      <div class="budget-limits" id="garbage-note">Exclude costs already in the property tax total.</div>
+      <label class="budget-slider" for="business-sales">Extra taxable business purchases per year <output id="business-label" for="business-sales"></output></label>
+      <input type="range" min="0" max="10000" step="10" value="0" id="business-sales" aria-describedby="business-note">
+      <div class="budget-limits" id="business-note">Enter new sales after collection costs, before any drop in spending. Exclude resale inventory and purchases already counted.</div>
       <label class="budget-slider" for="savings">Other annual savings <output id="savings-label" for="savings"></output></label>
       <input type="range" min="0" max="1000" step="1" value="0" id="savings">
       <div class="budget-limits" aria-hidden="true"><span>$0</span><span>$1 billion</span></div>
@@ -129,19 +166,25 @@
     <div class="budget-result" role="status" aria-atomic="true">
       <span>Estimated break-even rate</span>
       <strong id="needed-rate"></strong>
-      <span id="balance-caption"></span>
+      <span id="scenario-basis"></span><br>
+      <span id="balance-caption"></span> <span id="tested-rate"></span>
       <strong id="balance-value"></strong>
       <div class="budget-meter" aria-hidden="true"><span></span></div>
       <span id="coverage"></span>
     </div>
+    <p id="household-link"><a id="household-rate" href="index.html#numbers">Try this estimate on your household bill</a></p>
     <p id="purchase-example"></p>
     <dl class="budget-lines">
-      <div><dt>Taxes to replace</dt><dd id="tax-target"></dd></div>
+      <div><dt id="target-label">Individual income and property taxes</dt><dd id="tax-target"></dd></div>
+      <div><dt>Corporate income tax to replace</dt><dd id="corporate-cost"></dd></div>
+      <div><dt>Additional garbage funding</dt><dd id="garbage-total"></dd></div>
       <div><dt>Net resources and export profits</dt><dd id="net-resources"></dd></div>
       <div><dt>Set aside for debt</dt><dd id="to-debt"></dd></div>
       <div><dt>AI savings after costs</dt><dd id="ai-net"></dd></div>
       <div><dt>Other annual savings</dt><dd id="other-savings"></dd></div>
       <div><dt>Needed from Flux Tax</dt><dd id="flux-need"></dd></div>
+      <div><dt>Taxable sales after adjustments</dt><dd id="sales-base"></dd></div>
+      <div><dt>Extra business sales in that total</dt><dd id="business-base"></dd></div>
       <div><dt>Consumption tax collected</dt><dd id="sales-total"></dd></div>
       <div><dt>Visitor share within that total</dt><dd id="visitor-tax"></dd></div>
       <div><dt>Annual savings for a one-point cut</dt><dd id="one-point"></dd></div>
@@ -149,16 +192,16 @@
     <p id="rate-limit"></p>
     <button type="reset">Reset estimates</button>
   </form>
-  <noscript><p>With the estimates shown above and a 4% rate, the model collects $874 million toward a $4.95 billion need. The workbook below also works without browser scripts.</p></noscript>
+  <noscript><p>At 4%, the two-tax estimate collects $874 million toward a $4.95 billion need before corporate relief, garbage costs or extra business purchases. The workbook below also works without browser scripts.</p></noscript>
   <details class="budget-method">
     <summary>Where do these figures come from?</summary>
     <p>The fiscal 2027 target uses projected income tax and statewide property levies. Starting with <a href="https://fred.stlouisfed.org/release/tables?eid=216760&amp;rid=391">2025 household spending</a> and visitor spending, the model estimates which purchases qualify. It allows 5% for uncollected tax and 1.5% for retailers, leaving an effective sales base of $21.85 billion. A <a href="https://archive.legmt.gov/content/Committees/Interim/2025-2026/RIC/Meetings/November_12_13_2025/DOR-Sales-Tax-Memo.pdf#page=2">broader state estimate</a> covers different purchases.</p>
-    <p>The workbook shows the starting estimates. This page also lets you test higher rates, additional recurring savings after costs and a drop in taxable spending by residents and visitors alike. These are scenarios. The rate button rounds up to the next hundredth of a percentage point when needed to cover costs.</p>
+    <p>In the workbook, Budget shows what it takes to replace individual income and property taxes. Scenario lets you test corporate tax relief, garbage funding and additional business sales, then see the effect on your household. The slider limits are there to test ideas. A drop in spending applies to residents, visitors and businesses alike. The rate button rounds up to the next hundredth of a percentage point when needed to cover costs.</p>
     <p>The resource example assumes an additional 5% charge on extraction, $1 per megawatt-hour of wind and solar power and $5 per thousand board feet of timber. It applies those charges to 75% of the modeled production, deducts administration costs and sets aside 10% of the remainder. None of these rates has been adopted.</p>
     <p>The debt slider applies to the estimated oil and coal export share and any new public business profits. The oil share uses a 2016 estimate. Shipment patterns and prices can change. Visitor payments remain part of Flux Tax. Spending the same dollar on debt and tax relief would overstate what Montana can afford.</p>
     <p>The AI test treats 90% of the state's fiscal 2025 general fund Medicaid spending as claims. It applies Montana's historical 2.5% monetary loss estimate and tests additional prevention beyond current controls. The comparison excludes new land management costs, assumes no net change in tax administration costs and counts no speculative staff time savings.</p>
   </details>
-  <p><a href="Montana2028-Resource-Revenue.xlsx" download>Download the estimates, sources and editable calculations (Excel)</a></p>
+  <p><a href="Montana2028-Resource-Revenue.xlsx" download>Download the state budget, household calculator and sources (Excel)</a></p>
   <div class="ask"><strong>What would you change to bring the rate down?</strong> Where could Montana earn more or spend less? Share your idea and what you think it could be worth each year.</div>
 </section>
 <section id="policy-comments" data-doc="montana2028_flux_tax" data-title="Flux Tax"></section>
@@ -170,7 +213,11 @@
 <p><a href="paying-down-debt.html">How outside income and AI can help pay down public debt</a></p>
 </section>
 </main>
-<footer><div class="wrap">Montana 2028</div></footer>
+<footer class="end"><div class="page-width">
+  <a class="wordmark" href="index.html">Montana 2028</a>
+  <p>Government exists to protect your freedom, not to manage your life.</p>
+  <p><a href="index.html#issues">All proposals</a> · <a href="index.html#how">How to comment</a> · <a href="#top">Back to top</a></p>
+</div></footer>
 <script data-goatcounter="https://montana2028.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>

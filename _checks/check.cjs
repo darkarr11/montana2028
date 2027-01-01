@@ -1,0 +1,411 @@
+// Serve the checkout directly from files, use an in-memory Firebase fixture, and
+// block network connections, form posts, service workers and background lookups.
+'use strict';
+const assert = require('node:assert/strict');
+const path = require('node:path');
+const fs = require('node:fs');
+const { chromium } = require('playwright');
+const root = path.resolve(__dirname, '..');
+const stub = fs.readFileSync(path.join(__dirname, 'preview-bt.js'), 'utf8');
+const origin = 'https://mt-site.test';
+const home = origin + '/';
+const pages = fs.readdirSync(root).filter(f => f.endsWith('.html')).map(f => f.slice(0, -5));
+const topics = pages.filter(slug => !['index','cost-of-living','paying-for-montana','law-and-order'].includes(slug));
+const story = ['bill', 'deal', 'numbers', 'pays', 'ask'];
+const linkGraph = new Map();
+const scripts = new Set(), errors = [];
+const json = process.argv.includes('--json'), blabsOnly = process.argv.includes('--blabs-only');
+const checks = [];
+function log(...args) { if (!json) console.log(...args); }
+const url = page => page === 'index' ? home : home + page + '.html';
+function offline(route) {
+  const req = route.request(), u = new URL(req.url());
+  if (req.method() === 'GET') {
+    if (u.origin === origin) {
+      const file = path.resolve(root, decodeURIComponent(u.pathname.slice(1)) || 'index.html');
+      if (u.pathname === '/favicon.ico' && !fs.existsSync(file)) return route.fulfill({status:204});
+      if (file.startsWith(root + path.sep) && fs.existsSync(file) && fs.statSync(file).isFile()) {
+        const headers = {'Content-Security-Policy':"connect-src 'none'; form-action 'none'; object-src 'none'"};
+        return route.fulfill({path:file, headers});
+      }
+    }
+    if (u.origin === 'https://www.gstatic.com' && /^\/firebasejs\/[^/]+\/firebase-(app|auth|firestore)-compat\.js$/.test(u.pathname)) {
+      scripts.add(path.basename(u.pathname));
+      return route.fulfill({contentType:'text/javascript', body:u.pathname.endsWith('firebase-app-compat.js') ? stub : ''});
+    }
+    if (u.origin === 'https://gc.zgo.at' && u.pathname === '/count.js')
+      return route.fulfill({contentType:'text/javascript', body:''});
+  }
+  errors.push('Unexpected request blocked ' + req.method() + ' ' + u.href);
+  return route.abort();
+}
+
+async function inspect(page, slug, width) {
+  await page.goto(url(slug));
+  const info = await page.evaluate(async () => {
+    await document.fonts.ready;
+    const policy = document.querySelector('#policy');
+    return {
+      fixture: window.montanaPreview === true,
+      ids: [...document.querySelectorAll('[id]')].map(el => el.id),
+      links: [...document.links].map(a => a.href),
+      key: policy?.dataset.doc,
+      guide: document.querySelector('.bt-guide a[href="https://blabbertree.com/"]')?.textContent.trim().toLowerCase() === 'powered by blabbertree',
+      directory: [...document.querySelectorAll('#issues li a')].map(el => el.getAttribute('href')),
+      blab: document.querySelectorAll('.m28-blab-btn').length,
+      comment: document.querySelector('#policy-comments .policy-comment-form')?.closest('[data-doc]')?.dataset.doc,
+      overflow: document.documentElement.scrollWidth - innerWidth,
+      images: [...document.images].filter(im => im.loading !== 'lazy' && !im.naturalWidth).map(im => im.src),
+      tables: [...document.querySelectorAll('main table')].filter(t => t.getClientRects().length &&
+        (t.getBoundingClientRect().left < -1 || t.getBoundingClientRect().right > innerWidth + 1)).map(t => t.outerHTML.slice(0,120)),
+      h1: document.querySelector('h1')?.innerText.trim(),
+      heading: document.title
+    };
+  });
+  const where = slug + ' at ' + width + 'px';
+  assert(info.fixture, where + ' Firebase stub not installed');
+  assert(info.h1 && info.heading, where + ' needs a title and heading');
+  assert(info.overflow <= 1, where + ' page overflows by ' + info.overflow + 'px');
+  assert.deepEqual(info.images, [], where + ' broken images');
+  assert.deepEqual(info.tables, [], where + ' table outside viewport');
+  assert.equal(info.ids.length, new Set(info.ids).size, where + ' duplicate IDs ' + info.ids.filter((id,i) => info.ids.indexOf(id) !== i));
+  assert(info.guide && info.blab === 1, where + ' missing Blabbertree credit or selection control');
+  assert.equal(info.key, 'montana2028_' + (slug === 'index' ? 'home' : slug.replaceAll('-', '_')), where + ' discussion key');
+  if (topics.includes(slug)) assert.equal(info.comment, info.key, where + ' comment form');
+  if (width === 1280) linkGraph.set(slug + '.html', {ids:new Set(info.ids), links:info.links,directory:info.directory});
+}
+
+function checkLinks() {
+  const edges = new Map();
+  let total = 0;
+  for (const [from, info] of linkGraph) {
+    edges.set(from, new Set());
+    for (const link of info.links) {
+      const u = new URL(link);
+      if (![origin, 'https://montana2028.com', 'https://www.montana2028.com'].includes(u.origin)) continue;
+      const file = decodeURIComponent(u.pathname.slice(1)) || 'index.html';
+      assert(fs.existsSync(path.join(root, file)), from + ' missing local file ' + link);
+      if (linkGraph.has(file)) {
+        edges.get(from).add(file);
+        if (u.hash) assert(linkGraph.get(file).ids.has(decodeURIComponent(u.hash.slice(1))), from + ' missing fragment ' + link);
+      }
+      total++;
+    }
+  }
+  const directory = linkGraph.get('index.html').directory;
+  assert.deepEqual(directory.slice().sort(), topics.map(t=>t+'.html').sort(), 'List each proposal once on the homepage');
+  const seen = new Set(['index.html']);
+  for (const from of seen) for (const to of edges.get(from)) seen.add(to);
+  const missing = topics.filter(t => !seen.has(t + '.html'));
+  assert.deepEqual(missing, [], 'Orphaned proposals');
+  log('PASS', total, 'internal links and all', topics.length, 'proposals reachable from the homepage.');
+}
+
+async function navigation(page) {
+  await page.goto(home);
+  const order = await page.evaluate(ids => [...document.querySelectorAll('[id]')].map(n => n.id).filter(id => ids.includes(id)), story);
+  assert.deepEqual(order, story, 'Homepage reading order');
+  for (const id of [...story, 'issues', 'how']) {
+    const selector = 'a[href$="#' + id + '"]';
+    const menu = page.locator('header :is(button[aria-expanded=false],details:not([open]) > summary):visible').first();
+    if (await page.locator('header ' + selector).count() || story.includes(id)) {
+      const nav = page.locator('header ' + selector + ':visible, nav ' + selector + ':visible').first();
+      if (!await nav.isVisible() && await menu.isVisible()) await menu.click();
+      const anchor = await nav.isVisible() ? nav : page.locator(selector + ':visible').first();
+      if (await anchor.isVisible()) await anchor.click();
+      else {
+        assert(!story.includes(id), 'Missing homepage link #' + id);
+        await page.goto(home + '#' + id);
+      }
+    } else {
+      // The article pages can be the only callers of these two anchors.
+      const anchor = page.locator(selector + ':visible').first();
+      if (await anchor.isVisible()) await anchor.click();
+      else await page.goto(home + '#' + id);
+    }
+    await page.waitForURL(u => u.hash === '#' + id && ['/', '/index.html'].includes(u.pathname));
+    await page.waitForFunction(hash => {
+      const target = document.getElementById(hash);
+      if (!target) return false;
+      const rect = target.getBoundingClientRect();
+      return rect.top >= -2 && rect.top < innerHeight && rect.bottom >= 0;
+    }, id);
+    if (id === 'numbers') {
+      const field = page.locator('input#property-tax');
+      await page.waitForFunction(() => {
+        const el = document.querySelector('input#property-tax');
+        if (!el) return false;
+        const rect = el.getBoundingClientRect();
+        return rect.top >= 0 && rect.bottom <= innerHeight && document.elementFromPoint(rect.x + rect.width/2, rect.y + rect.height/2) === el;
+      });
+      assert(await field.isEditable(), 'First household input is not editable');
+    }
+  }
+}
+
+async function bookmarks(page) {
+  for (const [hash, slug] of [
+    ['property-tax','property-tax'],['flux-tax','flux-tax'],['budget','paying-down-debt'],
+    ['cost-of-living','cost-of-living'],['law-and-order','law-and-order'],['judicial-overhaul','law-and-order'],
+    ['paying-for-montana','paying-for-montana']
+  ]) {
+    await page.goto(home + '#' + hash, {waitUntil:'commit'});
+    await page.waitForURL(url(slug));
+  }
+}
+
+// Accept display rounding to whole dollars or cents. Check numbers rather than copy.
+async function amounts(page, expected, label) {
+  const text = (await page.locator('#results').innerText()).replace(/,/g,'');
+  assert.doesNotMatch(text, /\b(?:NaN|Infinity|undefined)\b/, label);
+  const displayed = [...text.matchAll(/\$\s*([\d]+(?:\.\d+)?)/g)].map(m => Number(m[1]));
+  for (const value of expected)
+    assert(displayed.some(n => Math.abs(n - value) <= 0.50), label + ' missing $' + value + ' on page');
+  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), label + ' overflows viewport');
+}
+async function numbers(page) {
+  await page.goto(home + '#numbers');
+  const field = id => page.locator('input#' + id);
+  for (const [id, amount] of Object.entries({'property-tax':3600, 'income-tax':2800, garbage:240, spending:6000})) {
+    assert.equal(Number((await field(id).inputValue()).replace(/,/g,'')), amount, 'Example value for ' + id);
+    assert(await field(id).evaluate(el => el.labels.length || el.hasAttribute('aria-label') || el.hasAttribute('aria-labelledby')), 'Missing label ' + id);
+  }
+  await amounts(page, [6640, 1359, 5281, 6640/.2265], 'Household example');
+  await field('spending').fill('40000');
+  await amounts(page, [9060, 2420], 'Household pays more');
+  await field('garbage').fill('0');
+  await amounts(page, [6400, 2660], 'No garbage charge');
+  await field('spending').fill('0');
+  await field('property-tax').fill('0');
+  await field('income-tax').fill('3125');
+  await amounts(page, [3125, 3125/.2265], 'Renter, zero taxable purchases');
+  await field('income-tax').fill('0');
+  await amounts(page, [0], 'All zero');
+  await field('spending').fill('1000');
+  await field('rate').fill('11.25');
+  await amounts(page, [112.5], 'Custom rate');
+  await field('rate').fill('-1');
+  assert(await page.locator('#input-error').isVisible(), 'Negative rate must be rejected');
+  await page.locator('#restore').click();
+  await amounts(page, [6640, 1359, 5281, 6640/.2265], 'Reset household');
+  await page.goto(url('flux-tax') + '#calculator');
+  const rate = page.locator('#needed-rate');
+  assert.equal(await rate.textContent(), '22.65%', 'State base rate');
+  for (const [id, value, expected] of [
+    ['corporate-share','100','24.12%'],
+    ['garbage-cost','100','24.57%'],
+    ['business-sales','1000','23.50%']
+  ]) {
+    await page.locator('#' + id).fill(value);
+    assert.equal(await rate.textContent(), expected, 'State ' + id);
+  }
+  await page.locator('#budget-controls [type=reset]').click();
+  await page.waitForFunction(() => document.querySelector('#needed-rate').textContent === '22.65%');
+  await page.locator('#savings').fill('500');
+  assert.equal(await rate.textContent(), '20.36%', 'State savings');
+  const transfer = page.locator('a[href*="rate="][href$="#numbers"]').first();
+  assert(await transfer.isVisible(), 'State to household scenario link');
+  assert.equal(Number(new URL(await transfer.getAttribute('href'), page.url()).searchParams.get('rate')), 20.36);
+  await transfer.click();
+  await page.waitForURL(u => u.hash === '#numbers' && Number(u.searchParams.get('rate')) === 20.36);
+  await amounts(page, [6000*.2036, 6640-6000*.2036, 6640/.2036], 'State rate applied to household');
+  await page.goto(url('flux-tax') + '?plan=primary#calculator');
+  assert(await page.locator('input[value=primary]').isChecked());
+  assert.equal(await rate.textContent(), '2.72%', 'Primary residence comparison');
+}
+
+async function comment(page, slug) {
+  const form = page.locator('.policy-comment-form');
+  await form.locator('[name=state]').selectOption('Montana');
+  const message = 'Offline ' + slug;
+  await form.locator('[name=comment]').fill(message);
+  await form.locator('[type=submit]').click();
+  const result = await page.locator('.policy-comment').innerText();
+  for (const word of [message, 'Montana', 'Anonymous']) assert(result.includes(word), slug + ' simulated general comment missing ' + word);
+}
+// Replay a fresh Firestore snapshot against the first passage. The second selection
+// must stay intact even if existing highlights are updated during a mouse drag.
+async function snapshot(page, label) {
+  await page.evaluate(async label => {
+    if (!window.montanaPreview || location.hostname !== 'mt-site.test') throw Error('Fixture only');
+    const topic = document.querySelector('#policy').dataset.doc;
+    const db = firebase.firestore().collection('blabs');
+    const first = await new Promise(resolve => db.where('docKey','==',topic).onSnapshot(rows => resolve(rows[0].data())));
+    const id = 'snapshot' + label;
+    await db.doc(id).set({...first, id, text:label, timestamp:first.timestamp + 1});
+  }, label);
+}
+async function mouseSelect(page, p, concurrent, overlapping = false) {
+  // Use a DOM range only to measure glyph locations. Chromium creates the actual
+  // selection with mouse input. Never force a click through a covered element.
+  const pos = await p.evaluate(async (el, overlapping) => {
+    el.scrollIntoView({block:'center', behavior:'instant'});
+    await Promise.allSettled(document.getAnimations().filter(a => a.effect?.target?.matches('.m28-panel')).map(a => a.finished));
+    const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    const r = document.createRange();
+    let node;
+    while ((node = walk.nextNode())) {
+      if (node.parentElement.closest('a,button') || (!overlapping && node.parentElement.closest('mark'))) continue;
+      let start, stop;
+      for (let i=0; i<node.length; i++) {
+        r.setStart(node,i); r.setEnd(node,i+1);
+        const rect = r.getBoundingClientRect();
+        const y = rect.top + rect.height / 2, x = rect.left + rect.width / 2;
+        if (!rect.width || !el.contains(document.elementFromPoint(x,y))) { start = null; continue; }
+        if (!start || Math.abs(start.y - y) > 1) start = {x:rect.left + 0.5, y};
+        stop = rect.right - 0.5;
+        if (stop - start.x > (overlapping ? 100 : 135)) return {...start, stop};
+      }
+    }
+    throw Error('No draggable text on screen: ' + el.innerText.slice(0,40));
+  }, overlapping);
+  const selected = () => page.evaluate(() => getSelection().toString().trim().replace(/\s+/g,' '));
+  const mark = concurrent ? await page.locator('#policy mark.m28-hl').first().elementHandle() : null;
+  await page.mouse.move(pos.x, pos.y);
+  await page.mouse.down();
+  try {
+    if (concurrent) {
+      assert.equal(await selected(), '', 'Mouse down already had a selection');
+      await snapshot(page, 'Mouse down');
+      // On the redesign the old DOM must not change while the pointer is down.
+      assert(await mark.evaluate(el => el.isConnected), 'Highlight replaced on pointer down');
+    }
+    await page.mouse.move((pos.x + pos.stop)/2, pos.y, {steps:5});
+    if (concurrent) {
+      const during = await selected();
+      assert(during.length > 2, 'Mouse did not begin selection');
+      await snapshot(page, 'During drag');
+      assert.equal(await selected(), during, 'Concurrent snapshot cleared selection mid-drag');
+    }
+    await page.mouse.move(pos.stop, pos.y, {steps:5});
+  } finally { await page.mouse.up(); }
+  const quote = await selected();
+  assert(quote.length > 5, 'Mouse drag failed');
+  if (concurrent) {
+    await snapshot(page, 'After drag');
+    assert.equal(await selected(), quote, 'Concurrent snapshot cleared selection after drag');
+  }
+  return quote;
+}
+async function overlappingDrag(page) {
+  await page.goto(url('housing'));
+  const p = page.locator('#policy p.headline').first();
+  await p.evaluate(el => {
+    const n = [...el.childNodes].find(child => child.nodeType===Node.TEXT_NODE && child.length > 32);
+    el.scrollIntoView({block:'center',behavior:'instant'});
+    window.getSelection().setBaseAndExtent(n,0,n,32);
+  });
+  const panel = page.locator('.m28-panel.open');
+  await page.locator('.m28-blab-btn.show').click();
+  await panel.locator('.m28-new textarea').fill('Initial');
+  await panel.locator('.m28-new .m28-post').click();
+  await panel.locator('.m28-body').filter({hasText:'Initial'}).waitFor();
+  const oldMark = p.locator('mark.m28-hl').first();
+  const selected = await mouseSelect(page, oldMark, true, true);
+  await page.locator('.m28-blab-btn.show').click();
+  assert.equal(await panel.locator('.m28-quote').textContent(), '“' + selected + '”');
+  await panel.locator('.m28-new textarea').fill('Nested selection');
+  await panel.locator('.m28-new .m28-post').click();
+  await panel.locator('.m28-body').filter({hasText:'Nested selection'}).waitFor();
+  await panel.locator('.m28-close').click();
+  assert.equal(await p.locator('.m28-badge').count(),2);
+}
+async function blabs(page, slug, drag) {
+  const paragraphs = page.locator('#policy p');
+  const passages = await paragraphs.evaluateAll(nodes => nodes.flatMap((p, i) => {
+    if (!p.getClientRects().length || p.closest('nav, form, button, .kicker, [data-no-blab], .bt-guide, #issues, .proposal-list, details, .policy-comment-form')) return [];
+    // Leave room at the right for the open discussion panel in the desktop test.
+    if (innerWidth >= 1000 && p.getBoundingClientRect().left + 160 >= innerWidth - 420) return [];
+    const node = [...p.childNodes].find(n => n.nodeType === Node.TEXT_NODE && n.data.trim().length >= 27);
+    return node ? [{i, quote:node.data.trim().slice(0, 27).trim()}] : [];
+  }).slice(0,2));
+  assert.equal(passages.length, 2, slug + ' needs two annotatable paragraphs');
+  const panel = page.locator('.m28-panel.open');
+  for (const [index, {i, quote}] of passages.entries()) {
+    const p = paragraphs.nth(i);
+    await p.scrollIntoViewIfNeeded();
+    const expected = drag ? await mouseSelect(page,p,index === 1) : await p.evaluate((el, text) => {
+      const node = [...el.childNodes].find(n => n.nodeType === Node.TEXT_NODE && n.data.includes(text));
+      const start = node.data.indexOf(text);
+      window.getSelection().setBaseAndExtent(node, start, node, start + text.length);
+      return text.replace(/\s+/g,' ');
+    }, quote);
+    await page.locator('.m28-blab-btn.show').click();
+    assert.equal(await panel.locator('.m28-quote').textContent(), '“' + expected + '”');
+    await panel.locator('.m28-new textarea').fill('Offline ' + i);
+    await panel.locator('.m28-new .m28-post').click();
+    await panel.locator('.m28-body').filter({hasText:'Offline ' + i}).waitFor();
+    if (!drag && index === 0) {
+      await panel.locator('.m28-next').click();
+      await panel.waitFor({state:'hidden'});
+    } else if (drag && index === 0 && page.viewportSize().width >= 1000)
+      assert(await panel.isVisible(), 'Expected panel to stay open for the next selection');
+    else await panel.locator('.m28-close').click();
+  }
+  for (const [index,{i}] of passages.entries()) {
+    const expected = ['Offline ' + i];
+    if (drag && index === 0) expected.push('Mouse down','During drag','After drag');
+    const badge = paragraphs.nth(i).locator('.m28-badge[data-count="' + expected.length + '"]');
+    await badge.evaluate(el => el.scrollIntoView({block:'center', behavior:'instant'}));
+    await badge.click();
+    assert.deepEqual((await panel.locator('.m28-body').allTextContents()).sort(), expected.sort());
+    await panel.locator('.m28-close').click();
+  }
+}
+
+async function run() {
+  const browser = await chromium.launch({channel:'chrome',headless:true,args:['--disable-background-networking','--host-resolver-rules=MAP * ~NOTFOUND']});
+  try {
+    const context = await browser.newContext({serviceWorkers:'block', reducedMotion:'reduce'});
+    await context.route('**/*', offline);
+    const page = await context.newPage();
+    page.setDefaultTimeout(4500);
+    page.on('pageerror', e => errors.push(page.url() + ' ' + e.message));
+    async function test(label, check) {
+      try { await check(); checks.push({label,ok:true}); }
+      catch (e) {
+        const reason = e.message.slice(0,550);
+        checks.push({label,ok:false,reason});
+        errors.push(label + ' ' + reason);
+      }
+    }
+    for (const width of blabsOnly ? [1280,390] : [1280, 768, 390, 320]) {
+      const before = errors.length;
+      await page.setViewportSize({width, height:844});
+      if (!blabsOnly) {
+        for (const slug of pages) await test(slug + ' ' + width, () => inspect(page, slug, width));
+        if (width === 1280) {
+          await test('Links', checkLinks);
+          await test('Legacy bookmarks', () => bookmarks(page));
+        }
+        await test('Navigation ' + width, () => navigation(page));
+        await test('Numbers ' + width, () => numbers(page));
+      }
+      if ([1280,390].includes(width)) {
+        if (width === 1280) await test('Mouse down on previous Housing highlight, panel open + three snapshots', () => overlappingDrag(page));
+        for (const slug of ['index','property-tax','housing']) {
+          for (const drag of [false,true]) await test((drag ? 'Mouse + snapshots ' : 'Selection ') + slug + ' ' + width, async () => {
+            await page.goto(url(slug));
+            assert(await page.evaluate(() => window.montanaPreview === true));
+            await blabs(page, slug, drag);
+            if (!drag && topics.includes(slug)) await comment(page, slug);
+          });
+        }
+      }
+      log(errors.length === before ? 'PASS' : 'FAIL', width + 'px' +
+        (blabsOnly ? '' : ', ' + pages.length + ' pages, anchor navigation and both calculators') +
+        ([1280,390].includes(width) ? ', repeated Blabs, mouse drag with snapshots and general comments' : ''));
+      if (!json && errors.length > before) console.error(errors.slice(before).join('\n'));
+    }
+    assert.equal(scripts.size, 3, 'Firebase scripts intercepted');
+    assert.equal(errors.length, 0, 'Offline errors');
+    log('PASS offline, no network or real posts.');
+  } finally { await browser.close(); }
+}
+run().catch(e => {
+  if (!json) console.error(e);
+  if (!errors.length) errors.push(e.message);
+  process.exitCode = 1;
+}).finally(() => {
+  if (json) console.log(JSON.stringify({ok:!errors.length,checks,errors}, null, 2));
+});

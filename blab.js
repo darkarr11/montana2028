@@ -83,7 +83,7 @@
   }
 
   function touchesNavigation(range) {
-    return [].some.call(policy.querySelectorAll('#issues, .proposal-list, .bt-guide'), function (el) { return range.intersectsNode(el); });
+    return [].some.call(policy.querySelectorAll('#issues, .proposal-list, .bt-guide, [data-no-blab]'), function (el) { return range.intersectsNode(el); });
   }
 
   /* Policy text -> {exact,prefix,suffix}. Text inside someone's comment ->
@@ -279,6 +279,7 @@
       if (!me) { form.querySelector('.m28-post').textContent = 'Not connected. Try again'; return; }
       var st = form.querySelector('input[name="stance"]:checked');
       var data = build({ text: text, stance: st ? st.value : 'context' });
+      var submittedPanel = panelBody.contains(form) ? panelVersion : null;
       var btn = form.querySelector('.m28-post'); btn.disabled = true; btn.textContent = 'Posting...';
       db.collection('blabs').doc(data.id).set(data).then(function () {
         notify(data);
@@ -287,6 +288,10 @@
         var slot = form.closest('.m28-reply-slot');
         if (slot) slot.innerHTML = '';
         refresh();
+        // The write can finish after a new selection, a close or another thread.
+        if (submittedPanel === panelVersion && panel.classList.contains('open')) {
+          nextPassage.hidden = false;
+        }
       }).catch(function () {
         btn.disabled = false; btn.textContent = 'Post failed, try again';
       });
@@ -400,9 +405,28 @@
   panel.innerHTML = '<div class="m28-panel-head"><span>Discussion</span><button type="button" class="m28-close" aria-label="Close">&times;</button></div><div class="m28-panel-body"></div>';
   document.body.appendChild(panel);
   var panelBody = panel.querySelector('.m28-panel-body');
-  var openKey = null, pendingAnchor = null;
+  var openKey = null, pendingAnchor = null, panelVersion = 0;
+  var nextPassage = document.createElement('button');
+  nextPassage.className = 'm28-next';
+  nextPassage.type = 'button';
+  nextPassage.textContent = 'Blab another passage';
+  nextPassage.hidden = true;
+  panel.insertBefore(nextPassage, panelBody);
+  nextPassage.addEventListener('click', function () {
+    closePanel();
+    window.getSelection().removeAllRanges();
+    policy.setAttribute('tabindex', '-1');
+    policy.focus({preventScroll:true});
+    checkSelection();
+  });
+  function resetPanel() {
+    panelVersion++;
+    nextPassage.hidden = true;
+    panelBody.scrollTop = 0;
+  }
   panel.querySelector('.m28-close').addEventListener('click', closePanel);
   function closePanel() {
+    resetPanel();
     var sel = window.getSelection();
     if (sel && panel.contains(sel.anchorNode)) sel.removeAllRanges();
     panel.classList.remove('open'); panel.inert = true; openKey = null; pendingAnchor = null;
@@ -412,6 +436,7 @@
   });
 
   function openThread(key) {
+    if (openKey !== key) resetPanel();
     openKey = key; pendingAnchor = null;
     var list = threadFor(key);
     if (!list.length) return;
@@ -427,6 +452,7 @@
   }
 
   function openNew(anchor) {
+    resetPanel();
     if (anchor.type === 'blab-text') return openOnComment(anchor);
     var key = passageKey(anchor);
     if (blabs.some(function (b) { return isPassage(b) && passageKey(b.anchor) === key; })) return openThread(key);
@@ -460,7 +486,7 @@
   blabBtn.type = 'button'; blabBtn.className = 'm28-blab-btn';
   blabBtn.textContent = 'Blab on this';
   document.body.appendChild(blabBtn);
-  var currentAnchor = null, refreshPending = false;
+  var currentAnchor = null, refreshPending = false, selecting = false;
   function checkSelection() {
     currentAnchor = selectionAnchor();
     blabBtn.classList.toggle('show', !!currentAnchor);
@@ -470,7 +496,18 @@
     cancelAnimationFrame(checkSelection.frame);
     checkSelection.frame = requestAnimationFrame(checkSelection);
   });
-  document.addEventListener('pointerup', function (e) { if (e.target !== blabBtn) checkSelection(); });
+  // A Firestore acknowledgement may arrive between pointerdown and the first
+  // selected character. Replacing text nodes then breaks the next drag.
+  document.addEventListener('pointerdown', function (e) {
+    selecting = policy.contains(e.target) || !!e.target.closest('.m28-body');
+  });
+  function endSelection(e) {
+    selecting = false;
+    if (e.target !== blabBtn) checkSelection();
+  }
+  document.addEventListener('pointerup', endSelection);
+  document.addEventListener('pointercancel', endSelection);
+  window.addEventListener('blur', function () { selecting = false; });
   blabBtn.addEventListener('pointerdown', function (e) { e.preventDefault(); });
   blabBtn.addEventListener('click', function () {
     if (!currentAnchor) return;
@@ -547,7 +584,11 @@
       var key = passageKey(root.anchor);
       openThread(key);
       var hl = [].filter.call(policy.querySelectorAll('mark.m28-hl'), function (mk) { return mk.getAttribute('data-key') === key; })[0];
-      if (hl) hl.scrollIntoView({ block: 'center' });
+      if (hl) {
+        var details = hl.closest('details');
+        if (details) details.open = true;
+        hl.scrollIntoView({ block: 'center' });
+      }
       setTimeout(function () { flash(panelBody); }, 300);
     } else if (general) {
       setTimeout(function () { flash(general); }, 300);
@@ -563,7 +604,7 @@
   /* Re-render, but never wipe a reply someone is in the middle of typing */
   function refresh(force) {
     // Replacing the marks during a live update destroys the browser's selection.
-    refreshPending = !!selectionAnchor();
+    refreshPending = selecting || !!selectionAnchor();
     if (refreshPending) return;
     paintHighlights();
     if (!general || force || !general.querySelector('.m28-reply-slot form')) renderGeneral();

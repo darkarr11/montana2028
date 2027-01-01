@@ -3,42 +3,339 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Montana 2028 | A platform for Montana</title>
-<meta name="description" content="“All political power is vested in and derived from the people.” Read Montana2028’s opening statement and question the proposals for making Montana more affordable.">
+<title>Montana 2028 | End property taxes</title>
+<meta name="description" content="You paid for the house. The county still sends a bill. See the Montana 2028 proposal to end property taxes and calculate what your household would pay under Flux Tax.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://montana2028.com/">
-<meta property="og:title" content="Montana 2028 | A platform for Montana">
-<meta property="og:description" content="“All political power is vested in and derived from the people.” Read Montana2028’s opening statement and question the proposals for making Montana more affordable.">
+<meta property="og:title" content="Montana 2028 | End property taxes">
+<meta property="og:description" content="You paid for the house. The county still sends a bill. See the Montana 2028 proposal to end property taxes and calculate what your household would pay under Flux Tax.">
 <meta property="og:image" content="https://montana2028.com/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=20261231e">
+<meta name="theme-color" content="#f3efe6">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20261231f">
+<link rel="stylesheet" href="montana.css?v=20270101a">
+<script defer src="navigation.js?v=20270101a"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
-<script defer src="blab.js?v=20261231d"></script>
-<script defer src="priorities.js?v=20261231d"></script>
+<script defer src="blab.js?v=20270101a"></script>
+<script defer src="priorities.js?v=20270101a"></script>
+<script defer src="household.js?v=20270101a"></script>
 </head>
-<body>
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html">MONTANA 2028</a>
-    <nav aria-label="Main">
-      <a href="#issues">All issues</a>
-      <a class="how-link" href="#how">How to comment</a>
+<body id="top">
+<a href="#policy" class="skip">Skip to content</a>
+<header class="mast">
+  <div class="page-width">
+    <a class="wordmark" href="#top">Montana 2028</a>
+    <button id="toggle-nav" type="button" hidden aria-label="Open menu" aria-controls="page-nav" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <nav id="page-nav" aria-label="Page">
+      <a href="#bill">The bill</a>
+      <a href="#deal">The deal</a>
+      <a href="#numbers">Your numbers</a>
+      <a href="#pays">Who pays</a>
+      <a href="#ask">Ask them</a>
+      <a href="#issues">All proposals</a>
+      <a class="small-only" href="#how">How to comment</a>
     </nav>
+    <a class="action nav-cta" href="#numbers">Run your bill</a>
   </div>
 </header>
-
-<div class="banner">
-  <img src="banner.jpg" width="2056" height="765" alt="Montana 2028">
-  <p class="banner-tagline">Government exists to protect your freedom, not to manage your life.</p>
-</div>
-
-<main class="launch" id="policy" data-doc="montana2028_home" data-title="Montana 2028">
-  <div class="platform-intro">
-    <h1>“All political power is vested in and derived from the people.”</h1>
+<main class="story" id="policy" data-doc="montana2028_home" data-title="Montana 2028">
+  <section class="opening" aria-labelledby="headline">
+    <div class="page-width">
+      <div>
+        <p class="kicker">First priority · Property tax</p>
+        <h1 id="headline">You paid for the house. <span>The county still sends a bill.</span></h1>
+        <p class="summary-copy">Montana 2028 starts there. End property taxes statewide. The home, the farm, the ranch, the shop. Then end the state income tax. The replacement is voluntary. Keep what you have, buy used or stick to essentials, and you can pay zero in Flux Tax.</p>
+        <div class="actions">
+          <a href="#numbers" class="action">See what comes off your bill</a>
+          <a href="#deal" class="action outline">How the state still gets paid</a>
+        </div>
+        <div class="bt-guide"><span>Highlight a passage to comment.</span> <a href="https://blabbertree.com/">powered by <strong>blabbertree</strong></a></div>
+      </div>
+      <aside class="notice" aria-label="Illustrative property tax notice">
+        <p class="kicker">Notice of property tax</p>
+        <dl>
+          <div><dt>Mortgage left</dt><dd>$0.00</dd></div>
+          <div><dt>This year’s tax</dt><dd class="due">Still due</dd></div>
+          <div><dt>If it goes unpaid</dt><dd>A lien. Possible public auction.</dd></div>
+        </dl>
+        <p>The bank can tell you exactly how much it’ll take to pay off your house. Ask the county the same question.</p>
+        <a href="property-tax.html" class="detail">The property tax proposal</a>
+      </aside>
+    </div>
+  </section>
+  <section id="bill">
+    <div class="page-width">
+      <p class="kicker">The bill</p>
+      <h2>Everybody knows it’s wrong. Here’s what it costs.</h2>
+      <div class="facts">
+        <article>
+          <h3>“Paid off” is a word the bank understands.</h3>
+          <p>Call the bank. They’ll tell you, to the penny, when the house is yours. Call the county and ask the same question. Unpaid property tax can become a lien. Leave it unpaid and a home with no mortgage can still go to <a href="property-tax.html#ownership">public auction</a>.</p>
+        </article>
+        <article>
+          <h3>The rate went down. The dollars went up.</h3>
+          <p>Take <a href="property-tax.html#bill">Plains in Sanders County</a>. From 2025 to 2026 the town’s mill levy fell 13.4%. Taxable value rose from $1,520,152 to $1,986,333. The lower rate still raised an estimated <strong>$59,802 more</strong> across town. What did your own bill do?</p>
+        </article>
+        <article>
+          <h3>A rebate is not a repeal.</h3>
+          <p>In 2025 a qualifying homeowner could get a one-time rebate of up to $400. In 2026 qualifying primary homes and long-term rentals got lower rates. If that helped you make the payment, good. Did anybody tell you when you get to quit making payments?</p>
+        </article>
+      </div>
+      <blockquote>
+        <p>How many times does a man have to earn the house he built?</p>
+        <p>In November 2023 a 67-year-old retired Montana contractor <a href="https://www.ktvq.com/news/local-news/montana-retiree-says-hes-heading-back-to-work-to-cover-rising-property-taxes">told Q2 in Billings</a> he was going back to work to cover the increase. He built the house himself.</p>
+      </blockquote>
+      <a href="property-tax.html" class="detail">Read the full property tax argument</a>
+    </div>
+  </section>
+  <section id="deal" class="tinted">
+    <div class="page-width">
+      <p class="kicker">The deal</p>
+      <h2>End the property tax. Then what pays the bills?</h2>
+      <p class="summary-copy">Four changes work together. Let Montanans keep more of what they earn. Give them a choice about what they pay. Bring money in from outside Montana so the people who live here don’t have to carry the whole load.</p>
+      <ol class="moves">
+        <li>
+          <div>
+            <h3>End the property tax.</h3>
+            <a class="detail" href="property-tax.html#repeal">What comes off your bill</a>
+          </div>
+          <div>
+            <p>No annual tax on the value of the place. Homes, farms, ranches, businesses. Improve it and the government doesn’t send a bigger bill because you did.</p>
+            <p>Say your local bill is $3,840. Of that, $3,600 is property tax and $240 pays for garbage collection. <strong>The whole $3,840 comes off.</strong> Flux Tax pays for the garbage truck. You don’t get a second invoice. Other special assessments are separate.</p>
+            <p>If you rent, the landlord’s tax goes down. Your lease doesn’t rewrite itself. Nobody gets to claim you saved a dime on rent until you actually do.</p>
+            <p>Primary residences account for about $594 million, just 22.4% of statewide levies. Full repeal also ends the bill for out-of-state owners. In 2025, <a href="flux-tax.html#outside">22% of residential property tax payments</a> came from bills mailed outside Montana. Giving that money up is part of the cost.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>End the state income tax.</h3>
+            <a class="detail" href="flux-tax.html">Who qualifies and what changes</a>
+          </div>
+          <div>
+            <p>A renter who never sees a property tax bill still sees what Helena takes out of a paycheck. End Montana’s individual income tax and that money stays with the person who earned it.</p>
+            <p><strong>Zero Montana corporate income tax for Montana-owned companies.</strong> A company based elsewhere could earn the same treatment by investing here. What counts as Montana ownership? How much investment should qualify? Those rules are open for discussion.</p>
+            <p>Next, reduce federal income taxes. Montana 2028 proposes limiting them to constitutional federal expenses and letting Montana’s Legislature decide what qualifies. That would require changes at the federal level. The calculator counts no federal savings.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>A tax you pay only if you want to.</h3>
+            <a class="detail" href="flux-tax.html">How Flux Tax works</a>
+          </div>
+          <div>
+            <p>Keep your kitchen table. Buy one used. Either way, you pay nothing. Choose a new one and the store collects Flux Tax once, at checkout.</p>
+            <p>The choice to buy is <strong>100% voluntary.</strong> The tax applies when a person or business buys a new, nonessential good or service for use. A store stocking a TV for resale pays nothing on that purchase. The customer buying the new TV pays once.</p>
+            <p>Groceries for home, medical care, rent, mortgage payments, basic utilities, childcare and education are exempt. Buy nothing taxable and you owe zero Flux Tax.</p>
+            <p>For the first five years, qualifying Montanans building a modest primary home also pay no Flux Tax on <a href="housing.html#new-construction">materials and labor</a>.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Bring the money in from outside.</h3>
+            <a class="detail" href="paying-down-debt.html">What Montana keeps</a>
+          </div>
+          <div>
+            <p>Charge for commercial use of <a href="public-lands.html">Montana’s resources</a>. The example nets about $128 million a year after costs and a reserve. Roughly $72 million of that is tied to oil and coal shipped out of state.</p>
+            <p>Sell <a href="education.html#interstate">Montana education</a> across state lines. Families from other states pay market tuition, in a Montana classroom or from home. That money helps pay for the local student.</p>
+            <p>Sell <a href="power-and-computing.html">electricity or computing time</a> to out-of-state customers at a profit. Bring the work to the people already here. Count the income only when the contracts cover the costs.</p>
+            <p>Stop paying twice for the same job. In the <a href="flux-tax.html#oversight">Medicaid example</a>, AI could help auditors save about $294,000 a year after costs. A person checks the record before anyone counts a dollar.</p>
+          </div>
+        </li>
+      </ol>
+      <aside class="price dark">
+        <p class="kicker">The price</p>
+        <h3>How high would Flux Tax have to start?</h3>
+        <div class="columns">
+          <div>
+            <p>Replacing individual income and property taxes takes about $5.01 billion a year in the fiscal 2027 estimate. That includes what schools and local governments already receive from those taxes.</p>
+            <p>Resource charges and the AI example bring the gap to $4.88 billion. Put the $71.5 million tied to oil and coal exports toward debt and the gap is $4.95 billion.</p>
+            <p>Divide that by $21.85 billion in estimated taxable sales and the example rate is <strong>22.65%</strong>. Find $500 million in annual savings and it falls to 20.36%. If taxable purchases fall 10% instead, it rises to 25.17%.</p>
+            <p>At that original spending level, every $219 million in new income or verified savings available for tax relief cuts roughly one point off the rate.</p>
+          </div>
+          <div>
+            <p><strong>22.65% is a starting example.</strong> The full proposal also has to cover corporate tax relief and any extra cost of garbage collection. New business purchases could spread the cost further. The statewide totals for those changes are still open.</p>
+            <p>Montana’s <a href="https://mca.legmt.gov/bills/mca/title_0000/article_0080/part_0010/section_0160/0000-0080-0010-0160.html">Constitution</a> caps a general statewide sales or use tax at 4%. At that rate, the same purchases raise about $874 million, leaving $4.08 billion unfunded in the example.</p>
+            <p>Going above that cap would take a constitutional change approved by voters. Montanans get the final say. No Flux Tax rate has been adopted.</p>
+            <a href="flux-tax.html#calculator" class="detail">Change the statewide numbers and check the sources</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+  <section id="numbers">
+    <div class="page-width">
+      <p class="kicker">Your numbers</p>
+      <h2>The old bill, next to a tax you can skip.</h2>
+      <p class="summary-copy">Use your own annual figures. Change any number to see when you save money and when you’d pay more. Your entries stay in this browser.</p>
+      <div id="household" data-no-blab>
+        <div class="fields">
+          <label for="property-tax">Property tax you paid
+            <span class="field"><span aria-hidden="true">$</span><input id="property-tax" inputmode="decimal" value="3600" autocomplete="off"></span>
+            <small>Leave out garbage and other fees. Renting? Enter zero.</small>
+          </label>
+          <label for="income-tax">Montana income tax you paid
+            <span class="field"><span aria-hidden="true">$</span><input id="income-tax" inputmode="decimal" value="2800" autocomplete="off"></span>
+            <small>Use your annual state individual income tax. Leave out federal taxes.</small>
+          </label>
+          <label for="garbage">Garbage on the local bill
+            <span class="field"><span aria-hidden="true">$</span><input id="garbage" inputmode="decimal" value="240" autocomplete="off"></span>
+            <small>Enter only a separate charge the plan would cover. Don’t count it twice.</small>
+          </label>
+          <label for="spending">New taxable purchases for the year
+            <span class="field"><span aria-hidden="true">$</span><input id="spending" inputmode="decimal" value="6000" autocomplete="off"></span>
+            <small>Leave out essentials and used goods. Enter zero to try a year without taxable purchases.</small>
+          </label>
+        </div>
+        <div class="rate-row">
+          <label for="rate">Flux Tax rate
+            <span class="field"><input id="rate" inputmode="decimal" value="22.65" autocomplete="off"><span aria-hidden="true">%</span></span>
+          </label>
+          <p id="rate-info">22.65% is the two-tax example. <a href="flux-tax.html#calculator">Try other assumptions in the statewide calculator.</a></p>
+          <button type="button" id="restore">Reset example</button>
+        </div>
+        <noscript>The figures below are an example. Enable JavaScript to change the numbers.</noscript>
+        <p id="input-error" role="alert" hidden></p>
+        <div id="results">
+          <div class="comparison">
+            <div>
+              <h3>Today</h3>
+              <p class="total" id="today-total">$6,640</p>
+              <p>Due even if you buy nothing new.</p>
+              <dl>
+                <div><dt>Property tax</dt><dd id="today-property">$3,600</dd></div>
+                <div><dt>State income tax</dt><dd id="today-income">$2,800</dd></div>
+                <div><dt>Garbage</dt><dd id="today-garbage">$240</dd></div>
+              </dl>
+            </div>
+            <div class="dark">
+              <h3>Under Flux Tax</h3>
+              <p class="total" id="flux-total">$1,359</p>
+              <p>Buy nothing taxable and this drops to $0.</p>
+              <dl>
+                <div><dt>Property tax</dt><dd>$0</dd></div>
+                <div><dt>State income tax</dt><dd>$0</dd></div>
+                <div><dt>Garbage</dt><dd>Paid by Flux</dd></div>
+                <div><dt>Purchases at <span id="chosen-rate">22.65%</span></dt><dd id="paid">$1,359</dd></div>
+              </dl>
+            </div>
+          </div>
+          <div class="verdict" role="status" aria-atomic="true">
+            <p id="difference">$5,281 stays with you this year.</p>
+            <p id="threshold">You’d break even at about $29,316 in taxable purchases this year, or $2,443 a month.</p>
+          </div>
+        </div>
+        <p class="note">Household example only. Includes the proposed garbage coverage. No federal savings, corporate tax savings or change in rent assumed.</p>
+      </div>
+      <table class="compare">
+        <caption>What changes on your bill?</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col">Today</th><th scope="col">Under the proposal</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Property tax</th><td>Due every year, even after the mortgage is gone.</td><td>Gone statewide.</td></tr>
+          <tr><th scope="row">State income tax</th><td>Based on taxable income.</td><td>Gone for individuals and Montana-owned corporations. Outside firms could qualify through investment.</td></tr>
+          <tr><th scope="row">Garbage</th><td>Can appear separately on the local bill.</td><td>Flux Tax covers collection. No second bill.</td></tr>
+          <tr><th scope="row">Household needs</th><td>You pay for necessities out of take-home income.</td><td>Groceries for home, medicine, rent, basic utilities, childcare and school are exempt.</td></tr>
+          <tr><th scope="row">When you pay</th><td>When you own property or earn taxable income.</td><td>At checkout on a new, nonessential purchase. Buy used and pay zero.</td></tr>
+          <tr><th scope="row">Federal income tax</th><td>Congress sets the tax.</td><td>A separate proposal would reduce it. A change in Montana law alone cannot cut it.</td></tr>
+          <tr><th scope="row">Outside money</th><td>Some property tax bills go to out-of-state addresses.</td><td>Visitors pay on qualifying purchases. Montana can also sell education, power and computing across state lines.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section id="pays" class="dark">
+    <div class="page-width">
+      <p class="kicker">Who pays</p>
+      <h2>The morning after, the bus still has to run.</h2>
+      <p class="summary-copy">Statewide property tax levies total about $2.66 billion for 2026. If somebody asks which bus route you want to cut, turn it around. Why start with the bus? Show every other place the money went.</p>
+      <ul class="levies" aria-label="Shares of estimated 2026 Montana property levies">
+        <li><strong>Schools</strong> $868.5 million <span style="--share:32.71%"></span></li>
+        <li><strong>Counties</strong> $776 million <span style="--share:29.23%"></span></li>
+        <li><strong>State</strong> $556.8 million <span style="--share:20.97%"></span></li>
+        <li><strong>Cities and towns</strong> $323.9 million <span style="--share:12.2%"></span></li>
+        <li><strong>Fire and miscellaneous</strong> $130 million <span style="--share:4.9%"></span></li>
+      </ul>
+      <div class="columns">
+        <p>Of the state’s share, $521.7 million already goes to equalizing school funding. The <a href="property-tax.html#services">state report</a> lists another $270.2 million in special districts and fees separately. That figure covers more than garbage. Only the additional cost of providing garbage service belongs in the replacement estimate.</p>
+        <p>A repeal bill has to give every district a schedule. Where does the money come from? How much, when, and who covers a shortfall? List bond payments separately so nobody spends the roof money twice. A school in Noxon can’t pay a teacher in September with money a power plant might earn five years from now.</p>
+      </div>
+      <a class="detail" href="paying-for-montana.html">How Montana gets paid</a>
+      <aside class="district">
+        <p class="kicker">One school district · An example</p>
+        <p>Say a district raises $1 million in property taxes. It cuts $60,000 in contracts it doesn’t need. Evening and weekend classes net $40,000 after heat and staff. That still leaves <strong>$900,000 a year</strong> to cover. If auditors recover a one-time $75,000 overpayment, this year’s gap drops to $825,000. Next year it’s $900,000 again.</p>
+      </aside>
+    </div>
+  </section>
+  <section id="rest">
+    <div class="page-width">
+      <p class="kicker">How the rate comes down</p>
+      <h2>What can Montana earn? Where can it spend less?</h2>
+      <div class="connected">
+        <article>
+          <h3>Housing</h3>
+          <p>A Montanan who doesn’t own a home should have a real chance to buy or build one. For five years, qualifying residents pay no Flux Tax on materials and labor for a modest primary home. Bozeman and Noxon still decide what gets built. How many people who rented last year own their home this year?</p>
+          <a class="detail" href="housing.html">The five-year exemption</a>
+        </article>
+        <article>
+          <h3>Education</h3>
+          <p>Every Montana student gets the same base funding in an account the parent directs. Teachers set their own price. A teacher in Montana could also sell a class to families in other states. What could that outside tuition pay for here?</p>
+          <a class="detail" href="education.html">The school proposal</a>
+        </article>
+        <article>
+          <h3>Bounty hunters</h3>
+          <p>A road grader billed to two counties deserves a closer look. Reward people who prove fraud out of money actually recovered. End the duplicate payments. Only the checks that stop going out year after year count as recurring savings.</p>
+          <a class="detail" href="bounty-hunters.html">How a recovery works</a>
+        </article>
+        <article>
+          <h3>Outside money, then debt</h3>
+          <p>Rent the fairgrounds to a show from out of town. Sell power past the state line. License what the public already owns. Put Montana’s share, after costs, toward debt. A dollar spent on debt can’t also bring down this year’s tax rate.</p>
+          <a class="detail" href="paying-down-debt.html">Where the money goes</a>
+        </article>
+      </div>
+      <nav id="issues" aria-label="All proposals">
+        <h3>All proposals</h3>
+        <ul>
+          <li><a href="property-tax.html">Property Tax</a></li>
+          <li><a href="flux-tax.html">Flux Tax</a></li>
+          <li><a href="housing.html">Housing</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="platform-voting.html">Platform Voting</a></li>
+          <li><a href="public-lands.html">Public Lands and Resources</a></li>
+          <li><a href="power-and-computing.html">Power, AI and Space</a></li>
+          <li><a href="bounty-hunters.html">Bounty Hunters</a></li>
+          <li><a href="paying-down-debt.html">Paying Down Debt</a></li>
+          <li><a href="land-ownership.html">Land Ownership and Sovereignty</a></li>
+          <li><a href="citizen-judges.html">Citizen Judges</a></li>
+          <li><a href="lawyers-on-the-bench.html">Lawyers as Judges</a></li>
+          <li><a href="replacing-judges.html">Replacing Judges</a></li>
+        </ul>
+      </nav>
+    </div>
+  </section>
+  <section id="ask">
+    <div class="page-width">
+      <p class="kicker">The ask</p>
+      <h2>Do not wait until 2028 to ask.</h2>
+      <p class="summary-copy">It takes a few minutes to <a href="https://www.legmt.gov/legislator/">find your state senator and representative</a>. Ask in public. Write the answer down. When a bill comes up, <a href="https://bills.legmt.gov/">check the vote</a>.</p>
+      <ol class="questions">
+        <li>Will you sponsor or vote to end property taxes statewide?</li>
+        <li>What is the bill number? If there isn’t one, when does your name go on a draft?</li>
+        <li>Show this community how the school, the road and the fire department get paid. What will the people living here pay instead?</li>
+        <li>What year does the last property tax bill go out?</li>
+      </ol>
+      <p class="summary-copy">If they won’t do the job, the next time that seat is up, put somebody on the ballot who will. Montanans decide. Nobody in Helena gets to tell them they have to keep the people they hired.</p>
+      <blockquote class="closing">
+        <p>Montanans can do anything they want.<br>At least for now.<br>That might not always be the case if they keep waiting.</p>
+      </blockquote>
+      <details id="statement">
+        <summary>Read the Montana 2028 opening statement</summary>
+    <h3>“All political power is vested in and derived from the people.”</h3>
     <cite>— <a href="https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0010/0000-0020-0010-0010.html">Montana Constitution, Article II, Section 1</a></cite>
     <div class="statement">
       <p>Somewhere along the way, Montanans started asking permission from the very people they elected to work for them.</p>
@@ -70,36 +367,21 @@
       <p><strong>The rest of the country can figure out their own shit.</strong></p>
       <p class="signoff"><strong>MONTANANS DECIDE.</strong></p>
     </div>
-    <div class="bt-guide"><span>Highlight a passage to comment.</span> <a href="https://blabbertree.com/">powered by <strong>blabbertree</strong></a></div>
-  </div>
-  <nav id="issues" aria-label="Platform priorities">
-    <a id="property-tax" class="priority property-feature" href="property-tax.html">
-      <img src="property-tax.svg" width="108" height="84" alt="">
-      <h2><span class="priority-rank">Priority #1</span><span class="priority-title">Property Tax</span></h2>
-      <span class="direction" aria-hidden="true">→</span>
-    </a>
-    <a id="cost-of-living" class="priority" href="cost-of-living.html">
-      <h2><span class="priority-title">Cost of Living</span></h2>
-      <span class="illustrations" aria-hidden="true"><img alt="" width="108" height="84" src="education.svg"><img alt="" width="108" height="84" src="housing.svg"><img alt="" width="108" height="84" src="platform-voting.svg"></span>
-      <span class="direction" aria-hidden="true">→</span>
-    </a>
-    <a id="paying-for-montana" class="priority" href="paying-for-montana.html">
-      <h2><span class="priority-title">Paying for Montana</span></h2>
-      <span class="illustrations" aria-hidden="true"><img alt="" width="108" height="84" src="flux-tax.svg"><img alt="" width="108" height="84" src="public-lands.svg"><img alt="" width="108" height="84" src="bounty-hunters.svg"></span>
-      <span class="direction" aria-hidden="true">→</span>
-    </a>
-    <a id="law-and-order" class="priority" href="law-and-order.html">
-      <h2><span class="priority-title">Law &amp; Order</span></h2>
-      <span class="illustrations" aria-hidden="true"><img alt="" width="108" height="84" src="citizen-judges.svg"><img alt="" width="108" height="84" src="lawyers-on-the-bench.svg"><img alt="" width="108" height="84" src="replacing-judges.svg"></span>
-      <span class="direction" aria-hidden="true">→</span>
-    </a>
-  </nav>
-  <section id="how" class="wrap invitation">
-    <p><strong>Everyone is welcome to comment.</strong> If a proposal won’t work, say why. If there’s a better way, lay it out. Highlight a passage to comment on it, or leave a comment at the bottom of any proposal.</p>
+      </details>
+      <div id="how">
+        <h3>Question everything. Including this platform.</h3>
+        <p>Everyone is welcome to comment. Highlight a passage and choose <strong>Blab on this</strong>. After posting, choose <strong>Blab another passage</strong> and highlight the next one. Select a highlighted passage to read the discussion.</p>
+        <p>Have an idea for the whole proposal? Leave it on the <a href="property-tax.html#policy-comments">Property Tax</a> or <a href="flux-tax.html#policy-comments">Flux Tax</a> page. If there’s a better way, lay it out.</p>
+      </div>
+    </div>
   </section>
 </main>
-<footer><div class="wrap">Montana 2028</div></footer>
-<script data-goatcounter="https://montana2028.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+<footer class="end"><div class="page-width">
+  <a class="wordmark" href="#top">Montana 2028</a>
+  <p>Government exists to protect your freedom, not to manage your life.</p>
+  <p>Figures are estimates. Check the <a href="property-tax.html#services">property tax sources</a>, the <a href="flux-tax.html#calculator">state budget calculations</a> or the <a href="Montana2028-Resource-Revenue.xlsx" download>editable workbook</a>. No Flux Tax rate has been adopted.</p>
+  <p><a href="#top">Back to top</a> · <a href="#how">How to comment</a> · <a href="https://blabbertree.com/">powered by blabbertree</a></p>
+</div></footer>
+<script data-goatcounter="https://montana2028.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
