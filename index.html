@@ -17,7 +17,7 @@
 <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261231f">
-<link rel="stylesheet" href="montana.css?v=20270101a">
+<link rel="stylesheet" href="montana.css?v=20270101b">
 <script defer src="navigation.js?v=20270101a"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
@@ -37,13 +37,13 @@
     <nav id="page-nav" aria-label="Page">
       <a href="#bill">The bill</a>
       <a href="#deal">The deal</a>
-      <a href="#numbers">Your numbers</a>
+      <a href="#numbers">Tax calculator</a>
       <a href="#pays">Who pays</a>
       <a href="#ask">Ask them</a>
       <a href="#issues">All proposals</a>
       <a class="small-only" href="#how">How to comment</a>
     </nav>
-    <a class="action nav-cta" href="#numbers">Run your bill</a>
+    <a class="action nav-cta" title="Compare your current bill with Flux Tax and see where you’d break even" href="#numbers">Run your bill</a>
   </div>
 </header>
 <main class="story" id="policy" data-doc="montana2028_home" data-title="Montana 2028">
@@ -53,8 +53,9 @@
         <p class="kicker">First priority · Property tax</p>
         <h1 id="headline">You paid for the house. <span>The county still sends a bill.</span></h1>
         <p class="summary-copy">Montana 2028 starts there. End property taxes statewide. The home, the farm, the ranch, the shop. Then end the state income tax. The replacement is voluntary. Keep what you have, buy used or stick to essentials, and you can pay zero in Flux Tax.</p>
+        <p id="bill-intro"><strong>Would you pay more or less?</strong> Plug your taxes and spending into the Flux Tax calculator to see the yearly difference and where you’d break even.</p>
         <div class="actions">
-          <a href="#numbers" class="action">See what comes off your bill</a>
+          <a href="#numbers" class="action" aria-describedby="bill-intro">Run your bill</a>
           <a href="#deal" class="action outline">How the state still gets paid</a>
         </div>
         <div class="bt-guide"><span>Highlight a passage to comment.</span> <a href="https://blabbertree.com/">powered by <strong>blabbertree</strong></a></div>
