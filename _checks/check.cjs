@@ -351,6 +351,45 @@ async function voluntaryFunding(page) {
   await checkDeadline('$0', '$0');
 }
 
+async function channelAds(page) {
+  await page.goto(url('montana-channel') + '#earnings');
+  const demo = page.locator('#ad-demo');
+  const net = demo.locator('#net-ads');
+  const count = demo.locator('#ad-count');
+  const price = demo.locator('#ad-price');
+  assert(await demo.isVisible());
+  const cost = demo.locator('#ad-cost');
+  const extra = demo.locator('#ad-extra');
+  assert.equal(await net.textContent(), '$60,000 left before any split');
+  assert.match(await demo.locator('#break-even-ads').textContent(), /No new costs/);
+  await cost.selectOption('2060');
+  assert.equal(await net.textContent(), '$57,940 left before any split');
+  assert.match(await demo.locator('#break-even-ads').textContent(), /at least 3 spots/);
+  await count.fill('2');
+  assert.equal(await net.textContent(), '$60 short');
+  await count.fill('3');
+  assert.equal(await net.textContent(), '$940 left before any split');
+  await extra.fill('3000');
+  assert.equal(await net.textContent(), '$2,060 short');
+  await cost.selectOption('0');
+  assert.equal(await net.textContent(), 'Season breaks even');
+  await count.fill('60');
+  await price.fill('250');
+  await extra.fill('20000');
+  assert.equal(await net.textContent(), '$5,000 short');
+  assert.match(await demo.locator('#break-even-ads').textContent(), /sold-out season falls \$5,000 short/);
+  await count.fill('0');
+  assert.equal(await net.textContent(), '$20,000 short');
+  await cost.selectOption('2060');
+  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+  await demo.locator('button[type="reset"]').click();
+  await page.waitForFunction(() => document.querySelector('#net-ads').textContent === '$60,000 left before any split');
+  assert.equal(await cost.inputValue(), '0');
+  assert.equal(await extra.inputValue(), '0');
+  assert.equal(await count.inputValue(), '60');
+  assert.equal(await price.inputValue(), '1000');
+}
+
 async function comment(page, slug) {
   const form = page.locator('.policy-comment-form');
   await form.locator('[name=state]').selectOption('Montana');
@@ -524,6 +563,7 @@ async function run() {
         await test('Copy legislator message ' + width, () => assignment(page));
         await test('Summary ' + width, () => summary(page));
         await test('Numbers ' + width, () => numbers(page));
+        await test('Montana Channel ad revenue ' + width, () => channelAds(page));
         await test('Voluntary funding ' + width, () => voluntaryFunding(page));
       }
       if ([1280,390].includes(width)) {
@@ -538,7 +578,7 @@ async function run() {
         }
       }
       log(errors.length === before ? 'PASS' : 'FAIL', width + 'px' +
-        (blabsOnly ? '' : ', ' + pages.length + ' pages, anchor navigation, both tax calculators, rent slider and voluntary funding') +
+        (blabsOnly ? '' : ', ' + pages.length + ' pages, anchor navigation, both tax calculators, rent slider, ad revenue and voluntary funding') +
         ([1280,390].includes(width) ? ', repeated Blabs, mouse drag with snapshots and general comments' : ''));
       if (!json && errors.length > before) console.error(errors.slice(before).join('\n'));
     }

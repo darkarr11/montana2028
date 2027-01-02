@@ -51,7 +51,11 @@ async def check(mode, live):
             ("public-safety", "citizen police force"),
             ("localalert", "One driveway"),
             ("public-shaming", "recording stays public permanently"),
+            ("public-shaming", "justice budget"),
             ("montana-channel", "sell advertising"),
+            ("montana-channel", "courtroom commentator"),
+            ("montana-channel", "Your final exam is on the air"),
+            ("education", "Aspiring filmmakers"),
             ("paying-down-debt", "industrial hemp"),
             ("housing", "interlocking hemp-lime blocks"),
         ]:

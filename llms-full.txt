@@ -78,7 +78,7 @@ Grow hemp in Montana. Pair it with Montana lumber. [Sell a truckload of finished
 
 Build [nuclear power plants](https://montana2028.com/power-and-computing.html#nuclear). Sell surplus electricity and [AI services](https://montana2028.com/power-and-computing.html#computing) across state lines. Invest a share of Montana’s [mineral wealth](https://montana2028.com/public-lands.html) the way [Alaska and Wyoming](https://montana2028.com/paying-down-debt.html#permanent-funds) do. Use earnings after expenses to cut taxes or pay down debt.
 
-Sell ads to outside businesses on the [Montana Channel](https://montana2028.com/montana-channel.html). Show the work behind a rescue or follow a crop from farm to factory. Report what’s left after production costs.
+Sell ads to outside businesses on the [Montana Channel](https://montana2028.com/montana-channel.html). Let [Montana film students](https://montana2028.com/montana-channel.html#schools) take viewers behind a rescue or follow a crop from farm to factory. Report what’s left after production costs.
 
 Take your kid fishing. Leave your wallet in the truck. [Cover the license cost for Montanans.](https://montana2028.com/paying-down-debt.html#visitor-fees) Keep charging visitors. Give them good fishing and a reason to come back.
 
@@ -366,7 +366,7 @@ Give each spending bill a year to raise [voluntary contributions from Montanans]
 
 ## Bring money into Montana.
 
-Collect [resource royalties](https://montana2028.com/public-lands.html). Charge [visitors to fish](https://montana2028.com/paying-down-debt.html#visitor-fees). Sell [power and AI services](https://montana2028.com/power-and-computing.html), [hemp panels](https://montana2028.com/paying-down-debt.html#hemp), [classes](https://montana2028.com/education.html#interstate), [rescue training](https://montana2028.com/training-academy.html) and [advertising on the Montana Channel](https://montana2028.com/montana-channel.html). Use net public earnings to [cut taxes or pay down debt](https://montana2028.com/paying-down-debt.html).
+Collect [resource royalties](https://montana2028.com/public-lands.html). Charge [visitors to fish](https://montana2028.com/paying-down-debt.html#visitor-fees). Sell [power and AI services](https://montana2028.com/power-and-computing.html), [hemp panels](https://montana2028.com/paying-down-debt.html#hemp), [classes](https://montana2028.com/education.html#interstate), [rescue training](https://montana2028.com/training-academy.html) and [ads on the student-produced Montana Channel](https://montana2028.com/montana-channel.html). Use net public earnings to [cut taxes or pay down debt](https://montana2028.com/paying-down-debt.html).
 
 [Flux Tax](https://montana2028.com/flux-tax.html) covers the gap. Pay once on new, nonessential purchases. Used goods, groceries for home, medicine, gasoline and rent are exempt. The rate could start high. [Run your numbers.](https://montana2028.com/index.html#numbers)
 
@@ -779,6 +779,8 @@ That money comes straight off your property tax bill. And what do taxpayers get 
 
 What if those buildings could earn money around the clock?
 
+Make the [Montana Channel a school program](https://montana2028.com/montana-channel.html#schools). Aspiring filmmakers direct, shoot and edit episodes. Journalism students conduct interviews. Business students sell the ads. The final exam airs for everyone to see, and graduates have a portfolio to show their first client.
+
 Classrooms can be leased across multiple time blocks throughout the day and night. Independent daytime teachers, evening adult trade instructors, late shift remote educators. All using the same physical space.
 
 License local residents to operate the gym, cafeteria, auditorium, vocational shop, and school supply hub. You and your neighbors, not out of state mega corporations.
@@ -986,6 +988,8 @@ After the proposed resource charges and the estimated AI savings below, the cons
 **22.65% is one estimate for replacing those two taxes.** It assumes people keep buying the same amount. If taxable spending drops 10% without any extra savings, the estimate rises to **25.17%**.
 
 **What if Montanans find another $500 million a year in savings?** At the original spending level, the estimate falls to **20.36%**. That’s a scenario you can test. The starting calculation assumes $0 in additional annual savings.
+
+One place to look is the [cost of handling minor offenses](https://montana2028.com/public-shaming.html#justice-budget). Cut the justice budget by the expenses that disappear. Deduct replacement costs before counting the annual savings. Keep ad sales and money owed to victims separate.
 
 The full replacement example assumes Montana gives up all individual income and property tax revenue, including what nonresidents pay. The [nonresident proposal](https://montana2028.com/paying-down-debt.html#nonresidents) would reduce the amount to replace. The rules, legal changes and dollars are still open. Two more figures affect the rate.
 
@@ -1362,38 +1366,86 @@ People pay to reach an audience. What if Montana owned the channel?
 
 A rescue crew is training in the mountains. A farmer is selling a crop to a new factory. A judge is about to explain a sentence. Montanans have a stake in every one of those stories. People a thousand miles away might want to watch, too.
 
-**Build a Montana streaming channel. Sell advertising. Publish what it costs and what Montana keeps.**
+**Give Montana its own streaming channel. Make production a school program. Sell advertising. Show what Montana keeps.**
 
 ## Montana Justice
 
-Start with the sentencing. Under the [Public Shaming & Restitution proposal](https://montana2028.com/public-shaming.html), viewers could hear the judge explain a sentence for a qualifying minor offense and hear the person respond if they choose.
+Would you steal a carpenter’s tools if you knew the whole state could watch you explain why?
 
-Keep the recording publicly available permanently. Put verified updates alongside it. Did the victim get paid back? Did the person finish the sentence? A viewer arriving years later should see what happened afterward.
+Make a show of it. A courtroom commentator follows the entire sentencing hearing, from the moment the judge calls the case until the last person walks out. Put the facts on the screen. Roll back the part where the story changes. Give viewers the chance to hear exactly what the judge heard.
 
-Decisions about eligibility, privacy, corrections and appeals belong in the rules for the courts. A producer looking for a bigger audience should have no say in a sentence.
+Under [Public Shaming & Restitution](https://montana2028.com/public-shaming.html), the show would cover selected minor offenses after conviction. The embarrassment is deliberate. The goal is to make the next person think twice before there’s a victim.
+
+Montana Justice · A fictional episode
+
+### The missing toolbox
+
+**Opening shot.** An empty truck bed. It’s seven on Monday morning. A carpenter has a deck to build and nothing to build it with.
+
+**In court.** The man who took the tools says he brought them back. The commentator puts two dates on screen. The tools disappeared Sunday night. They came back Wednesday. The carpenter lost two days of work.
+
+**The sentence.** The judge orders $800 in restitution and explains the calculation. The camera follows the man out of the courtroom. The commentator is waiting.
+
+**Commentator** “You told the judge you needed those tools for a job.”
+
+**Man leaving court** “I did. And I gave them back.”
+
+**Commentator** “What was the guy who owned them supposed to do Monday morning?”
+
+Hand him the microphone. Give him time to answer. He can explain himself, apologize or walk away.
+
+**When the money’s due.** Go back and ask the question that matters to the carpenter. Did he get his $800?
+
+Keep the full sentencing recording publicly available permanently, separate from the edited episode. Put verified payments, corrections and completion of the sentence alongside it. If somebody looks this up in ten years, they should see how it turned out.
+
+The court decides the sentence. Producers and advertisers get no say. Keep private details about victims, witnesses and children off the air.
+
+**Did it prevent any crime?** Track similar offenses and repeat convictions over time in comparable communities. Check how often victims got paid and how long it took. A million views would tell Montana it had an audience. The crime and restitution numbers would help tell Montana whether the policy worked.
 
 ## What else would you watch?
 
-Here are four ideas for original programs. Each gives a Montana crew a chance to tell a story that starts here and reaches customers elsewhere.
+Four more shows Montana film students could produce for an audience anywhere in the country.
 
 - **Montana Elite.** Follow a class through the [academy’s graduate program](https://montana2028.com/training-academy.html#graduate). Who can lead a team when the weather turns?
 - **Montana Rescue.** Ask a search crew to reconstruct a rescue in its own words. What decision got everybody home?
 - **Bounty Hunters.** Follow the checks in a [proven fraud case](https://montana2028.com/bounty-hunters.html). Show how somebody caught it and how much taxpayers got back.
 - **Made in Montana.** Follow a load of [hemp from a Montana farm to a wall panel](https://montana2028.com/paying-down-debt.html#hemp). Then find out what the buyer paid and what the farmer kept.
 
-Let [independent Montana crews bid](https://montana2028.com/gig-economy.html#government) on filming, editing and captioning. Compare what it costs to produce each show with what it earns.
+## Your final exam is on the air.
+
+Want to make movies? Direct the next episode. Want to be a sports commentator? Show what you can do with a microphone, a tough question and five seconds of silence.
+
+Make the Montana Channel a [school production program](https://montana2028.com/education.html#buildings). Students make the shows from start to finish. Use the studios, cameras and editing equipment schools already have.
+
+The [University of Montana journalism school](https://www.umt.edu/journalism/undergraduate/support/technology.php) has an HD studio, cameras, microphones and editing labs. [Great Falls students have helped produce TV spots](https://gfpsfoundation.org/showcasing-student-talent-and-energy/) for their schools’ foundation.
+
+1. **Pitch it.** Start with the fictional toolbox case. Write the opening, plan the shots and decide which facts the audience needs before the first question.
+2. **Produce it.** Rotate through directing, camera, sound, graphics, commentary and editing. Have journalism students check the facts. Let business students pitch ads to real customers.
+3. **Defend the cut.** Play the episode. Can you hear the answer? Did an edit change its meaning? Put the original recording beside it. Fix the mistakes and show the finished work.
+
+Give every student a credit for the work they did and an approved clip for a portfolio. Imagine applying for your first [independent job](https://montana2028.com/gig-economy.html) and sending the client an episode you directed while you were still in school.
+
+Participation would be voluntary. Teachers supervise the production. Start with a staged case. Before covering a real hearing, settle permissions, privacy review and which material students can handle. Agree up front on commercial use, compensation and the school’s share. No school has committed to the program.
 
 ## Who buys an ad?
 
-Picture an Idaho equipment maker buying a spot on a Montana program. That’s an outside customer. A Montana agency paying for an ad with tax dollars just moves public money from one account to another.
+Picture an Idaho toolmaker buying a spot on *Montana Justice*. An Oregon outfitter wants the next break on *Montana Rescue*. Sell those spots directly. An advertiser outside the state brings money in. A Montana agency buying an ad with tax dollars just moves public money between accounts.
 
-Sell space directly. Keep sponsors out of editorial decisions. Publish the contracts and payments on the [public ledger](https://montana2028.com/montana-transparency-act.html#ledger). What advertising, if any, belongs next to court proceedings? That decision needs its own public discussion.
+Sell time around the show. Keep the court’s full recording free to watch without ads. Publish ad contracts, production expenses and payments on the [public ledger](https://montana2028.com/montana-transparency-act.html#ledger). A judge’s pay should never depend on ratings, convictions or how many spots sell.
 
-## What does Montana actually keep?
+## What does Montana keep?
 
-Suppose a season sells $60,000 in advertising. Filming and editing cost $35,000. Captions, privacy review, streaming, sales and the cost of keeping the recordings available come to another $20,000. Montana keeps **$5,000**. Sell only $45,000 in ads and the same season loses **$10,000**.
+Try a ten-episode season of *Montana Justice*. Suppose an episode has six ad spots. Sell all six for $1,000 each and Montana takes in **$6,000 per episode**.
 
-Those are examples. No advertising income is in the [Flux Tax calculator](https://montana2028.com/flux-tax.html#calculator). Show the costs and receipts first. Only recurring earnings after expenses can lower the amount Montana needs from taxpayers every year.
+**School production.** If existing resources cover every expense, the entire $60,000 in ad sales is available before any revenue split. Show the value of donated time and equipment separately. A cost the school absorbs still uses school resources.
+
+**What if the only new bill is streaming?** At [Cloudflare’s published rates](https://developers.cloudflare.com/stream/pricing/), 10,000 plays per episode averaging 20 minutes each cost $200 per episode to deliver. Storing up to 1,000 minutes costs $5 a month. Ten episodes plus one year of storage come to $2,060. Three $1,000 spots cover that bill. The permanent archive would still have costs in later years.
+
+**Could the first episode cost taxpayers nothing extra?** Use an existing class, studio and distribution system. Check whether school time, transport, captions, insurance, review and equipment wear create any additional bills. Sell ads in advance to cover any shortfall.
+
+The examples show cash left after the selected expenses. They exclude channel startup, later archive costs and any revenue split. No ad sales are guaranteed. Deduct all remaining expenses and any school share before counting state earnings. No advertising income is in the [Flux Tax calculator](https://montana2028.com/flux-tax.html#calculator). Only recurring net public earnings can lower what Montana needs from taxpayers every year.
+
+**What about the expense of handling minor crimes?** Put the [justice budget reduction](https://montana2028.com/public-shaming.html#justice-budget) on its own line. A jail bill that disappears and a sponsor’s check are two different things. Account for each dollar once.
 
 **What would you watch?** Which program could win an audience outside Montana and pay its own way?
 
@@ -1469,7 +1521,7 @@ Do it with [education](https://montana2028.com/education.html#interstate), too. 
 
 Idaho sends a rescue team to the [Montana Training Academy](https://montana2028.com/training-academy.html#tuition). The state earns tuition. A Montana guide earns a check for teaching. The crew eats at a local café and sleeps at a local motel. Only the tuition left after expenses counts as public income.
 
-Now an out-of-state company buys an ad on the [Montana Channel](https://montana2028.com/montana-channel.html#advertising) for a show about the training. Hire an [independent Montana crew](https://montana2028.com/gig-economy.html#government) to film it. Deduct production, sales and streaming costs. Publish the result, even if it’s a loss.
+Now an out-of-state company buys an ad on the [Montana Channel](https://montana2028.com/montana-channel.html#advertising) for a show about the training. Give [Montana film students](https://montana2028.com/montana-channel.html#schools) the cameras and the credit for producing the episode. Deduct production, sales and streaming costs. Publish the result, even if it’s a loss. [Try selling the ads for a season of Montana Justice.](https://montana2028.com/montana-channel.html#earnings)
 
 Neither source is in the statewide estimate. Count the net proceeds once, when Montana earns them.
 
@@ -1686,6 +1738,8 @@ Montana 2028 proposes public shaming as a sentencing option for certain minor cr
 
 **The attention might last a week. The recording stays public permanently.**
 
+On [Montana Justice](https://montana2028.com/montana-channel.html#sentencing), a commentator would follow the whole hearing, then meet the person outside the courtroom for questions. Read how [the stolen tools example](https://montana2028.com/montana-channel.html#episode) could play out. When restitution comes due, follow up.
+
 ## The next time somebody looks you up
 
 Five years later, another carpenter is thinking about hiring you. He finds the video. If you treated the court with respect, admitted what you did and told the carpenter you were sorry, he can hear that for himself. He can also hear you dispute something the court got wrong. You can also choose to say nothing.
@@ -1701,6 +1755,16 @@ A judge ordered $800 in restitution? Show the order. The carpenter got all $800?
 A thousand views won’t replace a single wrench. Start with the loss. Return the tools, pay for the damage and complete the work the court ordered. A public apology alone doesn’t settle the bill.
 
 The state would have a responsibility here, too. If a conviction is overturned, who takes the original entry out of circulation and makes sure the correction gets the same prominence? What protections should apply to victims, witnesses and children? Settle those rules before the first broadcast.
+
+## What comes out of the justice budget?
+
+**Take the cost of handling qualifying minor offenses off the taxpayer’s bill.** Start by asking what the city, county and state spend on those cases today. Show which expenses the new approach would eliminate and cut those amounts from the budgets that paid them.
+
+Take the toolbox case. If the county would have paid another jail to house someone and that bill goes away, take it out. If a deputy spends the same paid shift on a more serious case, the county got time back. The paycheck still goes out.
+
+Show the cost of any police work, prosecution, defense, hearings and follow-up that remains. Include the cost of verifying restitution. The carpenter’s $800 belongs to the carpenter. Account for [channel earnings](https://montana2028.com/montana-channel.html#earnings) separately.
+
+Publish the before-and-after costs on the [public ledger](https://montana2028.com/montana-transparency-act.html#ledger). Enter only the verified annual reduction after replacement costs under [Other annual savings](https://montana2028.com/flux-tax.html#savings). The statewide estimate includes no assumed saving from these cases yet.
 
 ## How far should it go?
 

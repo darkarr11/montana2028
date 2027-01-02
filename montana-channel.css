@@ -1,0 +1,26 @@
+.episode, #ad-demo {
+  margin: 1.75rem 0;
+  padding: clamp(1rem, 4vw, 1.75rem);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--rust);
+  background: #fffdf8;
+}
+.episode .show-label {
+  margin: 0;
+  color: var(--rust);
+  font: 700 .83rem/1.4 var(--font-ui);
+  text-transform: uppercase;
+  letter-spacing: .105em;
+}
+.episode #episode-title, #ad-demo h3 { font: 600 clamp(1.6rem, 4vw, 2rem)/1.15 var(--display); margin: .4rem 0; }
+.interview { margin-block: 1.35rem; border-block: 1px solid var(--line); padding-bottom: 1.1rem; }
+.interview p { font: 500 1.2rem/1.4 var(--display); }
+#episode .interview p strong { display: block; margin-bottom: .15rem; font: 700 .95rem/1.35 var(--font-ui); color: var(--pine); }
+#ad-demo { border-top-color: var(--pine); font-family: var(--font-ui); font-variant-numeric: tabular-nums; }
+#ad-demo label { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .35rem; margin-top: 1.1rem; font-weight: 600; }
+#ad-demo select { width: 100%; min-height: 44px; margin-top: .5rem; border: 1px solid var(--line); font: inherit; background: white; color: var(--ink); padding: .3rem; }
+#ad-demo output { font-weight: 700; color: var(--pine); }
+#ad-demo input { accent-color: var(--pine); width: 100%; height: 40px; margin: 0; padding: 0; cursor: pointer; }
+.ad-result { margin-top: .8rem; padding: 1.1rem; background: var(--pine); color: white; line-height: 1.45; }
+#net-ads { font: 600 clamp(1.42rem, 4vw, 1.9rem)/1.2 var(--display); margin-block: .45rem; }
+#ad-demo button { min-height: 44px; font: inherit; font-weight: 600; background: transparent; border: 0; text-decoration: underline; color: var(--pine); }
