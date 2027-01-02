@@ -8,7 +8,7 @@ Add one direct link to the list in `index.html#issues`. The list adapts to its l
 
 After editing a proposal or the homepage, run `node _checks/export-ai.cjs` and include the regenerated `llms.txt`, `llms-full.txt` and `montana2028.md` in the release. The full site check runs `--check` to catch stale exports. The reader uses the homepage directory and public section overviews, with static content and source links. Keep the marker, title and source lines compatible with `ai/montana2028.py`.
 
-Run `node _checks/ai-tip.cjs` to test prompt and setup controls offline. Run `uv run _checks/test_mcp.py` to test the MCP protocol against the local export. Add `--live` after deployment to verify the public copy. The official SDK downloads on first use. The public MCP setup guide lives at `ai/index.html`.
+Run `node _checks/ai-tip.cjs` to verify the prompt is gone and test the download links and MCP setup offline. Run `uv run _checks/test_mcp.py` to test the MCP protocol against the local export. Add `--live` after deployment to verify the public copy. The official SDK downloads on first use. The public MCP setup guide lives at `ai/index.html`.
 
 ## Offline checks
 

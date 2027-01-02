@@ -73,6 +73,7 @@ async function inspect(page, slug, width) {
     };
   });
   const where = slug + ' at ' + width + 'px';
+  assert.equal(await page.locator('#ai-tip, #ai-copy, #ai-prompt, #ai-reopen, script[src*="ai-tip.js"]').count(), 0, where + ' AI prompt should be absent');
   assert(info.fixture, where + ' Firebase stub not installed');
   assert.equal(info.flag, 'Montana 2028', where + ' needs the Montana flag header');
   assert(info.mastHeight > 0 && info.mastHeight <= 72, where + ' header overlaps anchor offset');
@@ -212,8 +213,6 @@ async function actNavigation(page) {
   for (const slug of acts) {
     await page.locator('#issues a[href="' + slug + '.html"]').click();
     await page.waitForURL(url(slug));
-    const prompt = await page.locator('#ai-prompt').inputValue();
-    assert(prompt.includes('https://montana2028.com/' + slug + '.html'), slug + ' AI prompt points to the wrong page');
     const draft = page.locator('#policy a[href="https://blabbertree.com/tree.html?doc=' + slug + '"]').first();
     assert(await draft.isVisible(), slug + ' needs a link to its original bill');
     const menu = page.locator('#toggle-nav');
@@ -270,7 +269,7 @@ async function summary(page) {
   await page.emulateMedia({media:'print'});
   try {
     assert(await page.locator('.print-address').isVisible());
-    for (const selector of ['.summary-tools', '#policy-comments', '.mast', '#ai-tip'])
+    for (const selector of ['.summary-tools', '#policy-comments', '.mast'])
       assert(await page.locator(selector).isHidden(), 'Print should exclude ' + selector);
   } finally { await page.emulateMedia({media:'screen'}); }
 }

@@ -101,8 +101,9 @@ def render(source):
 # Share the site's navigation, comment setup, and footer. Resolve assets one level up.
 template = (ROOT / "gig-economy.html").read_text()
 header = template.split('<article id="policy"')[0]
-header = re.sub(r'<script defer src="ai-tip\.js.*\n', '', header)
 footer = template[template.index('</main>'):]
+# Draft footers point back to the proposals, where the full plan is available.
+footer = re.sub(r' · <a href="montana2028[.]md".*?</a> · <a href="ai/">.*?</a>', '', footer)
 def nested(html):
     return re.sub(r'((?:src|href)=")(?!#|https?://|/)', r'\1../', html)
 
