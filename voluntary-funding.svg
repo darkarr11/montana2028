@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 84" role="img" aria-labelledby="title" fill="none" stroke="#092e60" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4">
+  <title id="title">A coin going into a community funding box</title>
+  <path d="M7 44l12-14h70l12 14v33H7z" fill="#e0e9ef"/>
+  <path d="M7 44h94v33H7z" fill="#fffdf8"/>
+  <path d="M29 37h50" stroke-width="3.6"/>
+  <circle cx="54" cy="20" r="16" fill="#f6c747"/>
+  <path d="M59 14c-4-4-11-2-11 2s12 2 12 9-9 6-12 3m6-19v22M27 22l-7-2m11-8-5-5m55 15 7-2m-11-8 5-5"/>
+  <path d="M19 55h70v11H19z" fill="#e0e9ef"/>
+  <path d="M19 55h50v11H19z" fill="#f6c747"/>
+</svg>

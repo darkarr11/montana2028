@@ -23,7 +23,11 @@ function extract({html, url}) {
     return '[' + label + '](' + target.href + ')';
   };
 
-  doc.querySelectorAll('nav, script, style, form, button, .bt-guide, .back-link, .actions, .jump, .ask, .print-address, #how, #policy-comments, #household noscript, a[href^="mailto:"]').forEach(el => el.remove());
+  // Keep each article’s closing policy question and the published discussion commitment.
+  // General comments and form fields stay outside the exported text.
+  const discussion = doc.querySelector('section#how .tag + p');
+  if (discussion) policy.append(discussion.cloneNode(true));
+  doc.querySelectorAll('nav, script, style, form, button, .bt-guide, .back-link, .actions, .jump, .print-address, #how, #policy-comments, a[href="#policy-comments"], #household noscript, a[href^="mailto:"]').forEach(el => el.remove());
   doc.querySelectorAll('br').forEach(el => el.replaceWith(' '));
   doc.querySelectorAll('a[href]').forEach(a => a.replaceWith(link(text(a), a.getAttribute('href'))));
   doc.querySelectorAll('strong, em').forEach(el => {
@@ -53,6 +57,7 @@ function extract({html, url}) {
       case 'H1': return text(node) === title ? '' : '## ' + text(node);
       case 'H2': return '## ' + text(node);
       case 'H3': case 'SUMMARY': return '### ' + text(node);
+      case 'DIV': if (node.classList.contains('ask')) return text(node); break;
       case 'P': case 'LABEL': case 'CITE': return text(node);
       case 'TABLE': return table(node);
       case 'DL': return Array.from(node.querySelectorAll('dt'), dt =>

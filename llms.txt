@@ -11,23 +11,30 @@
 ## Proposals
 
 - [Property Tax](https://montana2028.com/property-tax.html): We’re taking Montana back, starting with property taxes. See what ending property taxes for Montanans would mean for your home, your town and the people you elected.
-- [Flux Tax](https://montana2028.com/flux-tax.html): See how you could pay zero in Flux Tax, why the rate would start high and how ideas from Montanans could bring it down.
 - [Housing](https://montana2028.com/housing.html): Could a renter pay less while the landlord keeps more? See how property tax relief, Flux Tax and a five-year homebuilding exemption could give Montanans more choices.
 - [Education](https://montana2028.com/education.html): What if you could change your child's math class without changing schools?
+- [Gig Economy](https://montana2028.com/gig-economy.html): Offer your skills independently, set your price and bid on public jobs. What would change if your town were one of your customers?
 - [Platform Voting](https://montana2028.com/platform-voting.html): Ever vote for somebody and then wonder who they went to work for?
+- [Flux Tax](https://montana2028.com/flux-tax.html): See how you could pay zero in Flux Tax, why the rate would start high and how ideas from Montanans could bring it down.
+- [Voluntary Funding](https://montana2028.com/voluntary-funding.html): Would you pay for it yourself? Give Montanans a year to fund each spending bill. Try the dashboard, set a contribution cap and see which bills make it.
 - [Public Lands and Resources](https://montana2028.com/public-lands.html): If Montana managed more public land, how much would be left after fighting fires and funding county services?
 - [Power, AI and Space](https://montana2028.com/power-and-computing.html): How could Montana earn money from selling electricity, computing time and flight testing to customers in other states?
-- [Montana Works Act](https://montana2028.com/montana-works-act.html): How would Montana handle immigration, protect wages, hold employers accountable and give workers a way to earn citizenship?
 - [Montana Transparency Act](https://montana2028.com/montana-transparency-act.html): See who spent your money, ask for the receipt and spend a month watching the people who make the decisions. Read the proposed Montana Transparency Act.
 - [Bounty Hunters](https://montana2028.com/bounty-hunters.html): Who cashed the checks, who kept approving them and how can other states spot the same fraud?
+- [Montana Channel](https://montana2028.com/montana-channel.html): Montana would run its own streaming channel, sell advertising and publish the cost and net income of each program. See how sentencing records and follow-up would work.
 - [Someone Else Pays](https://montana2028.com/paying-down-debt.html): Who helps replace the taxes Montanans stop paying? Sell Montana-made hemp products, electricity and AI services across state lines. Keep more of the work here.
-- [Montana Land Ownership and Sovereignty](https://montana2028.com/land-ownership.html): Who owns Montana? A proposal to end foreign land ownership, protect working farms and ranches, hold polluters accountable and challenge federal land claims.
+- [Citizen Police](https://montana2028.com/public-safety.html): Give qualified Montanans, including veterans, an ongoing place in local law enforcement. Define who can act, who is in charge and who answers when something goes wrong.
+- [LocalAlert](https://montana2028.com/localalert.html): A voluntary way to ask nearby Montanans for help. Choose a task and who can see it, while emergency response stays with 911 and trained personnel.
+- [Montana Training Academy](https://montana2028.com/training-academy.html): Build an elite Montana National Guard, train rescue crews and sell courses to other states. What would Montana earn after costs?
+- [Public Shaming & Restitution](https://montana2028.com/public-shaming.html): For selected minor offenses, publish the sentencing permanently. Give the person a chance to speak and update the record when restitution and the sentence are complete.
 - [Citizen Judges](https://montana2028.com/citizen-judges.html): How could AI help a citizen judge while Montana simplifies its laws?
 - [Lawyers as Judges](https://montana2028.com/lawyers-on-the-bench.html): Montana2028 would bar attorneys from serving as judges.
 - [Replacing Judges](https://montana2028.com/replacing-judges.html): When should voters be able to remove a judge before the term ends?
-- [Cost of Living](https://montana2028.com/cost-of-living.html): Explore Montana2028 proposals for Property Tax, Housing, Education and Platform Voting, and how they could affect a family’s budget.
-- [Law & Order](https://montana2028.com/law-and-order.html): Explore Montana’s proposals on immigration, employer accountability, citizen judges, judicial reform and land ownership.
-- [Paying for Montana](https://montana2028.com/paying-for-montana.html): Explore Flux Tax, public spending transparency, Bounty Hunters, natural resources, energy and ways to bring outside money into Montana.
+- [Montana Works Act](https://montana2028.com/montana-works-act.html): How would Montana handle immigration, protect wages, hold employers accountable and give workers a way to earn citizenship?
+- [Montana Land Ownership and Sovereignty](https://montana2028.com/land-ownership.html): Who owns Montana? A proposal to end foreign land ownership, protect working farms and ranches, hold polluters accountable and challenge federal land claims.
+- [Cost of Living](https://montana2028.com/cost-of-living.html): Explore how housing, property taxes, education, independent work and platform voting could affect a Montana family’s budget.
+- [Law & Order](https://montana2028.com/law-and-order.html): Explore citizen police, LocalAlert, elite Guard training, sentencing and restitution, immigration, the courts and land ownership in Montana.
+- [Paying for Montana](https://montana2028.com/paying-for-montana.html): Explore Flux Tax, voluntary funding, public spending, natural resources and income from outside customers, including training and advertising.
 
 ## Tools and sources
 

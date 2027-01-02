@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LocalAlert | Montana 2028</title>
+<meta name="description" content="A voluntary way to ask nearby Montanans for help. Choose a task and who can see it, while emergency response stays with 911 and trained personnel.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://montana2028.com/localalert.html">
+<meta property="og:title" content="LocalAlert | Montana 2028">
+<meta property="og:description" content="A voluntary way to ask nearby Montanans for help. Choose a task and who can see it, while emergency response stays with 911 and trained personnel.">
+<meta property="og:image" content="https://montana2028.com/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3efe6">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20261231f">
+<link rel="stylesheet" href="montana.css?v=20270101h">
+<script defer src="navigation.js?v=20270101a"></script>
+<script defer src="ai-tip.js?v=20270102a"></script>
+<script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script defer src="blab.js?v=20270101a"></script>
+<script defer src="comments.js?v=20261119"></script>
+</head>
+<body id="top">
+<a href="#policy" class="skip">Skip to content</a>
+<header class="mast">
+  <div class="page-width">
+    <a class="wordmark" href="index.html"><img src="banner.jpg" alt="Montana 2028" width="2056" height="765"></a>
+    <a class="plan-link" href="summary.html">2-minute summary</a>
+    <button id="toggle-nav" type="button" hidden aria-label="Open menu" aria-controls="page-nav" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <nav id="page-nav" aria-label="Page">
+      <a href="index.html#bill">The bill</a>
+      <a href="index.html#deal">The deal</a>
+      <a href="index.html#numbers">Tax calculator</a>
+      <a href="index.html#pays">Who pays</a>
+      <a href="index.html#ask">Ask them</a>
+      <a href="index.html#issues">All proposals</a>
+      <a class="small-only" href="index.html#how">How to comment</a>
+    </nav>
+    <a class="action nav-cta" title="Compare your current bill with Flux Tax and see where you’d break even" href="index.html#numbers">Run your bill</a>
+  </div>
+</header>
+<main class="wrap discussion">
+<article id="policy" data-doc="montana2028_localalert" data-title="LocalAlert">
+<a class="back-link" href="law-and-order.html">Law &amp; Order</a>
+<h1>LocalAlert</h1>
+<div class="bt-guide"><span>Highlight a passage to comment.</span> <a href="https://blabbertree.com/">powered by <strong>blabbertree</strong></a></div>
+<p class="headline">An ambulance is on the way. The driveway forks three times and the house number blew off the post last winter.</p>
+<p>Your neighbor knows the road. You need somebody at the turnoff to show the crew where to go. How do you get the word to the right person without calling half the county?</p>
+<p><strong>That’s what LocalAlert is for.</strong> Give Montanans a way to ask for help and a way to offer it. Participation would be voluntary on both sides.</p>
+<p><strong>In an emergency, <a href="https://www.911.gov/calling-911/">call 911</a> and follow the dispatcher’s instructions.</strong> This page is a proposal. It cannot send an alert or dispatch help.</p>
+<h2 id="example">One driveway. One request.</h2>
+<p>Here’s how it could work. When you sign up, choose neighbors you trust. They decide which requests they’re willing to receive and when they’re available.</p>
+<ol class="steps">
+<li><strong>Ask for one thing.</strong> “Can somebody meet the ambulance at the county road?” The people you picked get the request. They don’t need a medical history.</li>
+<li><strong>Get an answer.</strong> One neighbor accepts. Everyone else sees the task is covered. Nobody has to guess whether ten people are coming or none.</li>
+<li><strong>Close the request.</strong> Once the crew finds the house, the alert ends. A household can change its list or leave at any time.</li>
+</ol>
+<h2 id="limits">How much should a neighbor know?</h2>
+<p>Knowing somebody needs a ride after a storm is one thing. Knowing which houses are empty, who lives alone or who has a medical condition is another. Give the person asking for help control over what gets shared.</p>
+<p>Keep a volunteer request separate from a police call. LocalAlert would give nobody authority to enter a home, confront a suspect or make an arrest. People interested in serving as officers can apply for a <a href="public-safety.html">formal role with a local department</a>.</p>
+<h2 id="community">Would it work on your road?</h2>
+<p>Ask a neighborhood to try it. How many requests got an answer? Did the help arrive? Would a text or a phone call work better where cell service is poor? Publish those results and the cost without identifying households.</p>
+<p>Neighbors with medical training could volunteer. How should a community verify qualifications? What should happen if nobody answers? Those questions need answers before anyone relies on the service.</p>
+<div class="connections" id="connections">
+<h2>Who pays?</h2>
+<p>If a town wants public money to run LocalAlert, show the cost of staffing, communications and privacy safeguards. Would residents <a href="voluntary-funding.html">put up the cost of getting it started and running it for a year?</a></p>
+</div>
+<div class="ask"><strong>What would you be willing to do for a neighbor?</strong> Describe the task. Leave addresses, phone numbers and medical details out of the comments.</div>
+</article>
+<section id="policy-comments" data-doc="montana2028_localalert" data-title="LocalAlert"></section>
+<section id="how">
+<h2>How This Works</h2>
+<p class="tag">Montana 2028 is a living proposal. You have a say in it.</p>
+<p>Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Keep names, accusations and private records out of public comments.</p>
+<p>There are no big rallies, no fundraising emails and no consultants. Montanans build the platform in public.</p>
+<p><a href="paying-down-debt.html">Someone Else Pays · How outside money can lower Flux Tax and pay down debt</a></p>
+</section>
+</main>
+<footer class="end"><div class="page-width">
+  <a class="wordmark" href="index.html">Montana 2028</a>
+  <p>Government exists to protect your freedom, not to manage your life.</p>
+  <p><a href="index.html#issues">All proposals</a> · <a href="index.html#how">How to comment</a> · <a href="#top">Back to top</a></p>
+</div></footer>
+<script data-goatcounter="https://montana2028.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

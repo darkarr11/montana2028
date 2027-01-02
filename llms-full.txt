@@ -46,7 +46,7 @@ Call the bank. Ask when you’ll make your last house payment.
 
 [Read the property tax proposal](https://montana2028.com/property-tax.html)
 
-[End property taxes for Montanans.](https://montana2028.com/property-tax.html#repeal) The house. The farm. The ranch. The shop. Build a barn with your own damn money and the county gets no annual raise for it.
+[End property taxes for Montanans.](https://montana2028.com/property-tax.html#repeal) The house. The farm. The ranch. The shop. Build a barn with your own money and the county gets no annual raise for it.
 
 **All property taxes?** Here’s where you might disagree. Protect qualifying long-term rentals and working farms and ranches, even when the owner lives elsewhere. Keep taxing the [out-of-state investor’s nightly vacation rental](https://montana2028.com/paying-down-debt.html#nonresidents).
 
@@ -64,6 +64,8 @@ That bus has to run Monday morning. [Show every district where the money’s com
 
 Two counties paid for the same road grader? [Ask who signed both checks.](https://montana2028.com/montana-transparency-act.html#search) The Montana Transparency Act would let you search the books in plain English. Use AI to flag suspicious payments. Have people check the evidence. Pay [Bounty Hunters](https://montana2028.com/bounty-hunters.html#reward) a share of what they recover from proven fraud.
 
+Before a spending bill takes effect, give Montanans one year to cover setup and the first year voluntarily. Cap what each person can give. One dollar short? The bill dies. [Try funding a bill.](https://montana2028.com/voluntary-funding.html#dashboard)
+
 Go after waste, too. Which programs have outlived their purpose? What could a school or county stop doing tomorrow without anybody missing it?
 
 ### Someone else pays.
@@ -75,6 +77,8 @@ Picture a teacher in Plains [selling a class to a family in Phoenix](https://mon
 Grow hemp in Montana. Pair it with Montana lumber. [Sell a truckload of finished wall panels to a builder in Spokane.](https://montana2028.com/paying-down-debt.html#hemp) Keep the farm, the mill and the manufacturing jobs here.
 
 Build [nuclear power plants](https://montana2028.com/power-and-computing.html#nuclear). Sell surplus electricity and [AI services](https://montana2028.com/power-and-computing.html#computing) across state lines. Invest a share of Montana’s [mineral wealth](https://montana2028.com/public-lands.html) the way [Alaska and Wyoming](https://montana2028.com/paying-down-debt.html#permanent-funds) do. Use earnings after expenses to cut taxes or pay down debt.
+
+Sell ads to outside businesses on the [Montana Channel](https://montana2028.com/montana-channel.html). Show the work behind a rescue or follow a crop from farm to factory. Report what’s left after production costs.
 
 Take your kid fishing. Leave your wallet in the truck. [Cover the license cost for Montanans.](https://montana2028.com/paying-down-debt.html#visitor-fees) Keep charging visitors. Give them good fishing and a reason to come back.
 
@@ -88,7 +92,7 @@ The more Montana earns and saves, the less Flux Tax has to raise. When the books
 
 The price
 
-### 22.65%? That’s a hell of a sales tax.
+### 22.65%? That’s a steep sales tax.
 
 It is. That’s one [statewide estimate](https://montana2028.com/flux-tax.html#calculator) for replacing property and individual income taxes. No rate has been chosen. Going above Montana’s [4% cap on a general statewide sales tax](https://mca.legmt.gov/bills/mca/title_0000/article_0080/part_0010/section_0160/0000-0080-0010-0160.html) requires voters to amend the state Constitution.
 
@@ -232,7 +236,19 @@ Under the [Montana Transparency Act](https://montana2028.com/montana-transparenc
 
 [Citizen judges](https://montana2028.com/citizen-judges.html) would have to explain decisions in plain English. [Lawyers could argue the case.](https://montana2028.com/lawyers-on-the-bench.html) They couldn’t be the judge in state or local court.
 
-Give voters more say in [removing judges who abuse their power](https://montana2028.com/replacing-judges.html).
+Give voters more say in [removing judges who abuse their power](https://montana2028.com/replacing-judges.html). What should the public see when a judge [sentences someone for a minor crime?](https://montana2028.com/public-shaming.html)
+
+### Who fixes the gate?
+
+Your neighbor can hire you to weld a hinge. Why can’t the county do the same at the fairgrounds?
+
+Let Montanans [offer any service independently](https://montana2028.com/gig-economy.html). Let government be a customer. Post the job, open the bids and show the final bill.
+
+### Who’s closest when help is miles away?
+
+[LocalAlert](https://montana2028.com/localalert.html) would help neighbors volunteer. Give qualified Montanans a continuing role in [local policing](https://montana2028.com/public-safety.html).
+
+Train an elite Guard. Give other states a reason to pay for seats at the [Montana Training Academy](https://montana2028.com/training-academy.html).
 
 ### Vote for the platform first.
 
@@ -312,7 +328,7 @@ Nothing in Montana's government, or in this platform for that matter, is written
 
 Montanans can change a rule, demand that lawmakers change or repeal a law, and even amend the state Constitution.
 
-What the hell is the point of electing lawmakers if “that's the law” is the end of the conversation?
+What is the point of electing lawmakers if “that's the law” is the end of the conversation?
 
 If elected representatives refuse to carry out the will of the people, voters can replace them. If officials abuse their authority or steal from the public, Montanans can pursue their removal and hold them accountable.
 
@@ -328,7 +344,7 @@ ALL Montanans.
 
 Some of the ideas here come from outside the building the box is sitting in.
 
-**The rest of the country can figure out their own shit.**
+**The rest of the country can decide for itself.**
 
 **MONTANANS DECIDE.**
 
@@ -342,31 +358,37 @@ Who runs Montana? We do. We run it the way we want. If you could set up Montana�
 
 ## Start with the bill.
 
-Montana 2028 would end [property taxes](https://montana2028.com/property-tax.html) for Montanans and let them keep the state income tax now coming out of their paychecks. Out-of-state investors would still pay property tax on [nightly vacation rentals](https://montana2028.com/paying-down-debt.html#nonresidents).
+End [property taxes](https://montana2028.com/property-tax.html) and state income taxes for Montanans. Keep taxing out-of-state investors’ [nightly vacation rentals](https://montana2028.com/paying-down-debt.html#nonresidents).
 
-The school bus still has to run Monday. The [Montana Transparency Act](https://montana2028.com/montana-transparency-act.html) would let you see who got paid and who signed the check. Use AI to flag suspicious bills. Have people check the evidence. Give [Bounty Hunters](https://montana2028.com/bounty-hunters.html) a share of the money they recover from proven fraud.
+The school bus still has to run Monday. [Open the books.](https://montana2028.com/montana-transparency-act.html) Let AI flag suspicious payments. Have people check the evidence. Pay [Bounty Hunters](https://montana2028.com/bounty-hunters.html) a share of what they recover from proven fraud.
+
+Give each spending bill a year to raise [voluntary contributions from Montanans](https://montana2028.com/voluntary-funding.html) for setup and year one. Cap each person’s share. Fall short and the bill dies.
 
 ## Bring money into Montana.
 
-Collect royalties on [natural resources](https://montana2028.com/public-lands.html). Sell [electricity and AI services](https://montana2028.com/power-and-computing.html) across state lines. Ship [Montana hemp wall panels](https://montana2028.com/paying-down-debt.html#hemp) to Spokane. Sell a class in Plains to a family in Phoenix. Keep charging [visitors to fish](https://montana2028.com/paying-down-debt.html#visitor-fees). Use Montana’s share after expenses to [pay down debt or lower taxes](https://montana2028.com/paying-down-debt.html).
+Collect [resource royalties](https://montana2028.com/public-lands.html). Charge [visitors to fish](https://montana2028.com/paying-down-debt.html#visitor-fees). Sell [power and AI services](https://montana2028.com/power-and-computing.html), [hemp panels](https://montana2028.com/paying-down-debt.html#hemp), [classes](https://montana2028.com/education.html#interstate), [rescue training](https://montana2028.com/training-academy.html) and [advertising on the Montana Channel](https://montana2028.com/montana-channel.html). Use net public earnings to [cut taxes or pay down debt](https://montana2028.com/paying-down-debt.html).
 
-[Flux Tax](https://montana2028.com/flux-tax.html) would cover the gap. It applies only to new, nonessential purchases. Buy used and pay zero. Groceries for home, medicine, gasoline, rent and other essentials would be exempt. The starting rate could be high. [Run your own numbers.](https://montana2028.com/index.html#numbers)
+[Flux Tax](https://montana2028.com/flux-tax.html) covers the gap. Pay once on new, nonessential purchases. Used goods, groceries for home, medicine, gasoline and rent are exempt. The rate could start high. [Run your numbers.](https://montana2028.com/index.html#numbers)
 
 ## What changes down the road?
 
-The kid who grew up down the hall should be able to live down the road. For five years, qualifying Montanans could [build a modest primary home](https://montana2028.com/housing.html#new-construction) without paying Flux Tax on materials or labor.
+For five years, waive Flux Tax on materials and labor for qualifying Montanans [building a modest primary home](https://montana2028.com/housing.html#new-construction).
 
-Reject all federal funding for Montana government programs. Fund every student’s base allowance here. [Parents choose the teachers.](https://montana2028.com/education.html) Kids move ahead when they can show what they’ve learned, whether that’s reading a book or building a dresser.
+Reject all federal funding for Montana government programs. Fund each student’s base allowance here. [Parents choose teachers.](https://montana2028.com/education.html) Kids advance by showing what they can do, from reading a book to building a dresser.
 
-The [Montana Works Act](https://montana2028.com/montana-works-act.html) would hold employers to the wages they promise and seek a federal path to citizenship for qualifying undocumented workers already here.
+Let Montanans [sell services independently](https://montana2028.com/gig-economy.html) and bid on public work. [Montana Works](https://montana2028.com/montana-works-act.html) would enforce promised wages and seek a federal path to citizenship for qualifying undocumented workers already here.
 
-In court, [citizen judges](https://montana2028.com/citizen-judges.html) would have to explain decisions in plain English. [Attorneys could represent you](https://montana2028.com/lawyers-on-the-bench.html) but couldn’t serve as state or local judges. [Who should be able to remove a judge](https://montana2028.com/replacing-judges.html) who abuses that power?
+Neighbors could volunteer through [LocalAlert](https://montana2028.com/localalert.html). Qualified residents could [serve as local officers](https://montana2028.com/public-safety.html).
+
+Have [citizen judges](https://montana2028.com/citizen-judges.html) explain rulings in plain English. [Lawyers could represent you](https://montana2028.com/lawyers-on-the-bench.html) but couldn’t sit on the state or local bench. Give voters a say in [removing judges](https://montana2028.com/replacing-judges.html).
+
+For selected minor offenses, [publish sentencing videos permanently](https://montana2028.com/public-shaming.html). Let people speak. Show when victims get paid back.
 
 ## Who gets the final say?
 
-Make Washington [prove its claim to Montana land](https://montana2028.com/land-ownership.html#federal-lands). Give Montana a say over [federal requirements](https://montana2028.com/paying-down-debt.html#independence). Put Montana’s two U.S. senators to work on [federal income tax relief](https://montana2028.com/flux-tax.html#federal) and a choice to keep Social Security or [take a buyout](https://montana2028.com/flux-tax.html#social-security). Those changes take federal action.
+Challenge [federal mandates](https://montana2028.com/paying-down-debt.html#independence). Make Washington [prove its land claims](https://montana2028.com/land-ownership.html#federal-lands). Have Montana’s U.S. senators pursue [federal income tax relief](https://montana2028.com/flux-tax.html#federal) and a choice to keep Social Security or [take a buyout](https://montana2028.com/flux-tax.html#social-security). Both take federal action.
 
-With [Platform Voting](https://montana2028.com/platform-voting.html), Montanans would choose the plan first. Then they’d elect the people who have to follow it for the next two years.
+With [Platform Voting](https://montana2028.com/platform-voting.html), choose the plan first. Then elect the people who must follow it for two years.
 
 ## Give Helena the assignment.
 
@@ -380,7 +402,7 @@ Source: https://montana2028.com/property-tax.html
 
 The property tax situation in Montana is unacceptable. Everybody knows it.
 
-But will anybody do a damn thing about it?
+But will anybody do anything about it?
 
 Yes, we will.
 
@@ -388,13 +410,13 @@ We’re taking Montana back, starting with property taxes.
 
 In November 2023, a 67-year-old retired Montana contractor [told Q2 in Billings](https://www.ktvq.com/news/local-news/montana-retiree-says-hes-heading-back-to-work-to-cover-rising-property-taxes) he was going back to work to cover the increase in property taxes on his home.
 
-He built the damn house himself.
+He built that house himself.
 
 How many times does a man have to earn the house he built?
 
 Montana2028’s first priority is to end property taxes for Montanans. Homes. Farms. Ranches. Businesses.
 
-## 1. What the hell does “paid off” mean?
+## 1. What does “paid off” mean?
 
 Call the bank and ask how many payments you have left on your house. They can tell you right down to the penny what it’ll take to be done with them.
 
@@ -402,7 +424,7 @@ Now call the county and ask the same question.
 
 Think about what it took to get that place paid off. The overtime. The pickup you kept running for another five years. The weekends you spent finishing the basement because you couldn’t afford to hire somebody to do it.
 
-Then the place down the road sells for twice what you paid for yours. Congratulations. On paper, you may be worth a hell of a lot more. How much of that money went into your checking account?
+Then the place down the road sells for twice what you paid for yours. Congratulations. On paper, you may be worth twice as much. How much of that money went into your checking account?
 
 Suppose the tax bill goes up $600 a year. That’s $50 a month out of the same retirement check. Somebody says you can always sell.
 
@@ -410,7 +432,7 @@ What if the whole point of working all those years was to stay?
 
 Under Montana law, unpaid property taxes can lead to a lien. There’s [time to pay it off](https://mca.legmt.gov/bills/mca/title_0150/chapter_0180/part_0010/section_0110/0150-0180-0010-0110.html) and the law requires [notice](https://mca.legmt.gov/bills/2025/mca/title_0150/chapter_0180/part_0020/section_0190/0150-0180-0020-0190.html). If the lien goes unpaid, even a home you own free and clear of a mortgage can end up at [public auction](https://mca.legmt.gov/bills/mca/title_0150/chapter_0180/part_0020/section_0200/0150-0180-0020-0200.html).
 
-That’s what pisses people off. Government gets to put a price on your right to stay in your own home. Every single year.
+That’s why people are furious. Government gets to put a price on your right to stay in your own home. Every single year.
 
 ## 2. “Your taxes went down.” Whose?
 
@@ -503,7 +525,7 @@ Those are examples. The [statewide Flux Tax calculator](https://montana2028.com/
 
 What about a ranch owned by someone who lives out of state? Ending property taxes still leaves a question for Montanans. [Should an absentee owner have to put workable land to use?](https://montana2028.com/land-ownership.html#idle-land)
 
-## 6. Why the hell would this wait until 2028?
+## 6. Why would this wait until 2028?
 
 **This isn’t a plan for 2028. It’s a deadline.** By then, show Montanans the repeal on the books, a date for the last bill and funding for each school district, town and county.
 
@@ -522,134 +544,9 @@ We’re taking our state back one way or another.
 
 Get on board or get voted out.
 
-<!-- proposal: flux-tax -->
-# Flux Tax
-Source: https://montana2028.com/flux-tax.html
+**What did your last two bills say?** Share the town or county, the years and the dollar amounts. What did you have to give up? If your bill went down, say so. Leave out your address and account number.
 
-What if you could choose to pay zero in Flux Tax?
-
-Keep the kitchen table you have. Buy one secondhand. Either way, you pay zero. Choose a brand-new table and the store collects the tax once, at checkout.
-
-**The choice to make a taxable purchase is completely voluntary.** Flux Tax would apply only to the first retail sale of new, nonessential goods and services. Groceries for home, medicine, medical care, housing costs such as rent and mortgage payments, basic utilities, childcare and education would be exempt. If you make no taxable purchases, you owe no Flux Tax.
-
-**Gasoline is an essential, too.** If you drive 30 miles to pick up a prescription, you’d pay zero Flux Tax on the medicine and zero on the gas. The budget example already excludes fuel. It assumes no change to existing gasoline taxes.
-
-Building a home? The [five-year construction exemption](https://montana2028.com/housing.html#new-construction) would cover materials and labor for qualifying Montanans building a modest primary residence.
-
-**Planning to keep renting?** The family upstairs could use that exemption to build a home. When they move out, their apartment could be the one you use to negotiate a better deal. [See how the proposals work together.](https://montana2028.com/housing.html#competition) The household calculator assumes your rent stays the same.
-
-## What comes off the bill?
-
-End [property taxes](https://montana2028.com/property-tax.html#repeal) and state individual income tax for Montanans. Protect qualifying long-term rentals and working farms and ranches. Special assessments stay separate.
-
-**[SOMEONE ELSE PAYS.](https://montana2028.com/paying-down-debt.html)** Keep collecting on out-of-state owners’ vacation properties and Montana income already taxable to nonresidents. Sell electricity and AI services across state lines. Every dollar available for public services reduces what Flux Tax has to cover.
-
-Going fishing on the Clark Fork this Saturday? Drop the resident fishing license fee. [Keep charging visitors.](https://montana2028.com/paying-down-debt.html#visitor-fees) The calculator leaves out the cost of replacing resident fees for now.
-
-## Does a business pay?
-
-A store buys ten new TVs to resell. No Flux Tax on the inventory. Moving a TV between stores under the same ownership doesn’t trigger it either. Sell one to a customer in Montana and the tax applies once. Put a new one in the store’s own break room and the business pays it.
-
-What about lumber that becomes part of a finished product? How to handle materials like that is still open.
-
-**Montana-owned corporations would owe zero state corporate income tax.** An out-of-state company could earn the same treatment by investing here. Suppose a family from Idaho reopens a sawmill in Sanders County. What investment should qualify? How much Montana ownership should count?
-
-Those terms still need work. The state would have to change [its corporate tax rules](https://revenue.mt.gov/taxes/corporate-income-tax) and address [constitutional limits on different treatment of out-of-state companies](https://archive.legmt.gov/content/Committees/Interim/2017-2018/Revenue-and-Transportation/Taxes-Changing-Economy/Meetings/Jan-2018/2018-01-16-memo-to-joint-subcomm-on-federal-const-provisions.pdf#page=3).
-
-But remember, Montanans can change state law and even [amend the Montana Constitution](https://mca.legmt.gov/bills/mca/title_0000/article_0140/part_0010/section_0090/0000-0140-0010-0090.html). Changing the [U.S. Constitution](https://www.archives.gov/federal-register/constitution) takes ratification by 38 states.
-
-**We still have the power to change any of it. If we don’t wait too long.**
-
-## What about federal income tax?
-
-Say Montana takes over a program and Washington quits sending the check. **When does Washington quit taking the money out of your paycheck?**
-
-Give Montana’s two U.S. senators the assignment. Negotiate a federal income tax credit or exemption for Montanans. Include programs Montana takes over and those it decides to drop. Get Congress to put it into law. [Show what it would take to break even.](https://montana2028.com/paying-down-debt.html#independence)
-
-The long-term goal? Washington sends Montana an itemized bill. The Montana Legislature checks each line against the Constitution. Montana pays its share of the work that passes that test. That payment would replace your federal income tax. Want to chip in for a train in California? Go right ahead.
-
-## What did you pay into Social Security and Medicare?
-
-Find “Taxes Paid” on your Social Security statement. [Here’s a sample.](https://www.ssa.gov/myaccount/assets/materials/statement-redesign-online.pdf#page=2) Look at your share. Now look at what your employers paid. Whose work earned that paycheck?
-
-**Montana 2028 would give you a choice.** Keep Social Security, including the checks you already receive. Or take a federal buyout of the Social Security and Medicare payroll taxes you and your employers paid on your earnings, **plus interest**.
-
-Before anyone signs, show them the interest rate, how past benefits affect the offer, what happens to Medicare coverage and how Washington would fund the buyout.
-
-These proposals require changes to [federal income tax](https://www.archives.gov/milestone-documents/16th-amendment) and [payroll tax](https://www.irs.gov/taxtopics/tc751) laws. Current taxes remain due. Neither calculator counts a federal tax cut or a buyout.
-
-## Why would the rate come down?
-
-**Replacing property taxes and Montana’s individual income tax at once would take a high starting rate.** What happens next depends in part on the ideas Montanans bring forward. A power plant could sell electricity across state lines. A county could share expensive equipment with its neighbors. Someone who does the work every day may know a better way to get it done.
-
-Each budget review would show what those ideas earned or saved after costs. As the amount left for Flux Tax to cover shrinks, the rate would come down, assuming taxable purchases hold steady. Money used to pay down debt would count toward debt only. The public could check the math behind each change.
-
-At the spending level in this example, every **$219 million a year** in new income or savings available for tax relief cuts roughly **one percentage point** off the required rate. If more people buy used, taxable sales fall and the same budget takes a higher rate.
-
-## How high would it start?
-
-For fiscal 2027, replacing the [individual income tax](https://static.legmt.gov/Divisions/LFD/Revenue/Volume-2/2029-Biennium/Vol2-Revenue-Estimate-as-Adopted-29Bi.pdf#page=11) and [property taxes statewide](https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=240) takes about **$5.01 billion a year**. That includes money schools and local governments rely on.
-
-After the proposed resource charges and the estimated AI savings below, the consumption tax would have to raise **$4.88 billion**. Put the $71.5 million tied to oil and coal exports toward debt instead, and the tax has to raise **$4.95 billion**. The calculator starts with that choice.
-
-**22.65% is one estimate for replacing those two taxes.** It assumes people keep buying the same amount. If taxable spending drops 10% without any extra savings, the estimate rises to **25.17%**.
-
-**What if Montanans find another $500 million a year in savings?** At the original spending level, the estimate falls to **20.36%**. That’s a scenario you can test. The starting calculation assumes $0 in additional annual savings.
-
-The full replacement example assumes Montana gives up all individual income and property tax revenue, including what nonresidents pay. The [nonresident proposal](https://montana2028.com/paying-down-debt.html#nonresidents) would reduce the amount to replace. The rules, legal changes and dollars are still open. Two more figures affect the rate.
-
-- **Corporate income tax.** Montana [projects $319.7 million](https://static.legmt.gov/Divisions/LFD/Revenue/Volume-2/2029-Biennium/Vol2-Revenue-Estimate-as-Adopted-29Bi.pdf#page=11) for fiscal 2027. If every dollar had to be replaced, the estimate would rise to 24.12% at the original spending level. The actual share depends on which companies qualify.
-- **Business purchases.** Count eligible purchases for a company’s own use once. Any sales beyond the household and visitor estimate spread the cost over more purchases, bringing the rate down.
-
-The calculator lets you test both. Montana 2028 has yet to set a starting rate. [What if you disagree with the numbers?](https://montana2028.com/index.html#questions)
-
-Once public services and reserves are funded, a surplus could support a dividend for Montanans. The break-even estimates above leave no money for a dividend.
-
-Montana's [constitution](https://mca.legmt.gov/bills/mca/title_0000/article_0080/part_0010/section_0160/0000-0080-0010-0160.html) limits a general statewide sales or use tax to 4%. If that limit applies to Flux Tax, a higher rate would require [voters to approve a constitutional amendment](https://archive.legmt.gov/content/Committees/Interim/2025-2026/RIC/Meetings/November_12_13_2025/Constitutional-Limit-on-Sales-Tax-FINAL.pdf#page=2). At 4%, the original purchases would bring in around $874 million, leaving **$4.08 billion unfunded**.
-
-For comparison, the [levy on class 4.1 primary residences](https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=235) alone is about $594 million. A 2.72% rate could cover that amount on the original sales estimate. This narrower option keeps income tax and other property taxes, including separately classified agricultural homes and rentals. It assumes a way to send replacement funds back to each affected community.
-
-## How much comes from outside Montana?
-
-Visitors spent an estimated [$5.64 billion in Montana in 2025](https://scholarworks.umt.edu/itrr_pubs/503/). If 65% of their purchases qualify, a 4% tax could bring in about $137 million after collection losses. That money is already in the consumption tax total.
-
-The [resource proposal](https://montana2028.com/public-lands.html) could raise about $128 million a year after costs and a reserve. Roughly $72 million of that estimate relates to oil and coal shipped outside Montana. Producers would owe the charge. How much they could pass on to buyers is unknown.
-
-Together, about **$209 million** in this 4% example is tied to visitors and exports. In 2025, [22% of residential property tax payments](https://www.bber.umt.edu/pubs/seminars/2026/SalesTaxJeffMichael2026.pdf#page=10) came from bills mailed to out-of-state addresses. A mailing address alone can’t tell you who lives there or whether a Montana family rents the house year-round. Count existing taxes once and check what [vacationers would pay on the whole booking](https://montana2028.com/paying-down-debt.html#nonresidents).
-
-[Selling electricity, computing time or flight testing](https://montana2028.com/power-and-computing.html) could earn more. Count Montana's share only when a buyer agrees to a price that covers costs. The starting estimate assumes no new profit from those projects.
-
-## Could AI catch a bad payment before it goes out?
-
-Start with one practical test. Compare Medicaid claims against prior payments to catch duplicate bills. Auditors would check each lead, protect patient records and give providers a way to correct mistakes. An AI flag alone should never establish fraud or deny care.
-
-Using the [state general fund share of Medicaid](https://archive.legmt.gov/content/Publications/fiscal/2027-Biennium/Committees/Section-B/DPHHS-Dept-Updates-Dec2025.pdf#page=7) and a [historical estimate of payment losses](https://www.cms.gov/files/document/2024-medicaid-chip-supplemental-improper-payment-data.pdf#page=52), an extra 10% reduction in losses would save about $1.04 million. Subtract $750,000 for staff and systems and about **$294,000 remains**. At 5% prevention the pilot loses about $228,000. At 20% it saves about $1.34 million after costs. The pilot would have to prove what it actually saves.
-
-Use the [Montana Transparency Act’s public ledger](https://montana2028.com/montana-transparency-act.html#ledger) to show what auditors prevented, recovered and spent. Count only verified savings beyond current safeguards. Apply the same test to contracts, duplicate invoices and subscriptions agencies no longer use.
-
-What if a Montana business found the same fraud in six states? [Bounty Hunters could earn money nationwide](https://montana2028.com/bounty-hunters.html#nationwide). Only recurring savings that Montana keeps after expenses could lower the rate year after year.
-
-## What would bring the rate down?
-
-**This is a starting point.** The example replaces both taxes in full and assumes no retained nonresident revenue. It leaves out the net cost of [rejecting federal funding](https://montana2028.com/paying-down-debt.html#independence) and the costs of the Montana Works and Transparency proposals. Change the assumptions and see what happens to the rate.
-
-“Other annual savings” starts at $0. Try a savings idea of your own. The [AI pilot estimate](https://montana2028.com/flux-tax.html#oversight) is separate. To leave it out, open “Public earnings, debt and AI savings” and choose “No pilot or savings.”
-
-At 4%, the two-tax estimate collects $874 million toward a $4.95 billion need before corporate relief or extra business purchases. The workbook below also works without browser scripts.
-
-### Where do these figures come from?
-
-The fiscal 2027 target uses projected income tax and statewide property levies. Starting with [2025 household spending](https://fred.stlouisfed.org/release/tables?eid=216760&rid=391) and visitor spending, the model estimates which purchases qualify. It allows 5% for uncollected tax and 1.5% for retailers, leaving an effective sales base of $21.85 billion. A [broader state estimate](https://archive.legmt.gov/content/Committees/Interim/2025-2026/RIC/Meetings/November_12_13_2025/DOR-Sales-Tax-Memo.pdf#page=2) covers different purchases.
-
-In the workbook, Budget shows what it takes to replace individual income and property taxes. Scenario lets you test corporate tax relief and additional business sales, then see the effect on your household. The slider limits are there to test ideas. A drop in spending applies to residents, visitors and businesses alike. The rate button rounds up to the next hundredth of a percentage point when needed to cover costs.
-
-The resource example assumes an additional 5% charge on extraction, $1 per megawatt-hour of wind and solar power and $5 per thousand board feet of timber. It applies those charges to 75% of the modeled production, deducts administration costs and sets aside 10% of the remainder. None of these rates has been adopted.
-
-The debt slider applies to the estimated oil and coal export share and any new public business profits. The oil share uses a 2016 estimate. Shipment patterns and prices can change. Visitor payments remain part of Flux Tax. Spending the same dollar on debt and tax relief would overstate what Montana can afford.
-
-The AI test treats 90% of the state's fiscal 2025 general fund Medicaid spending as claims. It applies Montana's historical 2.5% monetary loss estimate and tests additional prevention beyond current controls. The comparison excludes new land management costs, assumes no net change in tax administration costs and counts no speculative staff time savings.
-
-[Download the state budget, household calculator and sources (Excel)](https://montana2028.com/Montana2028-Resource-Revenue.xlsx)
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
 
 <!-- proposal: housing -->
 # Housing
@@ -785,6 +682,10 @@ Build a conventional wall beside the hemp wall. Publish the material bills, labo
 Compare rents people actually sign for, including renewals and free months, on similar homes in the same town. Track how many are available in each price range and how long they sit empty. Count how many vacation rentals switch to year-round leases.
 
 Count how many Montanans who didn't own a home bought or built one. Compare what they paid up front, what it costs them each month and how much of their income that takes. A town can issue twice as many building permits and still leave the same people renting.
+
+**How long should you or your family have lived in Montana to qualify?** Which family members should count?
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
 
 <!-- proposal: education -->
 # Education
@@ -922,6 +823,64 @@ Let them fight. Montana voters outnumber them.
 
 Freedom for Montanans.
 
+**What's missing? What doesn't make sense?** What would you change?
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
+<!-- proposal: gig-economy -->
+# Gig Economy
+Source: https://montana2028.com/gig-economy.html
+
+Your neighbor needs a gate welded. You name your price. He says yes. What changes when the gate belongs to the county?
+
+For one thing, you helped pay for that gate. You ought to know the job is available, have a shot at the work and see who got the check.
+
+**Montana 2028 would protect your freedom to offer any service independently.** You decide what you do, what you charge and when you work. The customer decides whether to hire you. Either of you can walk away before you make a deal.
+
+Teach a kid to read. Repair a tractor. Keep the books for three small businesses. Do it full time or take one job on a Saturday. Find customers by word of mouth, through an app or on your own website.
+
+## Government can be a customer, too.
+
+Maybe you can fix one gate at the fairgrounds. You can’t promise to maintain every gate in the county for three years. Why tie the two jobs together if a separate bid could save money?
+
+1. **Post the job.** Show the broken hinge, the location, the deadline, the qualifications and how the county will choose a bid.
+2. **Let people quote it.** A welder working alone and a shop with ten employees both get a shot. Include travel, materials and a plan for fixing anything that goes wrong.
+3. **Show the result.** Who won? Why? Who checked that the gate swings and latches? Put the contract, the approval and the final payment on the [public ledger](https://montana2028.com/montana-transparency-act.html#ledger).
+
+Suppose the county could have done the repair for $400. A welder charges $300. The county spends another $60 arranging and inspecting the job. **That saves $40.** If a county crew is already next door and can do it for $200, send the crew.
+
+Those are example prices. Compare the same quality of work and count only expenses the county can actually avoid. One cheaper repair won’t justify cutting the statewide [Flux Tax rate](https://montana2028.com/flux-tax.html#calculator).
+
+## What if your government job goes away?
+
+Honor the pay and benefits people have earned. Give a former county bookkeeper the same opportunity to bid as a bookkeeper who just lost a job at the mill. Neither gets first dibs.
+
+Under the [Education proposal](https://montana2028.com/education.html), independent teachers could hire either one to handle their books. A few hours a week for each teacher could add up to a full week of work.
+
+## How much of a $50 ride do you keep?
+
+Here’s one idea for discussion. A rider needs a lift to an appointment in the next town. Drivers could quote a fare directly or through several apps. The rider could compare offers and see the full price before booking.
+
+Say you quote $50. An app takes $5. Fuel and wear on the car cost $20, including the empty trip home. That leaves $25. If the round trip takes two hours, **you’re down to $12.50 an hour** before any other expenses.
+
+Would you still take the trip? What would you charge to wait and bring the rider home?
+
+## Which rules earn their keep?
+
+Ask what could go wrong on each job. What insurance should a driver carry? What proof of skill should a welder show? Who pays if the repair fails? A rule that blocks a qualified person from working should have to justify itself.
+
+Montanans still need to decide which licensing rules to change, how to settle disputes over unpaid work and whether a public job board would be worth the cost. An employer shouldn’t be able to dodge [a promised wage](https://montana2028.com/montana-works-act.html#paycheck) by calling a shift a gig.
+
+## Who else could hire you?
+
+An experienced Montana instructor could teach a winter rescue course at the [Montana Training Academy](https://montana2028.com/training-academy.html). A crew from Idaho could pay to attend. That brings outside money into Montana without requiring anyone to move here.
+
+The instructor earns the teaching fee. For [Montana’s budget](https://montana2028.com/paying-for-montana.html), count only what the state keeps after paying the instructor and covering equipment, facilities and every other course expense.
+
+**What’s one service you’d offer tomorrow?** What’s standing in your way, and would you take the job if your town were the customer?
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
 <!-- proposal: platform-voting -->
 # Platform Voting
 Source: https://montana2028.com/platform-voting.html
@@ -947,6 +906,203 @@ For the next two years, the winning platform is the government's road map. Elect
 Now that same donor calls. The platform voters chose spells out how to lower your property taxes. His tax break isn't in it. No matter how much money he gave the campaign, your representative can't put your tax bill aside to work on his.
 
 **Why wait for the next election?** Ask today's legislators which proposals they support and what they'll do about them now. If they refuse to act on a plan you back, support someone who will when that seat comes up for election.
+
+**What should happen if your representative does it anyway?** And if something comes up that really can't wait until the next election, who gets to make an exception?
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
+<!-- proposal: flux-tax -->
+# Flux Tax
+Source: https://montana2028.com/flux-tax.html
+
+What if you could choose to pay zero in Flux Tax?
+
+Keep the kitchen table you have. Buy one secondhand. Either way, you pay zero. Choose a brand-new table and the store collects the tax once, at checkout.
+
+**The choice to make a taxable purchase is completely voluntary.** Flux Tax would apply only to the first retail sale of new, nonessential goods and services. Groceries for home, medicine, medical care, housing costs such as rent and mortgage payments, basic utilities, childcare and education would be exempt. If you make no taxable purchases, you owe no Flux Tax.
+
+**Gasoline is an essential, too.** If you drive 30 miles to pick up a prescription, you’d pay zero Flux Tax on the medicine and zero on the gas. The budget example already excludes fuel. It assumes no change to existing gasoline taxes.
+
+Building a home? The [five-year construction exemption](https://montana2028.com/housing.html#new-construction) would cover materials and labor for qualifying Montanans building a modest primary residence.
+
+**Planning to keep renting?** The family upstairs could use that exemption to build a home. When they move out, their apartment could be the one you use to negotiate a better deal. [See how the proposals work together.](https://montana2028.com/housing.html#competition) The household calculator assumes your rent stays the same.
+
+## What comes off the bill?
+
+End [property taxes](https://montana2028.com/property-tax.html#repeal) and state individual income tax for Montanans. Protect qualifying long-term rentals and working farms and ranches. Special assessments stay separate.
+
+**[SOMEONE ELSE PAYS.](https://montana2028.com/paying-down-debt.html)** Keep collecting on out-of-state owners’ vacation properties and Montana income already taxable to nonresidents. Sell electricity and AI services across state lines. Every dollar available for public services reduces what Flux Tax has to cover.
+
+Going fishing on the Clark Fork this Saturday? Drop the resident fishing license fee. [Keep charging visitors.](https://montana2028.com/paying-down-debt.html#visitor-fees) The calculator leaves out the cost of replacing resident fees for now.
+
+## Does a business pay?
+
+A store buys ten new TVs to resell. No Flux Tax on the inventory. Moving a TV between stores under the same ownership doesn’t trigger it either. Sell one to a customer in Montana and the tax applies once. Put a new one in the store’s own break room and the business pays it.
+
+What about lumber that becomes part of a finished product? How to handle materials like that is still open.
+
+**Montana-owned corporations would owe zero state corporate income tax.** An out-of-state company could earn the same treatment by investing here. Suppose a family from Idaho reopens a sawmill in Sanders County. What investment should qualify? How much Montana ownership should count?
+
+Those terms still need work. The state would have to change [its corporate tax rules](https://revenue.mt.gov/taxes/corporate-income-tax) and address [constitutional limits on different treatment of out-of-state companies](https://archive.legmt.gov/content/Committees/Interim/2017-2018/Revenue-and-Transportation/Taxes-Changing-Economy/Meetings/Jan-2018/2018-01-16-memo-to-joint-subcomm-on-federal-const-provisions.pdf#page=3).
+
+But remember, Montanans can change state law and even [amend the Montana Constitution](https://mca.legmt.gov/bills/mca/title_0000/article_0140/part_0010/section_0090/0000-0140-0010-0090.html). Changing the [U.S. Constitution](https://www.archives.gov/federal-register/constitution) takes ratification by 38 states.
+
+**We still have the power to change any of it. If we don’t wait too long.**
+
+## What about federal income tax?
+
+Say Montana takes over a program and Washington quits sending the check. **When does Washington quit taking the money out of your paycheck?**
+
+Give Montana’s two U.S. senators the assignment. Negotiate a federal income tax credit or exemption for Montanans. Include programs Montana takes over and those it decides to drop. Get Congress to put it into law. [Show what it would take to break even.](https://montana2028.com/paying-down-debt.html#independence)
+
+The long-term goal? Washington sends Montana an itemized bill. The Montana Legislature checks each line against the Constitution. Montana pays its share of the work that passes that test. That payment would replace your federal income tax. Want to chip in for a train in California? Go right ahead.
+
+## What did you pay into Social Security and Medicare?
+
+Find “Taxes Paid” on your Social Security statement. [Here’s a sample.](https://www.ssa.gov/myaccount/assets/materials/statement-redesign-online.pdf#page=2) Look at your share. Now look at what your employers paid. Whose work earned that paycheck?
+
+**Montana 2028 would give you a choice.** Keep Social Security, including the checks you already receive. Or take a federal buyout of the Social Security and Medicare payroll taxes you and your employers paid on your earnings, **plus interest**.
+
+Before anyone signs, show them the interest rate, how past benefits affect the offer, what happens to Medicare coverage and how Washington would fund the buyout.
+
+These proposals require changes to [federal income tax](https://www.archives.gov/milestone-documents/16th-amendment) and [payroll tax](https://www.irs.gov/taxtopics/tc751) laws. Current taxes remain due. Neither calculator counts a federal tax cut or a buyout.
+
+## Why would the rate come down?
+
+**Replacing property taxes and Montana’s individual income tax at once would take a high starting rate.** What happens next depends in part on the ideas Montanans bring forward. A power plant could sell electricity across state lines. A county could share expensive equipment with its neighbors. Someone who does the work every day may know a better way to get it done.
+
+What if Montanans chose which programs to fund directly? Try the [Voluntary Funding dashboard](https://montana2028.com/voluntary-funding.html#dashboard). Cover an existing expense and Flux Tax has less to pay for. Fund a brand-new program and the old bills still have to be paid.
+
+Each budget review would show what those ideas earned or saved after costs. As the amount left for Flux Tax to cover shrinks, the rate would come down, assuming taxable purchases hold steady. Money used to pay down debt would count toward debt only. The public could check the math behind each change.
+
+At the spending level in this example, every **$219 million a year** in new income or savings available for tax relief cuts roughly **one percentage point** off the required rate. If more people buy used, taxable sales fall and the same budget takes a higher rate.
+
+## How high would it start?
+
+For fiscal 2027, replacing the [individual income tax](https://static.legmt.gov/Divisions/LFD/Revenue/Volume-2/2029-Biennium/Vol2-Revenue-Estimate-as-Adopted-29Bi.pdf#page=11) and [property taxes statewide](https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=240) takes about **$5.01 billion a year**. That includes money schools and local governments rely on.
+
+After the proposed resource charges and the estimated AI savings below, the consumption tax would have to raise **$4.88 billion**. Put the $71.5 million tied to oil and coal exports toward debt instead, and the tax has to raise **$4.95 billion**. The calculator starts with that choice.
+
+**22.65% is one estimate for replacing those two taxes.** It assumes people keep buying the same amount. If taxable spending drops 10% without any extra savings, the estimate rises to **25.17%**.
+
+**What if Montanans find another $500 million a year in savings?** At the original spending level, the estimate falls to **20.36%**. That’s a scenario you can test. The starting calculation assumes $0 in additional annual savings.
+
+The full replacement example assumes Montana gives up all individual income and property tax revenue, including what nonresidents pay. The [nonresident proposal](https://montana2028.com/paying-down-debt.html#nonresidents) would reduce the amount to replace. The rules, legal changes and dollars are still open. Two more figures affect the rate.
+
+- **Corporate income tax.** Montana [projects $319.7 million](https://static.legmt.gov/Divisions/LFD/Revenue/Volume-2/2029-Biennium/Vol2-Revenue-Estimate-as-Adopted-29Bi.pdf#page=11) for fiscal 2027. If every dollar had to be replaced, the estimate would rise to 24.12% at the original spending level. The actual share depends on which companies qualify.
+- **Business purchases.** Count eligible purchases for a company’s own use once. Any sales beyond the household and visitor estimate spread the cost over more purchases, bringing the rate down.
+
+The calculator lets you test both. Montana 2028 has yet to set a starting rate. [What if you disagree with the numbers?](https://montana2028.com/index.html#questions)
+
+Once public services and reserves are funded, a surplus could support a dividend for Montanans. The break-even estimates above leave no money for a dividend.
+
+Montana's [constitution](https://mca.legmt.gov/bills/mca/title_0000/article_0080/part_0010/section_0160/0000-0080-0010-0160.html) limits a general statewide sales or use tax to 4%. If that limit applies to Flux Tax, a higher rate would require [voters to approve a constitutional amendment](https://archive.legmt.gov/content/Committees/Interim/2025-2026/RIC/Meetings/November_12_13_2025/Constitutional-Limit-on-Sales-Tax-FINAL.pdf#page=2). At 4%, the original purchases would bring in around $874 million, leaving **$4.08 billion unfunded**.
+
+For comparison, the [levy on class 4.1 primary residences](https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=235) alone is about $594 million. A 2.72% rate could cover that amount on the original sales estimate. This narrower option keeps income tax and other property taxes, including separately classified agricultural homes and rentals. It assumes a way to send replacement funds back to each affected community.
+
+## How much comes from outside Montana?
+
+Visitors spent an estimated [$5.64 billion in Montana in 2025](https://scholarworks.umt.edu/itrr_pubs/503/). If 65% of their purchases qualify, a 4% tax could bring in about $137 million after collection losses. That money is already in the consumption tax total.
+
+The [resource proposal](https://montana2028.com/public-lands.html) could raise about $128 million a year after costs and a reserve. Roughly $72 million of that estimate relates to oil and coal shipped outside Montana. Producers would owe the charge. How much they could pass on to buyers is unknown.
+
+Together, about **$209 million** in this 4% example is tied to visitors and exports. In 2025, [22% of residential property tax payments](https://www.bber.umt.edu/pubs/seminars/2026/SalesTaxJeffMichael2026.pdf#page=10) came from bills mailed to out-of-state addresses. A mailing address alone can’t tell you who lives there or whether a Montana family rents the house year-round. Count existing taxes once and check what [vacationers would pay on the whole booking](https://montana2028.com/paying-down-debt.html#nonresidents).
+
+[Selling electricity, computing time or flight testing](https://montana2028.com/power-and-computing.html) could earn more. Count Montana's share only when a buyer agrees to a price that covers costs. The starting estimate assumes no new profit from those projects.
+
+## Could AI catch a bad payment before it goes out?
+
+Start with one practical test. Compare Medicaid claims against prior payments to catch duplicate bills. Auditors would check each lead, protect patient records and give providers a way to correct mistakes. An AI flag alone should never establish fraud or deny care.
+
+Using the [state general fund share of Medicaid](https://archive.legmt.gov/content/Publications/fiscal/2027-Biennium/Committees/Section-B/DPHHS-Dept-Updates-Dec2025.pdf#page=7) and a [historical estimate of payment losses](https://www.cms.gov/files/document/2024-medicaid-chip-supplemental-improper-payment-data.pdf#page=52), an extra 10% reduction in losses would save about $1.04 million. Subtract $750,000 for staff and systems and about **$294,000 remains**. At 5% prevention the pilot loses about $228,000. At 20% it saves about $1.34 million after costs. The pilot would have to prove what it actually saves.
+
+Use the [Montana Transparency Act’s public ledger](https://montana2028.com/montana-transparency-act.html#ledger) to show what auditors prevented, recovered and spent. Count only verified savings beyond current safeguards. Apply the same test to contracts, duplicate invoices and subscriptions agencies no longer use.
+
+What if a Montana business found the same fraud in six states? [Bounty Hunters could earn money nationwide](https://montana2028.com/bounty-hunters.html#nationwide). Only recurring savings that Montana keeps after expenses could lower the rate year after year.
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
+## What would bring the rate down?
+
+**This is a starting point.** The example replaces both taxes in full and assumes no retained nonresident revenue. It leaves out the net cost of [rejecting federal funding](https://montana2028.com/paying-down-debt.html#independence) and the costs of the Montana Works and Transparency proposals. Change the assumptions and see what happens to the rate.
+
+“Other annual savings” starts at $0. Try a savings idea of your own. The [AI pilot estimate](https://montana2028.com/flux-tax.html#oversight) is separate. To leave it out, open “Public earnings, debt and AI savings” and choose “No pilot or savings.”
+
+At 4%, the two-tax estimate collects $874 million toward a $4.95 billion need before corporate relief or extra business purchases. The workbook below also works without browser scripts.
+
+### Where do these figures come from?
+
+The fiscal 2027 target uses projected income tax and statewide property levies. Starting with [2025 household spending](https://fred.stlouisfed.org/release/tables?eid=216760&rid=391) and visitor spending, the model estimates which purchases qualify. It allows 5% for uncollected tax and 1.5% for retailers, leaving an effective sales base of $21.85 billion. A [broader state estimate](https://archive.legmt.gov/content/Committees/Interim/2025-2026/RIC/Meetings/November_12_13_2025/DOR-Sales-Tax-Memo.pdf#page=2) covers different purchases.
+
+In the workbook, Budget shows what it takes to replace individual income and property taxes. Scenario lets you test corporate tax relief and additional business sales, then see the effect on your household. The slider limits are there to test ideas. A drop in spending applies to residents, visitors and businesses alike. The rate button rounds up to the next hundredth of a percentage point when needed to cover costs.
+
+The resource example assumes an additional 5% charge on extraction, $1 per megawatt-hour of wind and solar power and $5 per thousand board feet of timber. It applies those charges to 75% of the modeled production, deducts administration costs and sets aside 10% of the remainder. None of these rates has been adopted.
+
+The debt slider applies to the estimated oil and coal export share and any new public business profits. The oil share uses a 2016 estimate. Shipment patterns and prices can change. Visitor payments remain part of Flux Tax. Spending the same dollar on debt and tax relief would overstate what Montana can afford.
+
+The AI test treats 90% of the state's fiscal 2025 general fund Medicaid spending as claims. It applies Montana's historical 2.5% monetary loss estimate and tests additional prevention beyond current controls. The comparison excludes new land management costs, assumes no net change in tax administration costs and counts no speculative staff time savings.
+
+[Download the state budget, household calculator and sources (Excel)](https://montana2028.com/Montana2028-Resource-Revenue.xlsx)
+
+**What did this estimate miss?** A way to save money? A cost that would drive the rate up? If you have a source, include it.
+
+<!-- proposal: voluntary-funding -->
+# Voluntary Funding
+Source: https://montana2028.com/voluntary-funding.html
+
+“Somebody ought to pay for that.”
+
+All right. How much are you in for?
+
+It’s easy to vote for a $20 million program when you can reach into somebody else’s pocket. What happens when the people who want it have to pull out their own wallets?
+
+Under Montana 2028, **every spending bill** the Legislature passes would have one year to get Montana taxpayers to voluntarily cover every dollar of setup and the first full year of operation out of their own pockets.
+
+**One dollar short at the deadline? The bill dies.**
+
+## Which bills would you fund?
+
+Picture every program in Montana on one screen. Pick one. See what it promises, what it costs, who’s responsible and how much other Montanans have put up. When a program comes back for more, see what it actually delivered.
+
+Say a school district needs $100,000 to set up an evening shop program and $400,000 to run it for a year. Other Montanans have offered $499,950. Would you put up the last $50?
+
+Try it. Change the cap and watch everyone’s pledges adjust. Then run the clock out. The amounts, programs and results in this exercise are fictional.
+
+Enable JavaScript to try the dashboard. In this example the shop bill dies if nobody pledges the last $50 by the deadline.
+
+## Can one billionaire buy the whole thing?
+
+Only Montanans could contribute. Cap what one person can give to each program in a funding round. At $500 apiece, a $20 million bill takes at least 40,000 Montanans. At $100, it takes at least 200,000. **The cap is still up for discussion.**
+
+How do you stop someone from paying a thousand people back for contributing on their behalf? One option is to accept personal contributions only, verify eligibility, and count repeat contributions toward the same cap. Whether Montana businesses could participate is still open. Keep individual finances private while publishing totals.
+
+One way to handle pledges is to collect only when the total reaches the goal. If a payment falls through, the program still needs the full amount by the deadline. Return any money collected if it falls short. No automatic transfer from the general fund.
+
+## What did the last dollar buy?
+
+That shop promised to teach 400 people. How many finished? How many can lay a sound weld? Open the [public ledger](https://montana2028.com/montana-transparency-act.html#ledger). Look at the invoices. Ask the instructor what worked and what went wrong.
+
+Make programs earn support again at regular intervals. Put the results beside the next funding request and give every Montanan a fresh choice. The dashboard tries a one-year renewal. How often a program should come back is open.
+
+Here’s the hard case. Suppose a small town depends on a service and the families who need it most can’t afford to contribute. A shortfall tells you how much people could and would pay. It won’t tell you how badly they need it.
+
+Every spending bill means the bill for the school bus, too. Before this takes effect, spell out how to handle existing obligations, emergencies and a failed renewal. What happens to Monday’s route if funding runs out Friday?
+
+## What comes off Flux Tax?
+
+Fund a new shop program and you’ve paid for something new. Cover $20 million that [Flux Tax](https://montana2028.com/flux-tax.html#calculator) would otherwise have to raise and the rate could drop about **0.09 percentage points** for that year. That assumes the same taxable spending as the statewide example and no added collection costs.
+
+Subtract what it costs to run the system before claiming any savings. Show which tax-funded expense came off the books. If Montanans paid for it directly, don’t send them the same bill at the checkout counter.
+
+## Follow the money both ways.
+
+What did the [school shop](https://montana2028.com/education.html#buildings) earn after hours? Deduct it from the next request. Two bills for the same welder? Give [Bounty Hunters](https://montana2028.com/bounty-hunters.html#local) a chance to check the receipts.
+
+[Platform Voting](https://montana2028.com/platform-voting.html) asks what Montanans want done. Voluntary Funding asks how much they’re willing to put in.
+
+**What should the cap be?** Highlight the rule you’d change or leave a comment below. Keep your financial details private.
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
 
 <!-- proposal: public-lands -->
 # Public Lands and Resources
@@ -988,6 +1144,10 @@ Montana already uses the [Good Neighbor Authority](https://dnrc.mt.gov/Forestry/
 
 Check the Outlook, Production and Inventory sheets in the [Montana2028 workbook](https://montana2028.com/Montana2028-Resource-Revenue.xlsx) or [test the tax proposal](https://montana2028.com/flux-tax.html#calculator).
 
+**Which public land project near you could Montana manage better?** What should change, and how would your community measure the results?
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
 <!-- proposal: power-and-computing -->
 # Power, AI and Space
 Source: https://montana2028.com/power-and-computing.html
@@ -1028,81 +1188,15 @@ Open land offers room for short research flights and recovery of experiments. An
 
 The [budget calculator](https://montana2028.com/flux-tax.html#calculator) starts with zero new public profit from these projects. Count only Montana's share after costs, then show how much goes toward public debt.
 
-<!-- proposal: montana-works-act -->
-# Montana Works Act
-Source: https://montana2028.com/montana-works-act.html
+**What should Montana ask for in return?** If a company wants public land or access to the power grid, what would make the deal worthwhile for your community?
 
-Two crews bid on the same roof. One boss pays what he promised. The other pockets $7 an hour off every worker on the crew. Guess who can bid lower?
-
-Four workers. Forty hours apiece. That’s **$1,120 in one week.** The crew gets shorted. The honest contractor loses the job. Why the hell does the guy who signed the checks get a pass?
-
-Talk about immigration and everybody asks the same question. Who’s here illegally? Here’s another one. **Who’s hiring them?**
-
-The Montana Works Act would give undocumented workers already in Montana a way to come forward, work legally and earn a path to citizenship. Make the employer put the wage in writing and prove it got paid.
-
-**This is a proposal.** The state work card and the citizenship plan would need federal action before they could work as described.
-
-## Who gets a shot?
-
-Under the draft, someone already in Montana without lawful immigration status on the day the act takes effect would have 90 days to apply in person. A Montana employer would have to sign first.
-
-1. **Show up.** Bring the job offer to one of eight registration offices. Provide a photo and fingerprints. Pass a criminal background check and gang screening.
-2. **Put the deal on paper.** Both sides commit to an hourly wage and minimum weekly hours. The employer reports actual pay every quarter.
-3. **Keep the deal.** Renew the Montana Work Card every year for the first 20 years, then every five. The draft allows up to 60 days between jobs in a 12-month period, with separate rules for seasonal work, caregiving and medical hardship.
-
-What if the nearest office is a three-hour drive and the applicant works six days a week? Would a traveling registration team make more sense in rural Montana?
-
-## The boss signs, too.
-
-Promise $25 an hour and pay $18? Open the payroll records. The proposal would make wage theft a felony. Employers who knowingly hire outside the system could lose their business licenses. A Montana worker who can prove the violation cost them pay or a job could sue for damages.
-
-Sell a fake sponsorship? The draft calls for a $25,000 penalty for each one and a permanent ban on state contracts.
-
-There’s a catch in the original wording. Section 5 locks the wage in *both* directions. It allows one change a year with a 30-day wait. What happens when the best roofer on the crew earns a raise in June? What about overtime? The final bill needs to answer both.
-
-The draft would publish workers’ names, card numbers, employers, wages, hours and compliance status. Home addresses and fingerprints would stay private. **How much does the public need to see to catch a crooked employer?** Montana’s [constitutional right to privacy](https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0100/0000-0020-0010-0100.html) matters here.
-
-## What happens after five years?
-
-Montana 2028 proposes a path to lawful residency and a chance to apply for U.S. citizenship after five years in the program. Learn English. Pass a civics test. Keep a clean record. Show steady work and pay the taxes owed. **No voting before citizenship.**
-
-That’s the goal Montana’s two U.S. senators would take to Congress. Today, [the usual five-year naturalization clock](https://www.law.cornell.edu/uscode/text/8/1427) runs from lawful permanent residence. Time on a Montana card alone wouldn’t count.
-
-The earlier bill gives adults five years for English and ten for civics, with possible extensions. The newer five-year proposal would require an earlier civics test for anyone applying at year five. Passing either test alone grants no immigration status.
-
-## Who pays the doctor?
-
-Employers would withhold a share of participants’ wages for the **Montana Works Fund**. It would pay for health care, English classes, job training and emergency help for participants and qualifying dependents. The draft would exclude registrants from specified state benefit programs.
-
-Set the contribution rate from actual costs and review it every year. If the fund falls short, raise contributions, reduce benefits or both. No borrowing. No taxpayer bailout. [No federal funding.](https://montana2028.com/paying-down-debt.html#independence)
-
-**Prove the numbers.** Publish what came in, what went out and what it cost to run. The rate hasn’t been priced. The draft separately sets aside up to $2 million in state money for legal defense. Count that exposure, too.
-
-The proposal would also bar participants from sending earnings abroad while they hold the card. That restriction still needs legislative language and legal review.
-
-## A kid’s job is school.
-
-For school-age participants, the draft counts school as work. It calls for at least 90% attendance and passing grades or measurable improvement. A parent losing a card wouldn’t automatically cancel the child’s registration. Citizen children keep their rights.
-
-Those are proposed program rules. A child’s immigration status cannot be used to [deny access to public K–12 education](https://tile.loc.gov/storage-services/service/ll/usrep/usrep457/usrep457202/usrep457202.pdf).
-
-## What has to change first?
-
-[Federal law](https://uscode.house.gov/us/usc/t8/s1324a/) bars knowingly hiring someone without work authorization and limits state penalties for unauthorized hiring, with an exception for licensing and similar laws. A state card can’t replace federal permission to work or [Form I-9 verification](https://www.uscis.gov/i-9). An [individual taxpayer identification number](https://www.irs.gov/tin/itin/individual-taxpayer-identification-number-itin) is for taxes. It doesn’t authorize work.
-
-The draft calls for revoking cards for violations and referring cases to federal authorities. The state registration rules would have to address the [Supreme Court’s ruling on state immigration laws](https://tile.loc.gov/storage-services/service/ll/usrep/usrep567/usrep567387/usrep567387.pdf#page=17). The proposed exclusion of participants from state district counts also needs review under [Montana’s equal-population requirement](https://mca.legmt.gov/bills/mca/title_0000/article_0050/part_0010/section_0140/0000-0050-0010-0140.html).
-
-Compare the [February 22, 2026 proposal summary](https://blabbertree.com/tree.html?doc=party-x-bills) with the [original 19-section bill](https://blabbertree.com/tree.html?doc=montana-works-act). The five-year citizenship proposal, the restriction on sending money abroad and the felony provision for wage theft still need to be written into the bill.
-
-## Did that roofing crew get paid?
-
-Say it was the roof of a public school. The [Montana Transparency Act](https://montana2028.com/montana-transparency-act.html#ledger) would show who got the contract and who approved the checks. Compare the invoices with payroll evidence. If the contractor also billed the district for work nobody did, that’s a lead for [Bounty Hunters](https://montana2028.com/bounty-hunters.html#local).
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
 
 <!-- proposal: montana-transparency-act -->
 # Montana Transparency Act
 Source: https://montana2028.com/montana-transparency-act.html
 
-Buy your own lunch in Helena and it’s nobody’s damn business. Put it on the state card and it’s everybody’s.
+Buy your own lunch in Helena and it’s nobody’s business. Put it on the state card and it’s everybody’s.
 
 You ought to be able to see the $14 lunch from your kitchen table in Kalispell. And if the guy who bought it just signed a $4 million contract, you ought to be able to see that, too.
 
@@ -1164,9 +1258,15 @@ Price the servers, staff, local setup, privacy checks and citizens’ time. Mont
 
 ## Where else would you use it?
 
+Before putting another dollar into a program, see what the last dollar bought. The [Voluntary Funding dashboard](https://montana2028.com/voluntary-funding.html#dashboard) would put the receipts next to the request for more money.
+
 Under the [Education proposal](https://montana2028.com/education.html#buildings), a school gym could earn money after hours. Show the rental income beside the extra heat, cleanup and repairs. What did the kids actually gain?
 
 Under the [Montana Works Act](https://montana2028.com/montana-works-act.html), could the proposed fund cover its own bills? Publish the receipts and expenses so anyone can check.
+
+**What’s the first question you’d ask the ledger?** Use the comments to test the proposal. Keep personal details and accusations out of public Blabs.
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
 
 <!-- proposal: bounty-hunters -->
 # Bounty Hunters
@@ -1174,7 +1274,7 @@ Source: https://montana2028.com/bounty-hunters.html
 
 One road grader. Two counties. Thirty-two hours of work in one day. Who got paid?
 
-Somebody who runs a grader for a living might catch that before anybody in Helena does. If that person can prove fraud and get taxpayers their money back, why the hell shouldn't they get a cut?
+Somebody who runs a grader for a living might catch that before anybody in Helena does. If that person can prove fraud and get taxpayers their money back, why shouldn't they get a cut?
 
 **Montana2028 calls them Bounty Hunters.** An individual could bring in evidence. A Montana business could put together a team and make a living finding fraud nationwide.
 
@@ -1250,17 +1350,66 @@ Suppose both counties have been paying for the same grader every month. Recoveri
 
 What if the records also show a payment to a judge to make the case go away? [Who investigates the judge?](https://montana2028.com/replacing-judges.html#oversight)
 
+**Which public expense should a Montana team check first?** Discuss the proposal here. Keep names, accusations and private records out of the comments.
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
+<!-- proposal: montana-channel -->
+# Montana Channel
+Source: https://montana2028.com/montana-channel.html
+
+People pay to reach an audience. What if Montana owned the channel?
+
+A rescue crew is training in the mountains. A farmer is selling a crop to a new factory. A judge is about to explain a sentence. Montanans have a stake in every one of those stories. People a thousand miles away might want to watch, too.
+
+**Build a Montana streaming channel. Sell advertising. Publish what it costs and what Montana keeps.**
+
+## Montana Justice
+
+Start with the sentencing. Under the [Public Shaming & Restitution proposal](https://montana2028.com/public-shaming.html), viewers could hear the judge explain a sentence for a qualifying minor offense and hear the person respond if they choose.
+
+Keep the recording publicly available permanently. Put verified updates alongside it. Did the victim get paid back? Did the person finish the sentence? A viewer arriving years later should see what happened afterward.
+
+Decisions about eligibility, privacy, corrections and appeals belong in the rules for the courts. A producer looking for a bigger audience should have no say in a sentence.
+
+## What else would you watch?
+
+Here are four ideas for original programs. Each gives a Montana crew a chance to tell a story that starts here and reaches customers elsewhere.
+
+- **Montana Elite.** Follow a class through the [academy’s graduate program](https://montana2028.com/training-academy.html#graduate). Who can lead a team when the weather turns?
+- **Montana Rescue.** Ask a search crew to reconstruct a rescue in its own words. What decision got everybody home?
+- **Bounty Hunters.** Follow the checks in a [proven fraud case](https://montana2028.com/bounty-hunters.html). Show how somebody caught it and how much taxpayers got back.
+- **Made in Montana.** Follow a load of [hemp from a Montana farm to a wall panel](https://montana2028.com/paying-down-debt.html#hemp). Then find out what the buyer paid and what the farmer kept.
+
+Let [independent Montana crews bid](https://montana2028.com/gig-economy.html#government) on filming, editing and captioning. Compare what it costs to produce each show with what it earns.
+
+## Who buys an ad?
+
+Picture an Idaho equipment maker buying a spot on a Montana program. That’s an outside customer. A Montana agency paying for an ad with tax dollars just moves public money from one account to another.
+
+Sell space directly. Keep sponsors out of editorial decisions. Publish the contracts and payments on the [public ledger](https://montana2028.com/montana-transparency-act.html#ledger). What advertising, if any, belongs next to court proceedings? That decision needs its own public discussion.
+
+## What does Montana actually keep?
+
+Suppose a season sells $60,000 in advertising. Filming and editing cost $35,000. Captions, privacy review, streaming, sales and the cost of keeping the recordings available come to another $20,000. Montana keeps **$5,000**. Sell only $45,000 in ads and the same season loses **$10,000**.
+
+Those are examples. No advertising income is in the [Flux Tax calculator](https://montana2028.com/flux-tax.html#calculator). Show the costs and receipts first. Only recurring earnings after expenses can lower the amount Montana needs from taxpayers every year.
+
+**What would you watch?** Which program could win an audience outside Montana and pay its own way?
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Keep names, accusations and private records out of public comments.
+
 <!-- proposal: paying-down-debt -->
 # Someone Else Pays
 Source: https://montana2028.com/paying-down-debt.html
 
 ## SOMEONE ELSE PAYS.
 
-Your property tax bill disappears. Helena quits taking income tax out of your paycheck. Who the hell picks up the tab?
+Your property tax bill disappears. Helena quits taking income tax out of your paycheck. Who picks up the tab?
 
 Start with the rest of the country. Oregon wants electricity. Idaho wants lumber. A family in Minnesota wants a week on Flathead Lake. An AI company wants enough power to run a data center around the clock.
 
-**Give them a damn good reason to spend their money here.**
+**Give them a good reason to spend their money here.**
 
 Put Montana’s resources to work the way Alaska and Wyoming do. Build new ones. And before handing a tax break to somebody who lives three states away and owns six vacation rentals here, ask why a Montanan should have to make up the difference.
 
@@ -1315,6 +1464,14 @@ Run a Montana data center with it. Rent [computing time and storage](https://mon
 Put both offers on the table. How much would Montana keep selling the power directly? How much would it keep selling AI services after paying for electricity, cooling, staff, financing and replacement servers? The same power can only be sold once.
 
 Do it with [education](https://montana2028.com/education.html#interstate), too. A teacher in Plains can sell a class to a student in Phoenix. The student can stay in Phoenix. Montana can grow its income without having to double the size of every town.
+
+## Who pays for the next class?
+
+Idaho sends a rescue team to the [Montana Training Academy](https://montana2028.com/training-academy.html#tuition). The state earns tuition. A Montana guide earns a check for teaching. The crew eats at a local café and sleeps at a local motel. Only the tuition left after expenses counts as public income.
+
+Now an out-of-state company buys an ad on the [Montana Channel](https://montana2028.com/montana-channel.html#advertising) for a show about the training. Hire an [independent Montana crew](https://montana2028.com/gig-economy.html#government) to film it. Deduct production, sales and streaming costs. Publish the result, even if it’s a loss.
+
+Neither source is in the statewide estimate. Count the net proceeds once, when Montana earns them.
 
 ## Who gets the tax break?
 
@@ -1381,79 +1538,183 @@ Use [AI to catch fraud, waste and abuse](https://montana2028.com/flux-tax.html#o
 
 Publish what came back, what it cost and which payments stopped for good. A dollar recovered once can pay down debt once. An expense eliminated for good can bring down Flux Tax every year.
 
-<!-- proposal: land-ownership -->
-# Montana Land Ownership and Sovereignty
-Source: https://montana2028.com/land-ownership.html
+**What does the rest of the country want that your part of Montana could sell?** Who would buy it, and what would Montanans keep?
 
-Who the hell owns Montana?
+Know of a cost left out of these estimates? Highlight a passage and choose **Blab on this** or .
 
-Suppose the ranch down the road sells. The deed says a Montana company bought it. Who owns the company? Who decides whether the family that’s been running cattle there for twenty years gets to come back next spring?
+<!-- proposal: public-safety -->
+# Citizen Police
+Source: https://montana2028.com/public-safety.html
 
-Now look across the fence. The sign says federal land. When did the federal government get it? From whom? And what gives Washington the right to keep it?
+The deputy is forty miles away. A veteran lives two miles up the road. What would it take to put that neighbor on the duty roster?
 
-## 1. No foreign ownership of Montana land
+Maybe she spent ten years leading a team in the military. Now she runs a repair shop. She can give the county two shifts a month and wants to keep doing it for years.
 
-Montana2028 proposes ending foreign ownership of land across the state. That means stopping new purchases by foreign governments, foreign-controlled companies and foreign individuals living abroad. It also means dealing with the land they already own.
+**Give her a way to serve right where she lives.**
 
-Start with the deed. If a company or trust holds title, follow the paperwork until it shows who actually controls the property, who can sell it and who gets the money. A Montana mailing address shouldn’t end the inquiry.
+Montana 2028 proposes a citizen police force within local law enforcement. Give qualified residents a regular assignment, a supervisor and a schedule they can count on. Make room for people who can serve part time and people who want to make a career of it.
 
-How much land is involved? At the end of 2024, [USDA reported foreign interests in 1,022,886 Montana agricultural acres](https://www.fsa.usda.gov/sites/default/files/2026-01/AFIDAYR2024ReportWithPageNumbers.pdf#page=22). That’s 1.6% of privately held agricultural land. The count includes [leases of ten years or more](https://www.fsa.usda.gov/sites/default/files/2026-01/AFIDAYR2024ReportWithPageNumbers.pdf#page=12). An American rancher who signs a long lease may still own every acre.
+## Who gets a badge?
 
-For existing holdings, the proposal is to verify ownership, give the owner notice and a chance to challenge the finding, then require a sale to an eligible buyer within a period set by law. Give local farmers and ranchers a chance to bid. The sale deadline and how a family could finance the purchase are open questions.
+Invite veterans and other experienced Montanans to apply. Every applicant has to meet the standards for the job. Put judgment, restraint and knowledge of the law to the test. How does the applicant handle an angry neighbor? Can the applicant tell when the right move is to leave somebody alone?
 
-[Montana law](https://mca.legmt.gov/bills/mca/title_0350/chapter_0300/part_0010/section_0030/0350-0300-0010-0030.html) already requires specified foreign adversaries to sell or give up certain agricultural and infrastructure interests within a year of a violation. A statewide ban would go much further. It would take new legislation and face constitutional questions about [equal protection](https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0040/0000-0020-0010-0040.html) and [due process](https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0170/0000-0020-0010-0170.html).
+Montana already lets local governments [appoint reserve officers](https://mca.legmt.gov/bills/mca/title_0070/chapter_0320/part_0020/section_0110/0070-0320-0020-0110.html). State law [sets limits on their duties and supervision](https://mca.legmt.gov/bills/mca/title_0070/chapter_0320/part_0020/section_0160/0070-0320-0020-0160.html). Start there. Give recruits a route through the [Montana Training Academy](https://montana2028.com/training-academy.html) and supervised work in their own community.
 
-One question is open to Montanans. If someone lives here legally and isn’t a U.S. citizen, should they be able to own a home, a business site or a farm here? Where would you draw the line?
+Each department would spell out what its officers can do, when they’re on duty and who answers for their conduct. Any expansion of reserve authority would have to be spelled out in law, too.
 
-## 2. A young rancher needs pasture. The place next door sits empty.
+## What does a neighbor owe a neighbor?
 
-Picture a family outside Plains trying to keep enough ground under their cattle to make a living. They’ve offered to lease the pasture next door, fix the fence and maintain the stock water. The owner lives in another state and plans to leave it empty until somebody offers the right price.
+Give the person across the fence the same freedom you expect on your side. You can disagree with every word somebody says at a public meeting. So can the person standing outside protesting it. Both get to go home safely.
 
-Should someone who lives outside Montana be able to hold productive ground out of use indefinitely?
+There’s a place for the neighbor who wants to help and has no interest in police work. [LocalAlert](https://montana2028.com/localalert.html) would let people volunteer for specific tasks. Signing up would give them no police powers.
 
-One idea up for debate is to require an out-of-state owner of workable agricultural land to farm it, graze it, lease it on reasonable terms or show why the ground needs a rest. [Montana’s Land Link](https://farmconnectmontana.org/farmer-support/land-work-link-montana) already connects owners with farmers and ranchers looking for ground.
+## Who checks the officer?
 
-A field can look idle from the highway while it’s doing exactly what the farmer needs. Crops rotate. Pasture needs time to recover after drought. A [conservation agreement](https://www.fsa.usda.gov/resources/conservation/conservation-reserve-program) may require keeping fragile soil under cover. Nobody should have to tear up good grass to prove a point to Helena.
+If the officer is the sheriff’s best friend, where do you take a complaint? Put the answer in writing before the first shift. Give residents a way to ask for an independent review and learn what happened to their complaint. The same standard should apply to a citizen officer and a career officer.
 
-Before making that a requirement, settle three things. Who decides what the land can support? What happens if nobody will lease it? And if the owner lives in Billings instead of Boise, why should the same field get different treatment?
+Show which shifts went uncovered last year. Then show the cost of recruitment, training, supervision, insurance and pay. Did help get there sooner? Did complaints go up or down? A shorter response time matters. So does what happens when the officer arrives.
 
-## 3. Your property line doesn’t stop a spill
+## Where this fits
 
-You can own the ground uphill from a neighbor. That doesn’t give you the right to poison the water coming out of their well.
+Use the [public ledger](https://montana2028.com/montana-transparency-act.html#ledger) to compare actual costs. The [county could hire a local mechanic](https://montana2028.com/gig-economy.html#government) to fix a patrol truck. Police authority stays with appointed officers.
 
-Suppose a company wants to store waste above a creek that feeds irrigation ditches downstream. Before the first truck arrives, show the neighbors what’s going in, how a leak would be caught and who has money set aside to clean it up if the company goes broke.
+After a conviction, what should happen next? Read the proposal for [public shaming and restitution](https://montana2028.com/public-shaming.html).
 
-Take water samples upstream and downstream before work begins. Make the results available. If a leak threatens the creek, stop the source. Use independent testing to establish who caused the damage, make the responsible party pay for cleanup and keep testing until the water is safe.
+**Where is your county short of help?** Which assignments could a trained part-time officer handle, and which should stay with full-time officers?
 
-The same rules should apply to the biggest investor in the country and the most popular guy in town. If somebody can prove a threat, act on it. If all they can prove is that they hate the owner, they’ve got no damn case.
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Keep names, accusations and private records out of public comments.
 
-What if an owner knowingly keeps contaminating the creek after a court orders it stopped? Should a judge have the power to force a sale as a last resort? That question is open. Any such proposal would need a clear standard of proof, a hearing and a right to appeal. Selling the property shouldn’t get the polluter out of paying for the damage.
+<!-- proposal: localalert -->
+# LocalAlert
+Source: https://montana2028.com/localalert.html
 
-[Article IX of Montana’s Constitution](https://mca.legmt.gov/bills/mca/title_0000/article_0090/part_0010/section_0010/0000-0090-0010-0010.html) puts responsibility for a clean and healthful environment on the state and every person in it.
+An ambulance is on the way. The driveway forks three times and the house number blew off the post last winter.
 
-## 4. Make Washington show its claim
+Your neighbor knows the road. You need somebody at the turnoff to show the crew where to go. How do you get the word to the right person without calling half the county?
 
-Montana2028’s goal is to take back every parcel the federal government claims in Montana that fails the constitutional standard Montanans adopt.
+**That’s what LocalAlert is for.** Give Montanans a way to ask for help and a way to offer it. Participation would be voluntary on both sides.
 
-Start with a map anyone can read. Pick a parcel. Show how Washington acquired it, what authority it cites today, who owns the minerals, who holds grazing rights and which roads the public can use. Put Montana’s case beside the federal government’s case.
+**In an emergency, [call 911](https://www.911.gov/calling-911/) and follow the dispatcher’s instructions.** This page is a proposal. It cannot send an alert or dispatch help.
 
-What should Montana’s standard be? Take a national forest, a federal courthouse and a military installation. What constitutional authority supports each claim? What evidence would convince Montanans that a particular claim is valid? Publish the reasoning for every decision.
+## One driveway. One request.
 
-Montana has to answer for what it signed, too. In the [1889 Enabling Act](https://www.govinfo.gov/content/pkg/STATUTE-25/pdf/STATUTE-25-Pg676.pdf#page=2), Montana gave up claims to unappropriated public lands. [Article I of Montana’s Constitution](https://mca.legmt.gov/bills/mca/title_0000/article_0010/part_0010/section_0010/0000-0010-0010-0010.html) keeps that compact in force until the United States and the people of Montana consent to change it.
+Here’s how it could work. When you sign up, choose neighbors you trust. They decide which requests they’re willing to receive and when they’re available.
 
-Under [Article IV, Section 3 of the U.S. Constitution](https://www.archives.gov/founding-docs/constitution-transcript), Congress has broad power over federal property. Montana’s review would decide which claims to challenge. It could not transfer title on its own.
+1. **Ask for one thing.** “Can somebody meet the ambulance at the county road?” The people you picked get the request. They don’t need a medical history.
+2. **Get an answer.** One neighbor accepts. Everyone else sees the task is covered. Nobody has to guess whether ten people are coming or none.
+3. **Close the request.** Once the crew finds the house, the alert ends. A household can change its list or leave at any time.
 
-Where Montana can document a competing ownership claim, pursue it in court when the [Quiet Title Act](https://uscode.house.gov/us/usc/119-118/t28/s2409a/) allows. Where federal title is valid under current law, pursue a transfer through Congress and seek any necessary changes to the compact. Tribal lands, trust and restricted Indian lands and treaty rights are outside this proposal.
+## How much should a neighbor know?
 
-Before any transfer, tell the people who hunt, fish, graze cattle or cut timber there what happens to access. Name the agency that will fight the next fire and show the county how it gets paid.
+Knowing somebody needs a ride after a storm is one thing. Knowing which houses are empty, who lives alone or who has a medical condition is another. Give the person asking for help control over what gets shared.
 
-Ask [your legislators](https://www.legmt.gov/legislator/) to start with one disputed parcel in your county. Will they put the records on the table, state their position in public and explain what they’ll do about it?
+Keep a volunteer request separate from a police call. LocalAlert would give nobody authority to enter a home, confront a suspect or make an arrest. People interested in serving as officers can apply for a [formal role with a local department](https://montana2028.com/public-safety.html).
 
-## What would change for the people living here?
+## Would it work on your road?
 
-[Property Tax](https://montana2028.com/property-tax.html#repeal) asks what it costs a family to keep a ranch it already owns. A family trying to get started has to find land it can afford to buy or lease in the first place.
+Ask a neighborhood to try it. How many requests got an answer? Did the help arrive? Would a text or a phone call work better where cell service is poor? Publish those results and the cost without identifying households.
 
-[Public Lands and Resources](https://montana2028.com/public-lands.html#management) works through the cost of managing more land, including wildfire response and payments to counties. Taking title, managing a forest and collecting mineral royalties are separate decisions.
+Neighbors with medical training could volunteer. How should a community verify qualifications? What should happen if nobody answers? Those questions need answers before anyone relies on the service.
+
+## Who pays?
+
+If a town wants public money to run LocalAlert, show the cost of staffing, communications and privacy safeguards. Would residents [put up the cost of getting it started and running it for a year?](https://montana2028.com/voluntary-funding.html)
+
+**What would you be willing to do for a neighbor?** Describe the task. Leave addresses, phone numbers and medical details out of the comments.
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Keep names, accusations and private records out of public comments.
+
+<!-- proposal: training-academy -->
+# Montana Training Academy
+Source: https://montana2028.com/training-academy.html
+
+A hiker breaks a leg in the Bitterroots. The helicopter can get there. It can’t land. Who comes down the cable?
+
+In July 2026, Montana Army National Guard crews [trained on a new rescue hoist system at Fort Harrison](https://www.army.mil/article/294223/montana_army_national_guard_trains_with_new_hoist_rescue_system). The pilots and rescue personnel who learned it could then teach the rest of their company.
+
+**What if the next crew in line came from Idaho and paid Montana to teach them?**
+
+Montana 2028 wants the best-trained National Guard in the country. Build a Montana Training Academy where the Guard, local responders and civilians can sharpen their skills. Give other states a reason to send people here for training and send a check with them.
+
+## An elite team in a strong Guard
+
+Give every unit the time, equipment and instructors to master its job. Then let members compete for places on elite teams that train for the toughest assignments. Bring the best of what those teams learn back to every unit.
+
+Put the claim to the test. Invite crews from other states to tackle the same field exercise. Did the team locate the missing person? Did it get the patient and every rescuer home safely? Where did it lose time? Run it again after training and publish the results that are safe to share.
+
+**Montana comes first.** An outside booking can’t take a crew out of service when people here need it. Any use of Guard personnel, equipment or facilities would need authorization. The academy has to price that time and equipment into the course.
+
+## Who can attend?
+
+1. **Open courses.** A hunter, guide or high school graduate could sign up for wilderness first aid, navigation, winter survival or leadership in the field.
+2. **Professional courses.** A county could send its search and rescue team. A fire district could pay for wildfire training. Set prerequisites for each course so a crew can pick up where its last training left off.
+3. **Restricted courses.** Reserve specialized military and law enforcement instruction for authorized participants. Paying tuition alone gives nobody access to restricted training or authority to police a community.
+
+## Could you lead the team?
+
+Give experienced responders a graduate program with a field test. Imagine a search crew is already miles up a drainage when the weather closes in. The helicopter turns back. You’re in charge. What changes, who needs to know and when do you call for help?
+
+Have the candidate lead the exercise, defend the decisions and teach the next crew what went wrong. Make the standard public. A graduate should be able to show a [local department](https://montana2028.com/public-safety.html) exactly what it took to pass.
+
+Give a veteran, a backcountry medic or a mountain guide a chance to bid on teaching a course independently. Ask for proof of skill and the ability to teach it. That’s the [Gig Economy](https://montana2028.com/gig-economy.html) with Montana as the customer.
+
+## What does Montana keep?
+
+Take a field course in winter search and rescue. Suppose another state buys 20 seats at $2,000 each. The academy collects $40,000. If instructors, equipment, insurance, support staff and the course’s share of facilities and startup costs total $32,000, **Montana keeps $8,000.** Sell only 16 seats at the same total cost and Montana breaks even.
+
+Those are example numbers. Ask for bookings and get real bids before building anything. Price the academy without federal funding. Show each contract and its costs under the [Montana Transparency Act](https://montana2028.com/montana-transparency-act.html#ledger).
+
+The motel keeps its room revenue. The instructor earns a fee. Both help Montana families. Only the academy’s net public earnings can help [pay down debt or lower Flux Tax](https://montana2028.com/paying-down-debt.html#debt). The [calculator](https://montana2028.com/flux-tax.html#calculator) counts zero academy income until the numbers hold up.
+
+## Let people see the test.
+
+The [Montana Channel](https://montana2028.com/montana-channel.html) could follow a willing crew through a public training exercise. Show the missed call, the instructor’s critique and the second attempt. Keep restricted training and real patients off camera. Track any advertising income separately from tuition.
+
+**Which course would your department pay to take in Montana?** What would it cost to send the same crew somewhere else today?
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
+<!-- proposal: public-shaming -->
+# Public Shaming & Restitution
+Source: https://montana2028.com/public-shaming.html
+
+You stole tools from a carpenter. He missed two days of work. What should the people in town get to hear?
+
+What you took. What it cost him. What the judge ordered. **And what you have to say for yourself.**
+
+Montana 2028 proposes public shaming as a sentencing option for certain minor crimes after conviction. Put the sentencing on the [Montana Channel](https://montana2028.com/montana-channel.html#sentencing). Give the person being sentenced a chance to address the court in their own words.
+
+**The attention might last a week. The recording stays public permanently.**
+
+## The next time somebody looks you up
+
+Five years later, another carpenter is thinking about hiring you. He finds the video. If you treated the court with respect, admitted what you did and told the carpenter you were sorry, he can hear that for himself. He can also hear you dispute something the court got wrong. You can also choose to say nothing.
+
+If you paid the first carpenter back, the one considering you for a job should see that, too.
+
+Let the person request an update on the same public record. Verify the payment, the work completed and the date the sentence ended. Put those facts next to the video, where the next person who finds it will see them.
+
+A judge ordered $800 in restitution? Show the order. The carpenter got all $800? **Show that just as clearly.** If a court corrects the amount, correct the entry.
+
+## What does the victim get?
+
+A thousand views won’t replace a single wrench. Start with the loss. Return the tools, pay for the damage and complete the work the court ordered. A public apology alone doesn’t settle the bill.
+
+The state would have a responsibility here, too. If a conviction is overturned, who takes the original entry out of circulation and makes sure the correction gets the same prominence? What protections should apply to victims, witnesses and children? Settle those rules before the first broadcast.
+
+## How far should it go?
+
+A permanent video can still cost somebody a job years after the debt is paid. A respectful explanation may matter to one employer. Another may never press play. That’s the hardest question in this proposal. Which offenses justify a permanent public consequence?
+
+Montana’s [protection of individual dignity](https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0040/0000-0020-0010-0040.html) and [rules for criminal punishment](https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0280/0000-0020-0010-0280.html) matter here. The state Supreme Court [struck down a court-ordered warning sign](https://caselaw.findlaw.com/court/mt-supreme-court/1322043.html) under sentencing law. It left the constitutional question open. This proposal would need its own legal review.
+
+## Who controls the camera?
+
+The [judge](https://montana2028.com/citizen-judges.html) would explain the sentence. The person being sentenced would get to speak. The [channel could sell advertising](https://montana2028.com/montana-channel.html#advertising). No advertiser or producer should get a vote on who appears, what sentence they receive or whose explanation stays in the recording.
+
+**Where would you draw the line?** Would you use this for a first offense, a repeat offense or neither? Discuss the rule without naming anyone.
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Keep names, accusations and private records out of public comments.
 
 <!-- proposal: citizen-judges -->
 # Citizen Judges
@@ -1463,7 +1724,7 @@ Would you trust the guy who runs a landscaping business to hear your case?
 
 In 2026, Cascade County voters had a choice for justice of the peace. One candidate was a former sheriff's deputy. The other had run a [landscaping business](https://montanafreepress.org/2026/09/28/justice-of-the-peace-candidates-talk-plans-for-office/).
 
-Now suppose the winner does a hell of a job for ten years. Under Montana2028, that judge could seek a district court seat without becoming a lawyer. The platform would [bar attorneys from serving as judges](https://montana2028.com/lawyers-on-the-bench.html).
+Now suppose the winner earns the community’s trust for ten years. Under Montana2028, that judge could seek a district court seat without becoming a lawyer. The platform would [bar attorneys from serving as judges](https://montana2028.com/lawyers-on-the-bench.html).
 
 You might be the fifteenth case on the judge's calendar. It could be the most important day of your life.
 
@@ -1515,6 +1776,10 @@ In [State v. Davis](https://law.justia.com/cases/montana/supreme-court/2016/da-1
 
 One idea for Montana is to let an experienced local judge qualify for a higher court by demonstrating the ability to apply the law, protect constitutional rights and explain a ruling in plain English. Voters could read sample decisions before casting a ballot.
 
+**What should a citizen judge have to demonstrate to earn your vote?** If a judge used AI to research your case, what would you want to see for yourself?
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
 <!-- proposal: lawyers-on-the-bench -->
 # Lawyers as Judges
 Source: https://montana2028.com/lawyers-on-the-bench.html
@@ -1545,6 +1810,10 @@ Citizen judges can have conflicts, too. What if the judge owns the company that 
 
 Under the [Montana Constitution](https://mca.legmt.gov/bills/mca/title_0000/article_0070/part_0010/section_0090/0000-0070-0010-0090.html), district judges and state Supreme Court justices generally cannot practice law while in office. To qualify for those seats today, they must have been admitted to practice in Montana for at least five years. Changing that requirement would take a constitutional amendment. The [law for municipal judges](https://mca.legmt.gov/bills/mca/title_0030/chapter_0060/part_0020/section_0020/0030-0060-0020-0020.html) would have to change, too.
 
+**How should the ban work?** If an attorney gives up a law license, should that person ever qualify for the bench? How should Montana handle judges already in office?
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
 <!-- proposal: replacing-judges -->
 # Replacing Judges
 Source: https://montana2028.com/replacing-judges.html
@@ -1567,6 +1836,162 @@ Two district judges, one attorney and two citizens who are neither judges nor at
 
 What if a clerk uncovers a payment to fix a case? The [Bounty Hunters proposal](https://montana2028.com/bounty-hunters.html#oversight) would give citizens a way to bring evidence to independent reviewers outside the office involved.
 
+**What conduct should justify removal before the next election?** What proof should it take, and who should have the final say?
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
+<!-- proposal: montana-works-act -->
+# Montana Works Act
+Source: https://montana2028.com/montana-works-act.html
+
+Two crews bid on the same roof. One boss pays what he promised. The other pockets $7 an hour off every worker on the crew. Guess who can bid lower?
+
+Four workers. Forty hours apiece. That’s **$1,120 in one week.** The crew gets shorted. The honest contractor loses the job. Why does the guy who signed the checks get a pass?
+
+Talk about immigration and everybody asks the same question. Who’s here illegally? Here’s another one. **Who’s hiring them?**
+
+The Montana Works Act would give undocumented workers already in Montana a way to come forward, work legally and earn a path to citizenship. Make the employer put the wage in writing and prove it got paid.
+
+**This is a proposal.** The state work card and the citizenship plan would need federal action before they could work as described.
+
+## Who gets a shot?
+
+Under the draft, someone already in Montana without lawful immigration status on the day the act takes effect would have 90 days to apply in person. A Montana employer would have to sign first.
+
+1. **Show up.** Bring the job offer to one of eight registration offices. Provide a photo and fingerprints. Pass a criminal background check and gang screening.
+2. **Put the deal on paper.** Both sides commit to an hourly wage and minimum weekly hours. The employer reports actual pay every quarter.
+3. **Keep the deal.** Renew the Montana Work Card every year for the first 20 years, then every five. The draft allows up to 60 days between jobs in a 12-month period, with separate rules for seasonal work, caregiving and medical hardship.
+
+What if the nearest office is a three-hour drive and the applicant works six days a week? Would a traveling registration team make more sense in rural Montana?
+
+## The boss signs, too.
+
+Promise $25 an hour and pay $18? Open the payroll records. The proposal would make wage theft a felony. Employers who knowingly hire outside the system could lose their business licenses. A Montana worker who can prove the violation cost them pay or a job could sue for damages.
+
+Sell a fake sponsorship? The draft calls for a $25,000 penalty for each one and a permanent ban on state contracts.
+
+There’s a catch in the original wording. Section 5 locks the wage in *both* directions. It allows one change a year with a 30-day wait. What happens when the best roofer on the crew earns a raise in June? What about overtime? The final bill needs to answer both.
+
+The draft would publish workers’ names, card numbers, employers, wages, hours and compliance status. Home addresses and fingerprints would stay private. **How much does the public need to see to catch a crooked employer?** Montana’s [constitutional right to privacy](https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0100/0000-0020-0010-0100.html) matters here.
+
+## What happens after five years?
+
+Montana 2028 proposes a path to lawful residency and a chance to apply for U.S. citizenship after five years in the program. Learn English. Pass a civics test. Keep a clean record. Show steady work and pay the taxes owed. **No voting before citizenship.**
+
+That’s the goal Montana’s two U.S. senators would take to Congress. Today, [the usual five-year naturalization clock](https://www.law.cornell.edu/uscode/text/8/1427) runs from lawful permanent residence. Time on a Montana card alone wouldn’t count.
+
+The earlier bill gives adults five years for English and ten for civics, with possible extensions. The newer five-year proposal would require an earlier civics test for anyone applying at year five. Passing either test alone grants no immigration status.
+
+## Who pays the doctor?
+
+Employers would withhold a share of participants’ wages for the **Montana Works Fund**. It would pay for health care, English classes, job training and emergency help for participants and qualifying dependents. The draft would exclude registrants from specified state benefit programs.
+
+Set the contribution rate from actual costs and review it every year. If the fund falls short, raise contributions, reduce benefits or both. No borrowing. No taxpayer bailout. [No federal funding.](https://montana2028.com/paying-down-debt.html#independence)
+
+**Prove the numbers.** Publish what came in, what went out and what it cost to run. The rate hasn’t been priced. The draft separately sets aside up to $2 million in state money for legal defense. Count that exposure, too.
+
+The proposal would also bar participants from sending earnings abroad while they hold the card. That restriction still needs legislative language and legal review.
+
+## A kid’s job is school.
+
+For school-age participants, the draft counts school as work. It calls for at least 90% attendance and passing grades or measurable improvement. A parent losing a card wouldn’t automatically cancel the child’s registration. Citizen children keep their rights.
+
+Those are proposed program rules. A child’s immigration status cannot be used to [deny access to public K–12 education](https://tile.loc.gov/storage-services/service/ll/usrep/usrep457/usrep457202/usrep457202.pdf).
+
+## What has to change first?
+
+[Federal law](https://uscode.house.gov/us/usc/t8/s1324a/) bars knowingly hiring someone without work authorization and limits state penalties for unauthorized hiring, with an exception for licensing and similar laws. A state card can’t replace federal permission to work or [Form I-9 verification](https://www.uscis.gov/i-9). An [individual taxpayer identification number](https://www.irs.gov/tin/itin/individual-taxpayer-identification-number-itin) is for taxes. It doesn’t authorize work.
+
+The draft calls for revoking cards for violations and referring cases to federal authorities. The state registration rules would have to address the [Supreme Court’s ruling on state immigration laws](https://tile.loc.gov/storage-services/service/ll/usrep/usrep567/usrep567387/usrep567387.pdf#page=17). The proposed exclusion of participants from state district counts also needs review under [Montana’s equal-population requirement](https://mca.legmt.gov/bills/mca/title_0000/article_0050/part_0010/section_0140/0000-0050-0010-0140.html).
+
+Compare the [February 22, 2026 proposal summary](https://blabbertree.com/tree.html?doc=party-x-bills) with the [original 19-section bill](https://blabbertree.com/tree.html?doc=montana-works-act). The five-year citizenship proposal, the restriction on sending money abroad and the felony provision for wage theft still need to be written into the bill.
+
+## Did that roofing crew get paid?
+
+Say it was the roof of a public school. The [Montana Transparency Act](https://montana2028.com/montana-transparency-act.html#ledger) would show who got the contract and who approved the checks. Compare the invoices with payroll evidence. If the contractor also billed the district for work nobody did, that’s a lead for [Bounty Hunters](https://montana2028.com/bounty-hunters.html#local).
+
+**What would stop a dishonest boss from threatening a worker who reports stolen wages?** Discuss the rules here. Leave names, immigration records and private payroll information out of public comments.
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
+<!-- proposal: land-ownership -->
+# Montana Land Ownership and Sovereignty
+Source: https://montana2028.com/land-ownership.html
+
+Who owns Montana?
+
+Suppose the ranch down the road sells. The deed says a Montana company bought it. Who owns the company? Who decides whether the family that’s been running cattle there for twenty years gets to come back next spring?
+
+Now look across the fence. The sign says federal land. When did the federal government get it? From whom? And what gives Washington the right to keep it?
+
+## 1. No foreign ownership of Montana land
+
+Montana2028 proposes ending foreign ownership of land across the state. That means stopping new purchases by foreign governments, foreign-controlled companies and foreign individuals living abroad. It also means dealing with the land they already own.
+
+Start with the deed. If a company or trust holds title, follow the paperwork until it shows who actually controls the property, who can sell it and who gets the money. A Montana mailing address shouldn’t end the inquiry.
+
+How much land is involved? At the end of 2024, [USDA reported foreign interests in 1,022,886 Montana agricultural acres](https://www.fsa.usda.gov/sites/default/files/2026-01/AFIDAYR2024ReportWithPageNumbers.pdf#page=22). That’s 1.6% of privately held agricultural land. The count includes [leases of ten years or more](https://www.fsa.usda.gov/sites/default/files/2026-01/AFIDAYR2024ReportWithPageNumbers.pdf#page=12). An American rancher who signs a long lease may still own every acre.
+
+For existing holdings, the proposal is to verify ownership, give the owner notice and a chance to challenge the finding, then require a sale to an eligible buyer within a period set by law. Give local farmers and ranchers a chance to bid. The sale deadline and how a family could finance the purchase are open questions.
+
+[Montana law](https://mca.legmt.gov/bills/mca/title_0350/chapter_0300/part_0010/section_0030/0350-0300-0010-0030.html) already requires specified foreign adversaries to sell or give up certain agricultural and infrastructure interests within a year of a violation. A statewide ban would go much further. It would take new legislation and face constitutional questions about [equal protection](https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0040/0000-0020-0010-0040.html) and [due process](https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0170/0000-0020-0010-0170.html).
+
+One question is open to Montanans. If someone lives here legally and isn’t a U.S. citizen, should they be able to own a home, a business site or a farm here? Where would you draw the line?
+
+## 2. A young rancher needs pasture. The place next door sits empty.
+
+Picture a family outside Plains trying to keep enough ground under their cattle to make a living. They’ve offered to lease the pasture next door, fix the fence and maintain the stock water. The owner lives in another state and plans to leave it empty until somebody offers the right price.
+
+Should someone who lives outside Montana be able to hold productive ground out of use indefinitely?
+
+One idea up for debate is to require an out-of-state owner of workable agricultural land to farm it, graze it, lease it on reasonable terms or show why the ground needs a rest. [Montana’s Land Link](https://farmconnectmontana.org/farmer-support/land-work-link-montana) already connects owners with farmers and ranchers looking for ground.
+
+A field can look idle from the highway while it’s doing exactly what the farmer needs. Crops rotate. Pasture needs time to recover after drought. A [conservation agreement](https://www.fsa.usda.gov/resources/conservation/conservation-reserve-program) may require keeping fragile soil under cover. Nobody should have to tear up good grass to prove a point to Helena.
+
+Before making that a requirement, settle three things. Who decides what the land can support? What happens if nobody will lease it? And if the owner lives in Billings instead of Boise, why should the same field get different treatment?
+
+## 3. Your property line doesn’t stop a spill
+
+You can own the ground uphill from a neighbor. That doesn’t give you the right to poison the water coming out of their well.
+
+Suppose a company wants to store waste above a creek that feeds irrigation ditches downstream. Before the first truck arrives, show the neighbors what’s going in, how a leak would be caught and who has money set aside to clean it up if the company goes broke.
+
+Take water samples upstream and downstream before work begins. Make the results available. If a leak threatens the creek, stop the source. Use independent testing to establish who caused the damage, make the responsible party pay for cleanup and keep testing until the water is safe.
+
+The same rules should apply to the biggest investor in the country and the most popular guy in town. If somebody can prove a threat, act on it. If all they can prove is that they hate the owner, they’ve got no case.
+
+What if an owner knowingly keeps contaminating the creek after a court orders it stopped? Should a judge have the power to force a sale as a last resort? That question is open. Any such proposal would need a clear standard of proof, a hearing and a right to appeal. Selling the property shouldn’t get the polluter out of paying for the damage.
+
+[Article IX of Montana’s Constitution](https://mca.legmt.gov/bills/mca/title_0000/article_0090/part_0010/section_0010/0000-0090-0010-0010.html) puts responsibility for a clean and healthful environment on the state and every person in it.
+
+## 4. Make Washington show its claim
+
+Montana2028’s goal is to take back every parcel the federal government claims in Montana that fails the constitutional standard Montanans adopt.
+
+Start with a map anyone can read. Pick a parcel. Show how Washington acquired it, what authority it cites today, who owns the minerals, who holds grazing rights and which roads the public can use. Put Montana’s case beside the federal government’s case.
+
+What should Montana’s standard be? Take a national forest, a federal courthouse and a military installation. What constitutional authority supports each claim? What evidence would convince Montanans that a particular claim is valid? Publish the reasoning for every decision.
+
+Montana has to answer for what it signed, too. In the [1889 Enabling Act](https://www.govinfo.gov/content/pkg/STATUTE-25/pdf/STATUTE-25-Pg676.pdf#page=2), Montana gave up claims to unappropriated public lands. [Article I of Montana’s Constitution](https://mca.legmt.gov/bills/mca/title_0000/article_0010/part_0010/section_0010/0000-0010-0010-0010.html) keeps that compact in force until the United States and the people of Montana consent to change it.
+
+Under [Article IV, Section 3 of the U.S. Constitution](https://www.archives.gov/founding-docs/constitution-transcript), Congress has broad power over federal property. Montana’s review would decide which claims to challenge. It could not transfer title on its own.
+
+Where Montana can document a competing ownership claim, pursue it in court when the [Quiet Title Act](https://uscode.house.gov/us/usc/119-118/t28/s2409a/) allows. Where federal title is valid under current law, pursue a transfer through Congress and seek any necessary changes to the compact. Tribal lands, trust and restricted Indian lands and treaty rights are outside this proposal.
+
+Before any transfer, tell the people who hunt, fish, graze cattle or cut timber there what happens to access. Name the agency that will fight the next fire and show the county how it gets paid.
+
+Ask [your legislators](https://www.legmt.gov/legislator/) to start with one disputed parcel in your county. Will they put the records on the table, state their position in public and explain what they’ll do about it?
+
+## What would change for the people living here?
+
+[Property Tax](https://montana2028.com/property-tax.html#repeal) asks what it costs a family to keep a ranch it already owns. A family trying to get started has to find land it can afford to buy or lease in the first place.
+
+[Public Lands and Resources](https://montana2028.com/public-lands.html#management) works through the cost of managing more land, including wildfire response and payments to counties. Taking title, managing a forest and collecting mineral royalties are separate decisions.
+
+**Which piece of this would you change?** If you farm, ranch or lease ground, what would a workable rule look like in your county? If you use public land, which claim should Montana look at first, and why?
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
 <!-- proposal: cost-of-living -->
 # Cost of Living
 Source: https://montana2028.com/cost-of-living.html
@@ -1574,10 +1999,13 @@ Source: https://montana2028.com/cost-of-living.html
 - [Property Tax →](https://montana2028.com/property-tax.html)
 - [Housing →](https://montana2028.com/housing.html)
 - [Education →](https://montana2028.com/education.html)
+- [Gig Economy →](https://montana2028.com/gig-economy.html)
 - [Platform Voting →](https://montana2028.com/platform-voting.html)
 
 ## Other proposals that affect this section
 
+- [Voluntary Funding](https://montana2028.com/voluntary-funding.html#dashboard) If your family helps fund an evening shop class, how much would you put in and what would you want to see before renewing?
+- [Montana Training Academy](https://montana2028.com/training-academy.html#graduate) A local guide could earn extra income teaching a visiting crew to work in the mountains.
 - [Flux Tax](https://montana2028.com/flux-tax.html) A family could keep more of each paycheck and pay more at the checkout counter. Which change would make the bigger difference at home?
 - [Montana Works Act](https://montana2028.com/montana-works-act.html#paycheck) A contractor who wins a bid by shorting the crew hurts the workers and every honest business that bid against them.
 - [Bounty Hunters](https://montana2028.com/bounty-hunters.html#connections) Stopping a county from paying twice for the same work could ease pressure on local property taxes.
@@ -1586,14 +2014,20 @@ Source: https://montana2028.com/cost-of-living.html
 # Law & Order
 Source: https://montana2028.com/law-and-order.html
 
-- [Immigration · Montana Works Act →](https://montana2028.com/montana-works-act.html)
+- [Citizen Police →](https://montana2028.com/public-safety.html)
+- [LocalAlert →](https://montana2028.com/localalert.html)
+- [Montana Training Academy →](https://montana2028.com/training-academy.html)
+- [Public Shaming & Restitution →](https://montana2028.com/public-shaming.html)
 - [Citizen Judges →](https://montana2028.com/citizen-judges.html)
 - [Lawyers as Judges →](https://montana2028.com/lawyers-on-the-bench.html)
 - [Replacing Judges →](https://montana2028.com/replacing-judges.html)
+- [Immigration · Montana Works Act →](https://montana2028.com/montana-works-act.html)
 - [Land Ownership and Sovereignty →](https://montana2028.com/land-ownership.html)
 
 ## Other proposals that affect this section
 
+- [Montana Channel](https://montana2028.com/montana-channel.html#sentencing) A viewer who finds a sentencing years later should also see when the person paid restitution.
+- [Gig Economy](https://montana2028.com/gig-economy.html#government) Independent instructors could train local responders. How should a department check their qualifications?
 - [Montana Transparency Act](https://montana2028.com/montana-transparency-act.html#oversight) What if a citizen could sit in on meetings with the attorney general and publish an independent report?
 - [Bounty Hunters](https://montana2028.com/bounty-hunters.html#oversight) If payment records point to a judge taking a bribe, a Bounty Hunter could take the evidence to independent reviewers outside that court.
 - [Platform Voting](https://montana2028.com/platform-voting.html) If Montanans vote for a platform that opens the bench to citizen judges, the officials they elect would have two years to carry out that plan.
@@ -1603,14 +2037,18 @@ Source: https://montana2028.com/law-and-order.html
 Source: https://montana2028.com/paying-for-montana.html
 
 - [Flux Tax →](https://montana2028.com/flux-tax.html)
+- [Voluntary Funding →](https://montana2028.com/voluntary-funding.html)
 - [Public Lands and Resources →](https://montana2028.com/public-lands.html)
 - [Power, AI and Space →](https://montana2028.com/power-and-computing.html)
 - [Montana Transparency Act →](https://montana2028.com/montana-transparency-act.html)
 - [Bounty Hunters →](https://montana2028.com/bounty-hunters.html)
+- [Montana Channel →](https://montana2028.com/montana-channel.html)
 - [Someone Else Pays →](https://montana2028.com/paying-down-debt.html)
 
 ## Other proposals that affect this section
 
+- [Gig Economy](https://montana2028.com/gig-economy.html#government) Open a county repair to independent bids. Check the finished job and the final cost before claiming a saving.
+- [Montana Training Academy](https://montana2028.com/training-academy.html#tuition) What would an out-of-state rescue team pay for a course? Deduct instructors, equipment and facilities to see what Montana keeps.
 - [Education](https://montana2028.com/education.html#interstate) Tuition from students outside Montana could help cover school costs that local families now pay through property taxes.
 - [Housing](https://montana2028.com/housing.html#new-construction) The five-year exemption would cut the cost of building a qualifying home and reduce the revenue Montana could collect from new construction. A [hemp house in Sanders County](https://montana2028.com/housing.html#hemp-house) could help local manufacturers sell wall panels to out-of-state builders.
 - [Montana Works Act](https://montana2028.com/montana-works-act.html#fund) Would payroll contributions cover the proposed fund’s health care, training and emergency costs? Show the receipts.

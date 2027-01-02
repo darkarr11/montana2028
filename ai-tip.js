@@ -27,6 +27,10 @@
   const pageFocus = new URL(page).pathname === '/' ? '' : ` Pay particular attention to ${page}.`;
   const planUrl = new URL(plan, page).href;
   prompt.value = `Read the full Montana 2028 plan at ${planUrl}. Tell me what works, what you would challenge, and why. Cite the original pages.${pageFocus}`;
+  const download = document.createElement('a');
+  download.href = plan;
+  download.download = plan;
+  download.textContent = 'Download the plan';
   copy.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(prompt.value);
@@ -38,6 +42,7 @@
       prompt.focus();
       prompt.select();
     }
+    status.append(' Can’t open the link? ', download, ' and attach it to your AI chat.');
   });
 
   const reopen = document.createElement('button');

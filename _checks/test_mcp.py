@@ -45,6 +45,13 @@ async def check(mode, live):
             ("property-tax", "Long-Term Rentals"),
             ("montana-works-act", "Montana Works Act"),
             ("montana-transparency-act", "Montana Transparency Act"),
+            ("voluntary-funding", "Voluntary Funding"),
+            ("gig-economy", "Government can be a customer"),
+            ("training-academy", "graduate program"),
+            ("public-safety", "citizen police force"),
+            ("localalert", "One driveway"),
+            ("public-shaming", "recording stays public permanently"),
+            ("montana-channel", "sell advertising"),
             ("paying-down-debt", "industrial hemp"),
             ("housing", "interlocking hemp-lime blocks"),
         ]:

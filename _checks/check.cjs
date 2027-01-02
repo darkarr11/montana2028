@@ -13,6 +13,7 @@ const pages = fs.readdirSync(root).filter(f => f.endsWith('.html')).map(f => f.s
 const topics = pages.filter(slug => !['index','summary','cost-of-living','paying-for-montana','law-and-order'].includes(slug));
 const hasComments = slug => slug === 'summary' || topics.includes(slug);
 const acts = ['montana-works-act', 'montana-transparency-act'];
+const addedIssues = ['gig-economy','public-safety','localalert','training-academy','montana-channel','public-shaming'];
 const story = ['bill', 'deal', 'numbers', 'pays', 'ask'];
 const linkGraph = new Map();
 const scripts = new Set(), errors = [];
@@ -55,6 +56,7 @@ async function inspect(page, slug, width) {
       links: [...document.links].map(a => a.href),
       key: policy?.dataset.doc,
       guide: document.querySelector('.bt-guide a[href="https://blabbertree.com/"]')?.textContent.trim().toLowerCase() === 'powered by blabbertree',
+      classified: [...document.querySelectorAll('.proposal-list a')].map(el => el.getAttribute('href')),
       directory: [...document.querySelectorAll('#issues li a')].map(el => el.getAttribute('href')),
       blab: document.querySelectorAll('.m28-blab-btn').length,
       comment: document.querySelector('#policy-comments .policy-comment-form')?.closest('[data-doc]')?.dataset.doc,
@@ -82,7 +84,7 @@ async function inspect(page, slug, width) {
     const summary = page.locator('header a[href="summary.html"]');
     assert(await summary.isVisible(), where + ' needs a visible summary link');
   }
-  if (width === 1280) linkGraph.set(slug + '.html', {ids:new Set(info.ids), links:info.links,directory:info.directory});
+  if (width === 1280) linkGraph.set(slug + '.html', {ids:new Set(info.ids), links:info.links,directory:info.directory,classified:info.classified});
 }
 
 function checkLinks() {
@@ -104,6 +106,10 @@ function checkLinks() {
   }
   const directory = linkGraph.get('index.html').directory;
   assert.deepEqual(directory.slice().sort(), topics.map(t=>t+'.html').sort(), 'List each proposal once on the homepage');
+  const sections = ['cost-of-living','paying-for-montana','law-and-order'].map(s => s + '.html');
+  for (const group of sections) assert(edges.get('index.html').has(group), 'Link to ' + group);
+  const classified = sections.flatMap(file => linkGraph.get(file).classified);
+  assert.deepEqual(classified.sort(), directory.slice().sort(), 'Each topic belongs under one section graphic');
   const seen = new Set(['index.html']);
   for (const from of seen) for (const to of edges.get(from)) seen.add(to);
   const missing = topics.filter(t => !seen.has(t + '.html'));
@@ -318,6 +324,33 @@ async function numbers(page) {
   }
 }
 
+async function voluntaryFunding(page) {
+  await page.goto(home + '#issues');
+  await page.locator('#issues a[href="voluntary-funding.html"]').click();
+  await page.waitForURL(url('voluntary-funding'));
+  const demo = page.locator('#funding-demo');
+  const cap = demo.locator('#funding-cap');
+  const workshop = demo.locator('#pledge-workshop');
+  const library = demo.locator('#pledge-library');
+  const deadline = demo.locator('#funding-close');
+  async function checkDeadline(due, offset) {
+    await deadline.click();
+    assert.equal(await page.locator('#funding-due').innerText(), due, 'Collect only fully funded pledges');
+    assert.equal(await page.locator('#funding-offset').innerText(), offset, 'Only renewals replace existing tax spending');
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'Deadline results overflow');
+    await deadline.click();
+  }
+  assert.equal(await cap.inputValue(), '500');
+  await workshop.fill('50');
+  await checkDeadline('$50', '$0');
+  await workshop.fill('0');
+  await library.fill('250');
+  await checkDeadline('$250', '$20,000,000');
+  await cap.selectOption('100');
+  assert(Number(await library.inputValue()) <= 100, 'Lower cap must apply to existing pledges');
+  await checkDeadline('$0', '$0');
+}
+
 async function comment(page, slug) {
   const form = page.locator('.policy-comment-form');
   await form.locator('[name=state]').selectOption('Montana');
@@ -491,10 +524,11 @@ async function run() {
         await test('Copy legislator message ' + width, () => assignment(page));
         await test('Summary ' + width, () => summary(page));
         await test('Numbers ' + width, () => numbers(page));
+        await test('Voluntary funding ' + width, () => voluntaryFunding(page));
       }
       if ([1280,390].includes(width)) {
         if (width === 1280) await test('Mouse down on previous Housing highlight, panel open + three snapshots', () => overlappingDrag(page));
-        for (const slug of ['index','summary','property-tax','housing','flux-tax','paying-down-debt','bounty-hunters',...acts]) {
+        for (const slug of ['index','summary','property-tax','housing','flux-tax','paying-down-debt','bounty-hunters','voluntary-funding',...addedIssues,...acts]) {
           for (const drag of [false,true]) await test((drag ? 'Mouse + snapshots ' : 'Selection ') + slug + ' ' + width, async () => {
             await page.goto(url(slug));
             assert(await page.evaluate(() => window.montanaPreview === true));
@@ -504,7 +538,7 @@ async function run() {
         }
       }
       log(errors.length === before ? 'PASS' : 'FAIL', width + 'px' +
-        (blabsOnly ? '' : ', ' + pages.length + ' pages, anchor navigation, both tax calculators and rent slider') +
+        (blabsOnly ? '' : ', ' + pages.length + ' pages, anchor navigation, both tax calculators, rent slider and voluntary funding') +
         ([1280,390].includes(width) ? ', repeated Blabs, mouse drag with snapshots and general comments' : ''));
       if (!json && errors.length > before) console.error(errors.slice(before).join('\n'));
     }

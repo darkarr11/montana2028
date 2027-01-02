@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voluntary Funding | Montana 2028</title>
+<meta name="description" content="Would you pay for it yourself? Give Montanans a year to fund each spending bill. Try the dashboard, set a contribution cap and see which bills make it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://montana2028.com/voluntary-funding.html">
+<meta property="og:title" content="Voluntary Funding | Montana 2028">
+<meta property="og:description" content="Would you pay for it yourself? Give Montanans a year to fund each spending bill. Try the dashboard, set a contribution cap and see which bills make it.">
+<meta property="og:image" content="https://montana2028.com/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3efe6">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20261231f">
+<link rel="stylesheet" href="montana.css?v=20270101h">
+<link rel="stylesheet" href="voluntary-funding.css?v=1">
+<script defer src="budget-defaults.js?v=20270101a"></script>
+<script defer src="voluntary-funding.js?v=1"></script>
+<script defer src="navigation.js?v=20270101a"></script>
+<script defer src="ai-tip.js?v=20270102a"></script>
+<script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script defer src="blab.js?v=20270101a"></script>
+<script defer src="comments.js?v=20261119"></script>
+</head>
+<body id="top">
+<a href="#policy" class="skip">Skip to content</a>
+<header class="mast">
+  <div class="page-width">
+    <a class="wordmark" href="index.html"><img src="banner.jpg" alt="Montana 2028" width="2056" height="765"></a>
+    <a class="plan-link" href="summary.html">2-minute summary</a>
+    <button id="toggle-nav" type="button" hidden aria-label="Open menu" aria-controls="page-nav" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <nav id="page-nav" aria-label="Page">
+      <a href="index.html#bill">The bill</a>
+      <a href="index.html#deal">The deal</a>
+      <a href="index.html#numbers">Tax calculator</a>
+      <a href="index.html#pays">Who pays</a>
+      <a href="index.html#ask">Ask them</a>
+      <a href="index.html#issues">All proposals</a>
+      <a class="small-only" href="index.html#how">How to comment</a>
+    </nav>
+    <a class="action nav-cta" title="Compare your current bill with Flux Tax and see where you’d break even" href="index.html#numbers">Run your bill</a>
+  </div>
+</header>
+<main class="wrap discussion">
+<article id="policy" data-doc="montana2028_voluntary_funding" data-title="Voluntary Funding">
+<a class="back-link" href="paying-for-montana.html">Paying for Montana</a>
+<h1>Voluntary Funding</h1>
+<div class="bt-guide"><span>Highlight a passage to comment.</span> <a href="https://blabbertree.com/">powered by <strong>blabbertree</strong></a></div>
+<p class="headline">“Somebody ought to pay for that.”</p>
+<p class="headline">All right. How much are you in for?</p>
+<p>It’s easy to vote for a $20 million program when you can reach into somebody else’s pocket. What happens when the people who want it have to pull out their own wallets?</p>
+<p>Under Montana 2028, <strong>every spending bill</strong> the Legislature passes would have one year to get Montana taxpayers to voluntarily cover every dollar of setup and the first full year of operation out of their own pockets.</p>
+<p><strong>One dollar short at the deadline? The bill dies.</strong></p>
+<p class="jump"><a href="#dashboard">Try the dashboard</a> · <a href="#limit">Who can pay?</a> · <a href="#renewal">Year two</a> · <a href="#flux">What happens to Flux Tax?</a></p>
+
+<h2 id="dashboard">Which bills would you fund?</h2>
+<p>Picture every program in Montana on one screen. Pick one. See what it promises, what it costs, who’s responsible and how much other Montanans have put up. When a program comes back for more, see what it actually delivered.</p>
+<p>Say a school district needs $100,000 to set up an evening shop program and $400,000 to run it for a year. Other Montanans have offered $499,950. Would you put up the last $50?</p>
+<p>Try it. Change the cap and watch everyone’s pledges adjust. Then run the clock out. The amounts, programs and results in this exercise are fictional.</p>
+<form id="funding-demo" data-no-blab hidden autocomplete="off" aria-label="Voluntary funding simulation">
+  <div class="fund-top">
+    <div><div class="fund-kicker">Montana 2028 &nbsp; / &nbsp; Simulation</div>
+      <h3>My funding dashboard</h3></div>
+    <label for="funding-cap">Cap per person, per program
+      <select id="funding-cap">
+        <option value="100">$100</option>
+        <option value="250">$250</option>
+        <option value="500" selected>$500</option>
+        <option value="1000">$1,000</option>
+      </select>
+    </label>
+  </div>
+  <div class="fund-note">No money changes hands. Your choices stay in this browser.</div>
+  <div class="fund-item" data-price="500000" data-supporters="4999" data-offer="100" data-extra="50">
+    <div class="fund-type">New bill · School district</div>
+    <h4 id="shop-name">Evening shop classes</h4>
+    <div>Open school workshops for 400 adults to learn welding and carpentry.</div>
+    <details><summary>See the $500,000 request</summary>
+      <div>Setup costs $100,000 for tools and ventilation. Instructors, materials, heat and cleanup cost $400,000 for year one.</div>
+      <div>4,999 Montanans offer $100 each. One more offers $50.</div>
+    </details>
+    <div class="fund-totals"><span class="fund-raised"></span><strong class="fund-result"></strong></div>
+    <progress aria-label="Evening shop funding"></progress>
+    <div class="fund-pledge"><label id="shop-label" for="pledge-workshop">Your pledge</label><input id="pledge-workshop" aria-labelledby="shop-name shop-label" type="range" min="0" max="50" step="1" value="0"><output for="pledge-workshop">$0</output></div>
+  </div>
+  <div class="fund-item" data-price="20000000" data-supporters="49999" data-offer="400" data-extra="150" data-renewal>
+    <div class="fund-type">Renewal · State library network</div>
+    <h4 id="library-name">Rural library service</h4>
+    <div>Keep 100 rural branches open on evenings and weekends and run mobile libraries.</div>
+    <details><summary>See last year’s results and the $20 million request</summary>
+      <div>Last year, 92 of 100 branches met their extended-hours target. The mobile libraries completed 1,840 of 2,000 scheduled stops.</div>
+      <div>This year’s request includes $15 million for staff, $3 million for buildings and $2 million for routes. Assume Flux Tax would otherwise cover all $20 million.</div>
+      <div>49,999 Montanans offer $400 each. One more offers $150.</div>
+    </details>
+    <div class="fund-totals"><span class="fund-raised"></span><strong class="fund-result"></strong></div>
+    <progress aria-label="Rural library funding"></progress>
+    <div class="fund-pledge"><label id="library-label" for="pledge-library">Your pledge</label><input id="pledge-library" aria-labelledby="library-name library-label" type="range" min="0" max="250" step="1" value="0"><output for="pledge-library">$0</output></div>
+  </div>
+  <div class="fund-item" data-price="1200000" data-supporters="1499" data-offer="800" data-extra="600">
+    <div class="fund-type">New bill · County fire districts</div>
+    <h4 id="radio-name">Volunteer fire radio network</h4>
+    <div>Connect 30 volunteer departments on one radio system.</div>
+    <details><summary>See the $1.2 million request</summary>
+      <div>Equipment and installation cost $900,000. Training, maintenance and service cost $300,000 for year one.</div>
+      <div>1,499 Montanans offer $800 each. One more offers $600.</div>
+    </details>
+    <div class="fund-totals"><span class="fund-raised"></span><strong class="fund-result"></strong></div>
+    <progress aria-label="Fire radio funding"></progress>
+    <div class="fund-pledge"><label id="radio-label" for="pledge-radio">Your pledge</label><input id="pledge-radio" aria-labelledby="radio-name radio-label" type="range" min="0" max="500" step="1" value="0"><output for="pledge-radio">$0</output></div>
+  </div>
+  <div class="fund-note">The cap applies to everyone. Each pledge stops at the amount still needed. In this example, pledges count only if the full request is met.</div>
+  <div class="fund-bottom">
+    <div class="fund-actions"><button type="button" id="funding-close">Simulate the deadline</button><button type="reset">Start over</button></div>
+    <div class="fund-summary">
+      <h4 id="funding-status"></h4>
+      <div id="funding-outcomes" role="status"></div>
+      <dl>
+        <div><dt>Your pledges</dt><dd id="funding-total"></dd></div>
+        <div><dt>Your cost for funded programs</dt><dd id="funding-due"></dd></div>
+        <div><dt>Existing costs covered voluntarily</dt><dd id="funding-offset"></dd></div>
+        <div><dt>Potential Flux Tax reduction this year</dt><dd id="funding-points"></dd></div>
+      </dl>
+    </div>
+  </div>
+</form>
+<noscript><p>Enable JavaScript to try the dashboard. In this example the shop bill dies if nobody pledges the last $50 by the deadline.</p></noscript>
+
+<h2 id="limit">Can one billionaire buy the whole thing?</h2>
+<p>Only Montanans could contribute. Cap what one person can give to each program in a funding round. At $500 apiece, a $20 million bill takes at least 40,000 Montanans. At $100, it takes at least 200,000. <strong>The cap is still up for discussion.</strong></p>
+<p>How do you stop someone from paying a thousand people back for contributing on their behalf? One option is to accept personal contributions only, verify eligibility, and count repeat contributions toward the same cap. Whether Montana businesses could participate is still open. Keep individual finances private while publishing totals.</p>
+<p>One way to handle pledges is to collect only when the total reaches the goal. If a payment falls through, the program still needs the full amount by the deadline. Return any money collected if it falls short. No automatic transfer from the general fund.</p>
+
+<h2 id="renewal">What did the last dollar buy?</h2>
+<p>That shop promised to teach 400 people. How many finished? How many can lay a sound weld? Open the <a href="montana-transparency-act.html#ledger">public ledger</a>. Look at the invoices. Ask the instructor what worked and what went wrong.</p>
+<p>Make programs earn support again at regular intervals. Put the results beside the next funding request and give every Montanan a fresh choice. The dashboard tries a one-year renewal. How often a program should come back is open.</p>
+<p>Here’s the hard case. Suppose a small town depends on a service and the families who need it most can’t afford to contribute. A shortfall tells you how much people could and would pay. It won’t tell you how badly they need it.</p>
+<p>Every spending bill means the bill for the school bus, too. Before this takes effect, spell out how to handle existing obligations, emergencies and a failed renewal. What happens to Monday’s route if funding runs out Friday?</p>
+
+<h2 id="flux">What comes off Flux Tax?</h2>
+<p>Fund a new shop program and you’ve paid for something new. Cover $20 million that <a href="flux-tax.html#calculator">Flux Tax</a> would otherwise have to raise and the rate could drop about <strong>0.09 percentage points</strong> for that year. That assumes the same taxable spending as the statewide example and no added collection costs.</p>
+<p>Subtract what it costs to run the system before claiming any savings. Show which tax-funded expense came off the books. If Montanans paid for it directly, don’t send them the same bill at the checkout counter.</p>
+<aside class="connections" id="connections">
+  <h2>Follow the money both ways.</h2>
+  <p>What did the <a href="education.html#buildings">school shop</a> earn after hours? Deduct it from the next request. Two bills for the same welder? Give <a href="bounty-hunters.html#local">Bounty Hunters</a> a chance to check the receipts.</p>
+  <p><a href="platform-voting.html">Platform Voting</a> asks what Montanans want done. Voluntary Funding asks how much they’re willing to put in.</p>
+</aside>
+<div class="ask"><strong>What should the cap be?</strong> Highlight the rule you’d change or leave a comment below. Keep your financial details private.</div>
+</article>
+<section id="policy-comments" data-doc="montana2028_voluntary_funding" data-title="Voluntary Funding"></section>
+<section id="how">
+<h2>How This Works</h2>
+<p class="tag">Montana 2028 is a living proposal. You have a say in it.</p>
+<p>Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.</p>
+<p>There are no big rallies, no fundraising emails and no consultants. Montanans build the platform in public.</p>
+<p><a href="montana-transparency-act.html">Montana Transparency Act · Show the receipts</a></p>
+</section>
+</main>
+<footer class="end"><div class="page-width">
+  <a class="wordmark" href="index.html">Montana 2028</a>
+  <p>Government exists to protect your freedom, not to manage your life.</p>
+  <p><a href="index.html#issues">All proposals</a> · <a href="index.html#how">How to comment</a> · <a href="#top">Back to top</a></p>
+</div></footer>
+<script data-goatcounter="https://montana2028.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

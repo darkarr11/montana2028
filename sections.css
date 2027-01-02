@@ -1,0 +1,6 @@
+/* Preserve the single-column list on phones. Keep larger directories in equal rows. */
+@media (min-width: 741px) {
+  .count-8 li { flex: 0 0 25%; }
+  .count-9 li { flex: 0 0 33.333%; }
+  .count-8 li:nth-child(4n+1), .count-9 li:nth-child(3n+1) { border-left: 0; }
+}

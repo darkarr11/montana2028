@@ -46,6 +46,8 @@ async function check(browser, width) {
   await page.locator('#spending').fill('9123456789');
   assert.deepEqual(await page.evaluate(() => window.writes), []);
   await copy.click();
+  const attachment = page.locator('#ai-status a[download="montana2028.md"]');
+  assert.equal(await attachment.getAttribute('href'), 'montana2028.md');
   const [text] = await page.evaluate(() => window.writes);
   assert.match(text, /^Read the full Montana 2028 plan at https:\/\/montana2028\.com\/montana2028\.md\./);
   const markdownLink = tip.getByRole('link', { name: 'Full plan (.md)' });
@@ -66,6 +68,7 @@ async function check(browser, width) {
   await copy.click();
   const manual = page.locator('textarea#ai-prompt[readonly]');
   await manual.waitFor({ state: 'visible' });
+  assert(await attachment.isVisible());
   const fallback = await manual.inputValue();
   assert(fallback.includes('https://montana2028.com/housing.html'));
   assert(fallback.includes('https://montana2028.com/montana2028.md'));
