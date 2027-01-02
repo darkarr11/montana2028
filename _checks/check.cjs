@@ -114,6 +114,13 @@ async function inspect(page, slug, width) {
     const summary = page.locator('header a[href="' + prefix + 'summary.html"]');
     assert(await summary.isVisible(), where + ' needs a visible summary link');
   }
+  if (slug === 'index') {
+    for (const name of reading) {
+      const link = page.locator('#issues a[href="' + name + '.html"]');
+      assert(await link.isVisible(), where + ' missing reading link for ' + name);
+      assert.equal(await link.getAttribute('data-goatcounter-click'), name + '-from-proposals');
+    }
+  }
   if (width === 1280) linkGraph.set(slug + '.html', {ids:new Set(info.ids), links:info.links,directory:info.directory,classified:info.classified});
 }
 

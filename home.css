@@ -77,6 +77,23 @@
 #issues h4 a:hover { text-decoration: underline; }
 #issues .directory ul { display: block; margin-top: .35rem; }
 #issues li a { line-height: 1.3; }
+.further-reading {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem;
+  border-top: 1px solid #b9ae9b; margin-top: 1.75rem; padding-top: 1rem;
+}
+#issues .further-reading a {
+  display: flex; align-items: center; gap: clamp(.8rem, 1.8vw, 1.5rem);
+  color: var(--ink); text-decoration: none; text-wrap: balance; font: 400 1.0625rem/1.35 var(--font-ui);
+}
+.further-reading svg { flex: none; width: clamp(4rem, 7.5vw, 5.75rem); color: var(--pine); }
+.further-reading strong { display: block; margin-bottom: .3rem; color: var(--pine); font: 600 clamp(1.2rem, 6vw, 1.45rem)/1.25 var(--display); }
+.further-reading strong span { color: var(--rust); }
+.further-reading a:is(:hover, :focus-visible) strong { text-decoration: underline; text-underline-offset: .16em; }
+@media (prefers-reduced-motion: no-preference) {
+  .round-peg { transform-origin: 48px 26px; transition: transform .25s ease-out; }
+  .further-reading a:is(:hover, :focus-visible) .round-peg { transform: translate(6px,-8px) rotate(14deg); }
+}
 @media (max-width: 45rem) {
   #issues .directory { grid-template-columns: 1fr; gap: 1.1rem; }
+  .further-reading { grid-template-columns: 1fr; gap: .5rem; }
 }
