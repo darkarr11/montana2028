@@ -360,37 +360,37 @@ Who runs Montana? We do. We run it the way we want. If you could set up Montana�
 
 ## Start with the bill.
 
-End [property taxes](https://montana2028.com/property-tax.html) and state income taxes for Montanans. Keep taxing out-of-state investors’ [nightly vacation rentals](https://montana2028.com/paying-down-debt.html#nonresidents).
+End [property taxes](https://montana2028.com/property-tax.html) and state income taxes for Montanans. Keep taxing nonresidents’ [vacation rentals](https://montana2028.com/paying-down-debt.html#nonresidents).
 
-The school bus still has to run Monday. [Open the books.](https://montana2028.com/montana-transparency-act.html) Let AI flag suspicious payments. Have people check the evidence. Pay [Bounty Hunters](https://montana2028.com/bounty-hunters.html) a share of what they recover from proven fraud.
+The school bus still has to run Monday. [Open the books.](https://montana2028.com/montana-transparency-act.html) Let AI flag suspicious payments. People check the evidence. [Bounty Hunters](https://montana2028.com/bounty-hunters.html) earn a share of what they recover from proven fraud.
 
-Give each spending bill a year to raise [voluntary contributions from Montanans](https://montana2028.com/voluntary-funding.html) for setup and year one. Cap each person’s share. Fall short and the bill dies.
+Give Montanans a year to cover each spending bill’s startup and first year. [Contributions are voluntary and capped per person.](https://montana2028.com/voluntary-funding.html) Fall short and the bill dies.
 
 ## Bring money into Montana.
 
-Collect [resource royalties](https://montana2028.com/public-lands.html). Charge [visitors to fish](https://montana2028.com/paying-down-debt.html#visitor-fees). Sell [power and AI services](https://montana2028.com/power-and-computing.html), [hemp panels](https://montana2028.com/paying-down-debt.html#hemp), [classes](https://montana2028.com/education.html#interstate), [rescue training](https://montana2028.com/training-academy.html) and [ads on the student-produced Montana Channel](https://montana2028.com/montana-channel.html). Use net public earnings to [cut taxes or pay down debt](https://montana2028.com/paying-down-debt.html).
+Collect [resource royalties](https://montana2028.com/public-lands.html). Charge [visitors to fish](https://montana2028.com/paying-down-debt.html#visitor-fees). Sell [power and AI services](https://montana2028.com/power-and-computing.html), [hemp panels](https://montana2028.com/paying-down-debt.html#hemp), [classes](https://montana2028.com/education.html#interstate), [rescue training](https://montana2028.com/training-academy.html) and [ads on the student-run Montana Channel](https://montana2028.com/montana-channel.html). Use net earnings to [cut taxes or pay down debt](https://montana2028.com/paying-down-debt.html).
 
-[Flux Tax](https://montana2028.com/flux-tax.html) covers the gap. Pay once on new, nonessential purchases. Used goods, groceries for home, medicine, gasoline and rent are exempt. The rate could start high. [Run your numbers.](https://montana2028.com/index.html#numbers)
+[Flux Tax](https://montana2028.com/flux-tax.html) covers the gap. Pay once on new, nonessential purchases. Used goods, groceries for home, medicine, gasoline and rent are exempt. Buy nothing taxable and pay zero. The rate could start high. [Run your numbers.](https://montana2028.com/index.html#numbers)
 
-## What changes down the road?
+## What changes at home?
 
-For five years, waive Flux Tax on materials and labor for qualifying Montanans [building a modest primary home](https://montana2028.com/housing.html#new-construction).
+Waive Flux Tax on labor and materials for five years when eligible Montanans [build a modest primary home](https://montana2028.com/housing.html#new-construction).
 
-Reject all federal funding for Montana government programs. Fund each student’s base allowance here. [Parents choose teachers.](https://montana2028.com/education.html) Kids advance by showing what they can do, from reading a book to building a dresser.
+Give each student the same base allowance. [Parents choose teachers.](https://montana2028.com/education.html) Kids advance by showing what they can do, from reading a book to building a dresser.
+
+Put drug companies’ ad dollars toward [LifeCare](https://montana2028.com/lifecare.html). Members must share de-identified health data for research. The goal? No premiums, deductibles or copays for covered care. [Who pays the rest?](https://montana2028.com/lifecare.html#funding)
 
 Let Montanans [sell services independently](https://montana2028.com/gig-economy.html) and bid on public work. [Montana Works](https://montana2028.com/montana-works-act.html) would enforce promised wages and seek a federal path to citizenship for qualifying undocumented workers already here.
-
-[LifeCare](https://montana2028.com/lifecare.html) would put drug advertising and research dollars toward keeping Montanans healthy.
 
 Neighbors could volunteer through [LocalAlert](https://montana2028.com/localalert.html). Qualified residents could [serve as local officers](https://montana2028.com/public-safety.html).
 
 Have [citizen judges](https://montana2028.com/citizen-judges.html) explain rulings in plain English. [Lawyers could represent you](https://montana2028.com/lawyers-on-the-bench.html) but couldn’t sit on the state or local bench. Give voters a say in [removing judges](https://montana2028.com/replacing-judges.html).
 
-For selected minor offenses, [publish sentencing videos permanently](https://montana2028.com/public-shaming.html). Let people speak. Show when victims get paid back.
+For some minor crimes, [keep sentencing videos public forever](https://montana2028.com/public-shaming.html). Let offenders speak. Track restitution.
 
 ## Who gets the final say?
 
-Challenge [federal mandates](https://montana2028.com/paying-down-debt.html#independence). Make Washington [prove its land claims](https://montana2028.com/land-ownership.html#federal-lands). Have Montana’s U.S. senators pursue [federal income tax relief](https://montana2028.com/flux-tax.html#federal) and a choice to keep Social Security or [take a buyout](https://montana2028.com/flux-tax.html#social-security). Both take federal action.
+Reject all federal funding for Montana government programs. Challenge [federal mandates](https://montana2028.com/paying-down-debt.html#independence). Make Washington [prove its land claims](https://montana2028.com/land-ownership.html#federal-lands). Have Montana’s U.S. senators push for [federal income tax relief](https://montana2028.com/flux-tax.html#federal) and a choice to keep Social Security or [take a buyout](https://montana2028.com/flux-tax.html#social-security). Both take federal action.
 
 With [Platform Voting](https://montana2028.com/platform-voting.html), choose the plan first. Then elect the people who must follow it for two years.
 
@@ -398,7 +398,7 @@ With [Platform Voting](https://montana2028.com/platform-voting.html), choose the
 
 What year will I get my last property tax bill?
 
-[Ask your legislators today.](https://montana2028.com/index.html#ask) Get the answer in writing. Check the vote. [Read the proposals.](https://montana2028.com/index.html#issues) What would you change?
+[Ask your legislators today.](https://montana2028.com/index.html#ask) Get it in writing. Check the vote. [Pick a proposal.](https://montana2028.com/index.html#issues) Look for the draft bill and notes above the comments. What would you change?
 
 <!-- proposal: property-tax -->
 # Property Tax
