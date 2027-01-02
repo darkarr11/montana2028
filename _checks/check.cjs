@@ -409,6 +409,8 @@ async function numbers(page) {
   await page.goto(url('flux-tax') + '?plan=primary#calculator');
   assert(await page.locator('input[value=primary]').isChecked());
   assert.equal(await rate.textContent(), '2.72%', 'Primary residence comparison');
+  assert(await page.locator('#apply-rate').isHidden() && await page.locator('#apply-case').isHidden() && await page.locator('#household-rate').isHidden(),
+    'A property-only rate cannot replace both household taxes');
   await page.goto(url('housing') + '#rent');
   const cut = field('rent-cut');
   assert.equal(await cut.inputValue(), '150', 'Default rent reduction');
@@ -418,6 +420,62 @@ async function numbers(page) {
       [rent, rent, '$' + amount, '$' + gain], 'Monthly rent cut of $' + amount);
     assert.equal(await cut.getAttribute('aria-valuetext'), '$' + amount + ' off the monthly rent');
   }
+}
+
+async function fluxHousehold(page) {
+  await page.goto(url('flux-tax') + '#calculator');
+  const relief = page.locator('#federal-relief');
+  const combined = page.locator('#combined-difference');
+  const state = page.locator('#difference');
+  const needed = page.locator('#needed-rate');
+  const checkCombined = async amount => {
+    assert(await combined.isVisible(), 'Show a combined result for valid amounts');
+    assert((await combined.innerText()).includes('$' + amount.toLocaleString('en-US')), 'Combined change of $' + amount);
+  };
+  await amounts(page, [6400, 1359, 5041, 6400/.2265], 'Flux page matches the homepage');
+  const collapsed = page.locator('details:not([open]):has(#federal-relief) > summary');
+  if (await collapsed.count()) await collapsed.click();
+  assert.equal(await relief.inputValue(), '0', 'No federal relief assumed');
+  await relief.fill('1000');
+  await checkCombined(6041);
+  assert.match(await state.innerText(), /\$5,041/);
+  assert.equal(await needed.textContent(), '22.65%', 'Federal relief stays out of the state budget');
+  await page.locator('#property-tax').fill('0');
+  assert.match(await state.innerText(), /\$1,441/);
+  await checkCombined(2441);
+  await page.locator('#property-tax').fill('3600');
+  await page.locator('#spending').fill('30000');
+  assert.match(await state.innerText(), /\$395 more/);
+  await checkCombined(605);
+  await relief.fill('-1');
+  assert(await combined.isHidden() && await state.isVisible(), 'Invalid federal amount affects only the combined result');
+  await relief.fill('1000');
+  await page.locator('#rate').fill('101');
+  assert(await page.locator('#results').isHidden() && await combined.isHidden(), 'Invalid rate hides both results');
+  await page.locator('#restore').click();
+  assert.equal(await relief.inputValue(), '0', 'Reset also clears federal relief');
+  await amounts(page, [6400, 1359, 5041], 'Reset Flux example');
+  await page.locator('#spending').fill('10000');
+  await relief.fill('1000');
+  await page.locator('#savings').fill('500');
+  await page.locator('#apply-rate').click();
+  await page.waitForURL(url('flux-tax') + '#numbers');
+  assert.equal(await page.locator('#rate').inputValue(), '20.36');
+  assert.equal(await page.locator('#spending').inputValue(), '10000');
+  assert.equal(await relief.inputValue(), '1000');
+  await amounts(page, [6400, 2036, 4364], 'Apply the state rate to the current household');
+  await checkCombined(5364);
+  for (const [example, rate, debt] of [
+    ['services','17.75%','$0'], ['debt','20.36%','$571.5 million'],
+    ['drop','25.17%','$71.5 million'], ['cuts','20.36%','$71.5 million'], ['base','22.65%','$71.5 million']
+  ]) {
+    await page.locator('[data-case="' + example + '"]').click();
+    assert.equal(await needed.innerText(), rate, example + ' statewide estimate');
+    assert.equal(await page.locator('#to-debt').innerText(), debt, example + ' debt allocation');
+    assert.equal(await page.locator('#rate').inputValue(), '20.36', 'Changing the state example leaves personal inputs intact');
+  }
+  await page.locator('#apply-case').click();
+  await checkCombined(5135);
 }
 
 async function voluntaryFunding(page) {
@@ -660,6 +718,7 @@ async function run() {
         await test('Copy legislator message ' + width, () => assignment(page));
         await test('Summary ' + width, () => summary(page));
         await test('Numbers ' + width, () => numbers(page));
+        await test('Flux household and federal relief ' + width, () => fluxHousehold(page));
         await test('Montana Channel ad revenue ' + width, () => channelAds(page));
         await test('Voluntary funding ' + width, () => voluntaryFunding(page));
       }

@@ -1,0 +1,101 @@
+/* The proposal shares the homepage calculator and stays within the article column. */
+.discussion article { padding-top: clamp(1.5rem, 4vw, 2.8rem); }
+.discussion h1 { margin: .55rem 0 .85rem; }
+.discussion h2, .headline { text-wrap: balance; }
+#policy > h3 { margin-top: 1.6rem; font: 600 1.32rem/1.25 var(--display); }
+#policy .jump { display: flex; flex-wrap: wrap; gap: .15rem 1.2rem; font-size: .96rem; }
+#policy summary { cursor: pointer; color: var(--pine); font-weight: 650; padding: .75rem 0; }
+#policy .expand { border-block: 1px solid var(--line); margin-top: 1rem; }
+.expand .compare { margin: .5rem 0 1rem; }
+#household, .comparison, .equation { font-variant-numeric: tabular-nums; }
+#household { padding: 0; margin-top: 1.1rem; }
+#household p { margin-top: .4rem; }
+.comparison { margin-top: 0; grid-template-columns: repeat(2,minmax(0,1fr)); }
+.comparison > div, #household > :is(.edit-bill,#relief), .verdict { padding: 1.2rem clamp(1rem, 3vw, 1.5rem); }
+.comparison .dark { color: var(--paper); background: var(--pine); }
+#household .comparison h3 { color: inherit; font: 650 .95rem/1.25 var(--font-ui); letter-spacing: .06em; }
+.comparison dl { margin-top: .85rem; padding-top: .7rem; }
+.comparison dl div { display: flex; align-items: baseline; justify-content: space-between; gap: .6rem; }
+.comparison dl div + div { margin-top: .25rem; }
+.comparison dd { font-weight: 650; text-align: right; }
+.verdict { margin: 0; text-align: center; overflow-wrap: anywhere; color: var(--pine); }
+#household #difference { margin-top: 0; text-wrap: balance; }
+#threshold { color: var(--muted); font-size: .98rem; text-wrap: pretty; }
+#monthly { font-weight: 650; }
+#household .due, #relief-error { color: var(--rust); }
+#household #input-error { padding: 1rem; }
+#household h3, .school-example h3 { font: 600 1.35rem/1.2 var(--display); }
+.edit-bill, #relief { border-top: 1px solid var(--line); }
+.fields { margin-top: .85rem; }
+#household .field { background: #fffdf8; }
+#household button { cursor: pointer; }
+#household .rate-row { gap: 1rem; }
+#household .rate-row p { margin: 0; }
+#restore { flex-shrink: 0; }
+#relief { background: #ece7dc; }
+.federal-row { display: grid; grid-template-columns: 13rem 1fr; gap: 1rem; align-items: center; margin: .7rem 0; }
+#combined-difference { color: var(--pine); font: 600 1.2rem/1.28 var(--display); overflow-wrap: anywhere; }
+.directions { margin: 1.25rem 0; }
+.directions div { display: grid; grid-template-columns: 8.3rem 1fr; padding: .7rem 0; border-block-start: 1px solid var(--line); }
+.directions div:last-child { border-block-end: 1px solid var(--line); }
+.directions dt { font-weight: 700; }
+.directions div:first-child dt { color: var(--pine); }
+.directions div:last-child dt { color: var(--rust-deep); }
+.draft-note { border-left: 3px solid var(--line); padding-left: 1rem; font-size: .95rem; }
+.equation { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: .55rem; align-items: baseline; text-align: center; padding: 1.25rem .4rem; background: var(--pine); color: var(--paper); margin: 1rem 0; }
+.equation > span { font: 600 clamp(1.05rem, 3.55vw, 1.6rem)/1.2 var(--display); }
+.equation strong { font-weight: inherit; }
+.equation span span { display: block; color: var(--shade); font: 400 .9rem/1.2 var(--font-ui); margin-top: .35rem; }
+.scenarios { color: var(--ink); font-size: 1rem; margin-bottom: .45rem; }
+.scenarios tbody th { font-weight: 450; max-width: 18rem; }
+.scenarios tbody tr:first-child { background: var(--shade); }
+.scenarios th:first-child { padding-left: .45rem; }
+.scenarios td:last-child { color: var(--pine); font-weight: 700; }
+.school-example { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.25rem 0; }
+.school-example div { --branch: #275a84; }
+.school-example div + div { --branch: #954918; }
+.school-example svg {
+  --ink: #504c45; --rule: #c8c0b3; --side: #e5e0d6; --deep: var(--branch);
+  --paint: color-mix(in srgb, var(--branch) 16%, var(--paper));
+  --dark: color-mix(in srgb, var(--branch) 44%, var(--paper));
+  color: var(--ink); stroke: currentColor; fill: var(--paper); stroke-width: 1.2;
+  stroke-linecap: round; stroke-linejoin: round; display: block; width: min(100%, 12rem); margin: auto;
+}
+.school-example h3 { margin: .45rem 0; text-align: center; color: var(--branch); }
+.school-example p { margin-top: .5rem; }
+#budget-controls { color: var(--ink); border-color: var(--line); border-radius: 0; }
+#budget-controls input { accent-color: var(--pine); }
+#budget-controls button, .budget-result { color: var(--paper); background: var(--pine); }
+#budget-controls button:hover { background: var(--ink); }
+#budget-controls button { min-height: 44px; }
+#budget-controls .cases { padding-bottom: 1rem; margin-bottom: 1.25rem; border-bottom: 1px solid var(--line); }
+.cases div { display: flex; flex-wrap: wrap; gap: .45rem; margin: .6rem auto; }
+#budget-controls .cases button { margin: 0; padding: .45rem .6rem; }
+#case-rate { color: var(--pine); font-weight: 700; font-size: 1.1rem; }
+#budget-controls #apply-case { background: transparent; color: var(--pine); text-decoration: underline; text-underline-offset: .2em; padding: .25rem 0; margin: 0; }
+#household-link a { display: block; margin-top: .75rem; }
+#purchase-example { margin: .8rem 0; }
+#budget-controls .budget-choice label:has(:checked) { background: #e6eee8; border-color: var(--pine); }
+.budget-meter { background: #617c72; }
+@media (max-width: 40rem) {
+  .comparison > div { padding: 1rem .75rem; }
+  .comparison dl div { display: block; }
+  .comparison dd { text-align: left; }
+  .comparison .total { font-size: clamp(1.6rem, 7.7vw, 2.5rem); }
+  #household .comparison h3 { font-size: .75rem; letter-spacing: .03em; }
+  .federal-row { grid-template-columns: 1fr; gap: .25rem; }
+  .directions div { grid-template-columns: 1fr; }
+  .scenarios { font-size: .87rem; }
+  .scenarios :is(th,td) { padding-inline: .3rem; }
+  .school-example { grid-template-columns: 1fr; }
+}
+@media (max-width: 28rem) {
+  .scenarios { font-size: .8rem; }
+  .scenarios :is(th,td) { padding-inline: .18rem; }
+  .equation { grid-template-columns: 1fr; gap: .25rem; }
+  .equation > span:has(strong) { display: flex; justify-content: space-between; align-items: center; gap: .4rem; padding-inline: .5rem; text-align: right; }
+  .equation strong { white-space: nowrap; }
+  .equation span span { margin: 0; }
+  .comparison { line-height: 1.3; }
+  .comparison dl { font-size: .83rem; }
+}

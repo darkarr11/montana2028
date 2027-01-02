@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flux Tax | Montana 2028</title>
-<meta name="description" content="See how you could pay zero in Flux Tax, why the rate would start high and how ideas from Montanans could bring it down.">
+<meta name="description" content="Compare your annual taxes with Flux Tax, test possible federal savings and see how the rate would adjust as Montana earns more or spends less.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://montana2028.com/flux-tax.html">
 <meta property="og:title" content="Flux Tax | Montana 2028">
-<meta property="og:description" content="See how you could pay zero in Flux Tax, why the rate would start high and how ideas from Montanans could bring it down.">
+<meta property="og:description" content="Compare your annual taxes with Flux Tax, test possible federal savings and see how the rate would adjust as Montana earns more or spends less.">
 <meta property="og:image" content="https://montana2028.com/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -18,14 +18,16 @@
 <link rel="preload" href="fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261231f">
 <link rel="stylesheet" href="montana.css?v=20270103b">
+<link rel="stylesheet" href="flux-tax.css?v=20270104a">
 <script defer src="navigation.js?v=20270101a"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
-<script defer src="blab.js?v=20270101a"></script>
+<script defer src="blab.js?v=20270103a"></script>
 <script defer src="comments.js?v=20261119"></script>
 <script defer src="budget-defaults.js?v=20270101a"></script>
-<script defer src="budget.js?v=20270101c"></script>
+<script defer src="household.js?v=20270104a"></script>
+<script defer src="budget.js?v=20270104a"></script>
 </head>
 <body id="top">
 <a href="#policy" class="skip">Skip to content</a>
@@ -42,13 +44,13 @@
     <nav id="page-nav" aria-label="Page">
       <a href="index.html#bill">The bill</a>
       <a href="index.html#deal">The deal</a>
-      <a href="index.html#numbers">Tax calculator</a>
+      <a href="#numbers">Tax calculator</a>
       <a href="index.html#pays">Who pays</a>
       <a href="index.html#ask">Ask them</a>
       <a href="index.html#issues">All proposals</a>
       <a class="small-only" href="index.html#how">How to comment</a>
     </nav>
-    <a class="action nav-cta" title="Compare your current bill with Flux Tax and see where you’d break even" href="index.html#numbers">Run your bill</a>
+    <a class="action nav-cta" title="Compare your current bill with Flux Tax and see where you’d break even" href="#numbers">Run your bill</a>
   </div>
 </header>
 <main class="wrap discussion">
@@ -56,65 +58,194 @@
 <a class="back-link" href="paying-for-montana.html">Paying for Montana</a>
 <h1>Flux Tax</h1>
 <div class="bt-guide"><span>Highlight a passage to comment.</span> <a href="https://blabbertree.com/">powered by <strong>blabbertree</strong></a></div>
-<p class="headline">What if you could choose to pay zero in Flux Tax?</p>
-<p>Keep the kitchen table you have. Buy one secondhand. Either way, you pay zero. Choose a brand-new table and the store collects the tax once, at checkout.</p>
-<p><strong>The choice to make a taxable purchase is completely voluntary.</strong> Flux Tax would apply only to the first retail sale of new, nonessential goods and services. Groceries for home, medicine, medical care, housing costs such as rent and mortgage payments, basic utilities, childcare and education would be exempt. If you make no taxable purchases, you owe no Flux Tax.</p>
-<p id="gasoline"><strong>Gasoline is an essential, too.</strong> If you drive 30 miles to pick up a prescription, you’d pay zero Flux Tax on the medicine and zero on the gas. The budget example already excludes fuel. It assumes no change to existing gasoline taxes.</p>
-<p>Building a home? The <a href="housing.html#new-construction">five-year construction exemption</a> would cover materials and labor for qualifying Montanans building a modest primary residence.</p>
-<p><strong>Planning to keep renting?</strong> The family upstairs could use that exemption to build a home. When they move out, their apartment could be the one you use to negotiate a better deal. <a href="housing.html#competition">See how the proposals work together.</a> The household calculator assumes your rent stays the same.</p>
-<p class="jump"><a href="index.html#numbers">Run your household numbers</a> or <a href="#calculator">balance the state budget</a>.</p>
+<p class="headline">How could a Montana family come out $5,041 ahead with a 22.65% sales tax?</p>
+<p>Suppose $3,600 in property tax and $2,800 in state income tax disappear. The family spends $6,000 on new, nonessential purchases. At that example rate, they pay $1,359. Buy nothing taxable and they pay zero Flux Tax.</p>
+<p><strong>Why “Flux”?</strong> The rate would <a href="#flux">adjust automatically</a>. When Montana saves or earns more, the rate can fall. If collections fall short, it can rise. Every change comes with limits and public notice.</p>
+<p class="jump"><a href="#numbers">Run your bill</a> <a href="#federal">Federal savings</a> <a href="#earnings">How Montana earns more</a> <a href="#calculator">Statewide calculator</a></p>
 
-<h2>What comes off the bill?</h2>
-<p>End <a href="property-tax.html#repeal">property taxes</a> and state individual income tax for Montanans. Protect qualifying long-term rentals and working farms and ranches. Special assessments stay separate.</p>
-<p><strong><a href="paying-down-debt.html">SOMEONE ELSE PAYS.</a></strong> Keep collecting on out-of-state owners’ vacation properties and Montana income already taxable to nonresidents. Sell electricity and AI services across state lines. Every dollar available for public services reduces what Flux Tax has to cover.</p>
-<p>Going fishing on the Clark Fork this Saturday? Drop the resident fishing license fee. <a href="paying-down-debt.html#visitor-fees">Keep charging visitors.</a> The calculator leaves out the cost of replacing resident fees for now.</p>
+<div id="numbers" tabindex="-1" role="region" aria-label="Household Flux Tax calculator">
+  <div id="household" data-no-blab>
+    <div id="results">
+      <div class="comparison">
+        <div>
+          <h3>Today</h3>
+          <p class="total" id="today-total">$6,400</p>
+          <dl>
+            <div><dt>Property tax</dt><dd id="today-property">$3,600</dd></div>
+            <div><dt>State income tax</dt><dd id="today-income">$2,800</dd></div>
+          </dl>
+        </div>
+        <div class="dark">
+          <h3>Under Flux Tax</h3>
+          <p class="total" id="flux-total">$1,359</p>
+          <dl>
+            <div><dt>Both taxes replaced</dt><dd>$0</dd></div>
+            <div><dt><span id="taxable-total">$6,000</span> × <span id="chosen-rate">22.65%</span></dt><dd id="paid">$1,359</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="verdict" role="status" aria-atomic="true">
+        <p id="difference">$5,041 stays with you this year.</p>
+        <p id="monthly">About $420.08 saved a month.</p>
+        <p id="threshold">You’d break even at about $28,256 in taxable purchases this year, or $2,355 a month.</p>
+      </div>
+    </div>
+    <p id="input-error" role="alert" hidden></p>
+    <div class="edit-bill">
+      <h3>Run your bill</h3>
+      <p>Use annual amounts. Count only taxes the proposal would remove. Your entries stay in this browser.</p>
+      <div class="fields">
+        <label for="property-tax">Property tax
+          <span class="field"><span aria-hidden="true">$</span><input id="property-tax" inputmode="decimal" value="3600" autocomplete="off"></span>
+          <small>Renting? Enter zero. Leave out fees, assessments and bond levies.</small>
+        </label>
+        <label for="income-tax">Montana income tax
+          <span class="field"><span aria-hidden="true">$</span><input id="income-tax" inputmode="decimal" value="2800" autocomplete="off"></span>
+          <small>Enter state individual income tax only. Federal relief is separate.</small>
+        </label>
+        <label for="spending">Taxable purchases
+          <span class="field"><span aria-hidden="true">$</span><input id="spending" inputmode="decimal" value="6000" autocomplete="off"></span>
+          <small>Skip used goods, rent, groceries, gas and <a href="#essentials">other essentials</a>.</small>
+        </label>
+      </div>
+      <div class="rate-row">
+        <label for="rate">Flux Tax rate
+          <span class="field"><input id="rate" inputmode="decimal" value="22.65" autocomplete="off"><span aria-hidden="true">%</span></span>
+        </label>
+        <p id="rate-info">22.65% is an <a href="#budget">illustrative estimate</a>. No rate has been adopted. A general statewide sales tax above <a href="#limit">4%</a> requires a constitutional amendment.</p>
+        <button type="button" id="restore">Reset example</button>
+      </div>
+      <noscript>These are example amounts. Enable JavaScript to change the numbers.</noscript>
+    </div>
+    <div id="relief">
+      <h3>What if your federal bill falls, too?</h3>
+      <p>Try a $1,000 federal income tax cut. In the opening example, that takes annual savings from $5,041 to <strong>$6,041</strong>. No amount has been agreed on. <a href="#federal">How would it work?</a></p>
+      <div class="federal-row">
+        <label for="federal-relief">Possible annual federal cut
+          <span class="field"><span aria-hidden="true">$</span><input id="federal-relief" aria-describedby="relief-note" inputmode="decimal" value="0" autocomplete="off"></span>
+        </label>
+        <p id="combined-difference" role="status" aria-atomic="true">You’d pay $5,041 less this year across both bills.</p>
+        <p id="relief-error" role="alert" hidden></p>
+      </div>
+      <p class="note" id="relief-note">The example starts at $0. Enter only the amount your federal tax would fall. This changes your household total alone.</p>
+    </div>
+  </div>
+</div>
+<p><strong>Renting?</strong> Take the property tax out of the example. With the same $2,800 in state income tax and $6,000 in taxable purchases, you keep <strong>$1,441</strong> even if your rent stays put. If <a href="housing.html#competition">competition cuts your rent</a> by $100 a month, that’s another $1,200 a year.</p>
+<p><strong>A big purchase can flip the result.</strong> Take the original homeowner up to $30,000 in taxable purchases. Flux Tax comes to $6,795. That’s $395 more than today. Both examples assume zero federal relief.</p>
 
-<h2 id="businesses">Does a business pay?</h2>
-<p>A store buys ten new TVs to resell. No Flux Tax on the inventory. Moving a TV between stores under the same ownership doesn’t trigger it either. Sell one to a customer in Montana and the tax applies once. Put a new one in the store’s own break room and the business pays it.</p>
-<p>What about lumber that becomes part of a finished product? How to handle materials like that is still open.</p>
-<p><strong>Montana-owned corporations would owe zero state corporate income tax.</strong> An out-of-state company could earn the same treatment by investing here. Suppose a family from Idaho reopens a sawmill in Sanders County. What investment should qualify? How much Montana ownership should count?</p>
-<p>Those terms still need work. The state would have to change <a href="https://revenue.mt.gov/taxes/corporate-income-tax">its corporate tax rules</a> and address <a href="https://archive.legmt.gov/content/Committees/Interim/2017-2018/Revenue-and-Transportation/Taxes-Changing-Economy/Meetings/Jan-2018/2018-01-16-memo-to-joint-subcomm-on-federal-const-provisions.pdf#page=3">constitutional limits on different treatment of out-of-state companies</a>.</p>
-<p>But remember, Montanans can change state law and even <a href="https://mca.legmt.gov/bills/mca/title_0000/article_0140/part_0010/section_0090/0000-0140-0010-0090.html">amend the Montana Constitution</a>. Changing the <a href="https://www.archives.gov/federal-register/constitution">U.S. Constitution</a> takes ratification by 38 states.</p>
-<p><strong>We still have the power to change any of it. If we don’t wait too long.</strong></p>
+<h2 id="essentials">What if you buy nothing taxable?</h2>
+<p class="pitch">You owe zero Flux Tax. In the homeowner example, you keep all $6,400.</p>
+<p>Keep your kitchen table or buy a used one for $500. Either way, the Flux Tax is $0. Buy a new $500 table at the example rate and the store collects $113.25 once, at checkout. The choice to buy is voluntary. On a covered sale, the tax is due.</p>
+<p id="gasoline">A tank of gasoline, groceries to cook at home and a prescription all carry <strong>zero Flux Tax</strong>. Existing fuel taxes stay in place. The proposal also exempts medical care, rent, mortgage payments, basic utilities, licensed childcare and tuition.</p>
+<p>Building a modest primary home? The <a href="housing.html#new-construction">five-year construction exemption</a> would cover materials and labor for qualifying Montanans.</p>
+<details class="expand">
+  <summary>Compare today’s rules with the proposal</summary>
+  <table class="compare">
+    <caption>What changes on your bill?</caption>
+    <thead><tr><th scope="col">Item</th><th scope="col">Today</th><th scope="col">Under the proposal</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Property tax</th><td>Due every year, even after the mortgage is gone.</td><td><a href="property-tax.html#repeal">End it</a> on qualifying homes, long-term rentals and working farms and ranches. Keep taxes on out-of-state owners’ vacation properties.</td></tr>
+      <tr><th scope="row">State income tax</th><td>Based on taxable income.</td><td>End it for Montana residents. Keep collecting on <a href="paying-down-debt.html#nonresidents">taxable Montana income of nonresidents</a>. Separate rules for <a href="#businesses">companies</a>.</td></tr>
+      <tr><th scope="row">When you pay</th><td>Owning a home or earning taxable income can trigger a tax bill.</td><td>Pay once on the first retail sale of new, nonessential goods and services. Used goods and essentials are exempt.</td></tr>
+      <tr><th scope="row">Resident fees</th><td>Pay for a fishing license or vehicle registration.</td><td>Cover qualifying fees from Flux Tax when funding allows. <a href="paying-down-debt.html#visitor-fees">Keep charging visitors.</a></td></tr>
+      <tr><th scope="row">Federal income tax</th><td>Congress sets the tax.</td><td>Have Montana’s U.S. senators pursue a <a href="#federal">credit or exemption</a> as federal funding ends.</td></tr>
+    </tbody>
+  </table>
+</details>
 
-<h2 id="federal">What about federal income tax?</h2>
-<p>Say Montana takes over a program and Washington quits sending the check. <strong>When does Washington quit taking the money out of your paycheck?</strong></p>
-<p>Give Montana’s two U.S. senators the assignment. Negotiate a federal income tax credit or exemption for Montanans. Include programs Montana takes over and those it decides to drop. Get Congress to put it into law. <a href="paying-down-debt.html#independence">Show what it would take to break even.</a></p>
+<h2 id="flux">What puts the “flux” in Flux Tax?</h2>
+<p>Suppose Montana collects more than it needs. Why keep charging the same rate?</p>
+<p><strong>The rate would move automatically, in both directions.</strong> At each scheduled review, the Department of Revenue would compare actual receipts from all sources with the approved budget. The Legislature would set the rules in advance, including a minimum, a maximum and how far collections can miss the target before anything changes.</p>
+<dl class="directions">
+  <div><dt>Over target</dt><dd>Once services and reserves are covered, a surplus beyond the limit lowers the next rate.</dd></div>
+  <div><dt>On target</dt><dd>Inside the margin, the rate holds steady.</dd></div>
+  <div><dt>Short of target</dt><dd>Use available reserves first. If a large enough gap remains, the next rate rises only as far as the ceiling allows.</dd></div>
+</dl>
+<p>Publish the receipts, budget, formula and next rate on the <a href="montana-transparency-act.html#ledger">public ledger</a> at least <strong>30 days before a change</strong>. Anyone should be able to check the math before the store changes the price at the register.</p>
+<p class="draft-note"><strong>Where the bill stands.</strong> <a href="bills/07-flux-tax.html#section-8-local-aid-distribution">Draft 07, section 8</a> requires a public rate review at least every regular legislative session. It still leaves the next rate to the Legislature. The automatic rule above needs to be written into the bill. The review interval, thresholds and rate limits are open.</p>
+
+<h2 id="budget">Where did 22.65% come from?</h2>
+<p>First figure out what Montana still has to pay. Divide that by the purchases expected to generate tax. That gives the rate needed to balance this part of the budget.</p>
+<p class="equation">
+  <span><strong>$4.95 billion</strong> <span>left to cover</span></span>
+  <span>÷</span>
+  <span><strong>$21.85 billion</strong> <span>in taxable sales after adjustments</span></span>
+  <span>≈</span>
+  <span><strong>22.65%</strong> <span>estimated rate</span></span>
+</p>
+<p>Replacing both taxes in full takes about $5.01 billion a year. The <a href="#outside">resource proposal</a> and an <a href="#oversight">AI pilot</a> bring that to $4.95 billion after setting aside $71.5 million for debt. The example starts with <strong>$0 in extra cuts and $0 in new contracts</strong>.</p>
+<p>At this level of sales, every <strong>$218.5 million</strong> Montana saves or earns each year for services takes about one percentage point off the rate. That’s $60 a year on $6,000 of taxable purchases.</p>
+<table class="levy-table scenarios">
+  <caption>Same household. Same $6,000 of taxable purchases.</caption>
+  <thead><tr><th scope="col">What changes statewide?</th><th scope="col">Rate</th><th scope="col">Flux Tax</th><th scope="col">You keep</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Starting example</th><td>22.65%</td><td>$1,359</td><td>$5,041</td></tr>
+    <tr><th scope="row">Save $500 million a year</th><td>20.36%</td><td>$1,222</td><td>$5,178</td></tr>
+    <tr><th scope="row">Also earn $500 million and use all export earnings for services</th><td>17.75%</td><td>$1,065</td><td>$5,335</td></tr>
+    <tr><th scope="row">Instead, taxable sales drop 10% from the starting example</th><td>25.17%</td><td>$1,510</td><td>$4,890</td></tr>
+  </tbody>
+</table>
+<p class="note">Rounded dollars against the original $6,400 bill. These are what-ifs. The 17.75% example directs the existing $71.5 million export share and the new $500 million net profit to services. Put that money toward <a href="paying-down-debt.html#debt">debt</a> instead and the rate stays at 20.36% with the same cuts.</p>
+<p class="jump"><a href="#calculator">Test these scenarios on your own bill</a></p>
+
+<p id="limit">No rate has been set. Montana’s <a href="https://mca.legmt.gov/bills/mca/title_0000/article_0080/part_0010/section_0160/0000-0080-0010-0160.html">4% limit</a> on a general statewide sales or use tax would require <a href="bills/23-flux-tax-constitutional-referral.html">voter approval of an amendment</a> to go higher. At 4% the example raises $874 million and leaves <strong>$4.08 billion uncovered</strong>.</p>
+<p><a href="bills/07-flux-tax.html#section-9-commencement-condition-for-repeal-of-property-tax-and-income-tax">Before repeal</a>, Montana would have to enact a rate, certify replacement funding and show each district and local government how much it will receive and when. Then the Legislature sets the repeal date.</p>
+
+<h2 id="earnings">Who else can pick up the bill?</h2>
+<p>Take <a href="property-tax.html#replacement">one school district</a> that needs $1 million a year from property taxes. What happens when two other proposals go to work on the same bill?</p>
+<div class="school-example">
+  <div>
+    <svg viewBox="0 0 208 110" aria-hidden="true"><use href="connections.svg?v=20270103a#mt-shop"/></svg>
+    <h3>Earn $40,000</h3>
+    <p>Rent the <a href="education.html#buildings">school shop</a> to a welder for night classes. Rentals and events bring in $55,000 a year and cost $15,000 to run.</p>
+  </div>
+  <div>
+    <svg viewBox="0 0 208 110" aria-hidden="true"><use href="connections.svg?v=20270103a#mt-ledger"/></svg>
+    <h3>Save $60,000</h3>
+    <p>Put the contracts on the <a href="montana-transparency-act.html#ledger">public ledger</a>. Residents spot work the school no longer needs. Cancel $60,000 in annual bills.</p>
+  </div>
+</div>
+<p class="pitch">The school still needs $900,000. That’s $100,000 less for Flux Tax to raise every year.</p>
+<h3>What else could Montana stop paying for?</h3>
+<ul>
+  <li><a href="gig-economy.html#government">Let local people bid.</a> A $400 county repair costs $300 plus $60 to arrange and inspect. The county saves $40.</li>
+  <li><a href="bounty-hunters.html#local">Pay Bounty Hunters to find waste.</a> Recover a duplicate payment once. Stop a recurring overcharge and the bill drops every year. Deduct investigation costs and rewards.</li>
+  <li><a href="public-shaming.html#justice-budget">Rework the cost of minor cases.</a> Take out expenses that disappear and price the replacement. Restitution belongs to victims.</li>
+  <li><a href="voluntary-funding.html#dashboard">Let people fund a program directly.</a> Cover an existing $20 million bill and the rate needed that year falls about 0.09 percentage points. Funding a new program leaves the old bills intact.</li>
+</ul>
+<h3><a href="paying-down-debt.html">Someone else pays.</a> What can Montana sell?</h3>
+<ul>
+  <li><a href="training-academy.html#tuition">Training.</a> Sell another state 20 search-and-rescue seats at $2,000 each. After $32,000 in costs, Montana keeps $8,000. <a href="education.html#interstate">Sell classes outside Montana</a> while teachers stay here.</li>
+  <li><a href="power-and-computing.html#nuclear">Electricity</a> or <a href="power-and-computing.html#computing">AI and data center services</a>. Line up a buyer, cover construction and operating costs, and secure a public share of the earnings. The same power can only be sold once.</li>
+  <li><a href="paying-down-debt.html#permanent-funds">Resource earnings.</a> Follow Alaska and Wyoming’s example. Collect a public share for the use of <a href="public-lands.html">Montana resources</a> and invest it for income that outlasts the well or mine.</li>
+  <li><a href="montana-channel.html#earnings">Advertising</a> and <a href="lifecare.html#funding">LifeCare research services</a>. Show what each project pays for itself before assigning anything left over to other bills.</li>
+  <li><a href="paying-down-debt.html#hemp">Hemp building products.</a> The check from a Spokane builder belongs to the Montana businesses that filled the order. Their new taxable purchases can spread the cost over more sales.</li>
+</ul>
+<p>These are examples. For a lasting rate cut, show what Montana actually keeps every year after expenses. <a href="#policy-comments">What else should be on this list?</a></p>
+
+<h2 id="federal">If Washington stops sending the check, when does it stop taking the money?</h2>
+<p>Montana 2028 proposes <a href="paying-down-debt.html#independence">rejecting all federal funding</a>. Give Montana’s two U.S. senators the job of getting Congress to pass a <a href="bills/24-federal-income-tax-and-payroll-choice-resolution.html">federal income tax credit or exemption</a> for Montanans. Phase it in as the grants end, including programs Montana takes over and those it drops.</p>
+<p>That money stays in your pocket. It doesn’t pay the state’s bills. The <a href="#relief">household comparison</a> starts with zero federal relief. Congress would have to act, and the amount is open.</p>
 <p>The long-term goal? Washington sends Montana an itemized bill. The Montana Legislature checks each line against the Constitution. Montana pays its share of the work that passes that test. That payment would replace your federal income tax. Want to chip in for a train in California? Go right ahead.</p>
 
 <h2 id="social-security">What did you pay into Social Security and Medicare?</h2>
 <p>Find “Taxes Paid” on your Social Security statement. <a href="https://www.ssa.gov/myaccount/assets/materials/statement-redesign-online.pdf#page=2">Here’s a sample.</a> Look at your share. Now look at what your employers paid. Whose work earned that paycheck?</p>
-<p><strong>Montana 2028 would give you a choice.</strong> Keep Social Security, including the checks you already receive. Or take a federal buyout of the Social Security and Medicare payroll taxes you and your employers paid on your earnings, <strong>plus interest</strong>.</p>
-<p>Before anyone signs, show them the interest rate, how past benefits affect the offer, what happens to Medicare coverage and how Washington would fund the buyout.</p>
-<p>These proposals require changes to <a href="https://www.archives.gov/milestone-documents/16th-amendment">federal income tax</a> and <a href="https://www.irs.gov/taxtopics/tc751">payroll tax</a> laws. Current taxes remain due. Neither calculator counts a federal tax cut or a buyout.</p>
+<p>The proposal would let you keep your coverage and benefits, including checks you already receive. Or choose a federal buyout of both shares of Social Security and Medicare payroll taxes on your earnings, <strong>plus interest</strong>, in exchange for giving up future benefits and coverage.</p>
+<p>Before anyone signs, show the interest rate, the effect of past benefits, what coverage they’d lose and how Washington would fund the buyout. Current <a href="https://www.archives.gov/milestone-documents/16th-amendment">federal income</a> and <a href="https://www.irs.gov/taxtopics/tc751">payroll taxes</a> remain due. Neither calculator counts a buyout.</p>
 
-<h2>Why would the rate come down?</h2>
-<p><strong>Replacing property taxes and Montana’s individual income tax at once would take a high starting rate.</strong> What happens next depends in part on the ideas Montanans bring forward. A power plant could sell electricity across state lines. A county could share expensive equipment with its neighbors. Someone who does the work every day may know a better way to get it done.</p>
-<p>What if Montanans chose which programs to fund directly? Try the <a href="voluntary-funding.html#dashboard">Voluntary Funding dashboard</a>. Cover an existing expense and Flux Tax has less to pay for. Fund a brand-new program and the old bills still have to be paid.</p>
-<p>Each budget review would show what those ideas earned or saved after costs. As the amount left for Flux Tax to cover shrinks, the rate would come down, assuming taxable purchases hold steady. Money used to pay down debt would count toward debt only. The public could check the math behind each change.</p>
-<p>At the spending level in this example, every <strong>$219 million a year</strong> in new income or savings available for tax relief cuts roughly <strong>one percentage point</strong> off the required rate. If more people buy used, taxable sales fall and the same budget takes a higher rate.</p>
+<h2 id="businesses">Does a business pay?</h2>
+<p>A store buys ten TVs for resale. There’s no Flux Tax on that inventory or on transfers between its stores. Sell a new TV to a Montana customer and the tax applies once. Put one in the store’s break room and the business pays it.</p>
+<p>What about lumber that becomes part of a finished product? <a href="bills/07-flux-tax.html#section-3-imposition-and-rate">The treatment of materials is still open.</a> Taxing inputs here could raise the price of Montana products sold elsewhere.</p>
+<p>The goal is <strong>zero state corporate income tax for qualifying Montana-owned companies</strong>. An outside company could earn the same treatment by investing here. What should it take to qualify? What if an Idaho family reopens a sawmill in Sanders County?</p>
+<p>That means changing <a href="https://revenue.mt.gov/taxes/corporate-income-tax">corporate tax rules</a> and addressing <a href="https://archive.legmt.gov/content/Committees/Interim/2017-2018/Revenue-and-Transportation/Taxes-Changing-Economy/Meetings/Jan-2018/2018-01-16-memo-to-joint-subcomm-on-federal-const-provisions.pdf#page=3">constitutional limits on treating outside companies differently</a>. Montanans can change state law and <a href="https://mca.legmt.gov/bills/mca/title_0000/article_0140/part_0010/section_0090/0000-0140-0010-0090.html">amend the Montana Constitution</a>. Changing the <a href="https://www.archives.gov/federal-register/constitution">U.S. Constitution</a> takes ratification by 38 states.</p>
+<p>Montanans still have the power to change it. If they don’t wait too long.</p>
 
-<h2>How high would it start?</h2>
-<p>For fiscal 2027, replacing the <a href="https://static.legmt.gov/Divisions/LFD/Revenue/Volume-2/2029-Biennium/Vol2-Revenue-Estimate-as-Adopted-29Bi.pdf#page=11">individual income tax</a> and <a href="https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=240">property taxes statewide</a> takes about <strong>$5.01 billion a year</strong>. That includes money schools and local governments rely on.</p>
-<p>After the proposed resource charges and the estimated AI savings below, the consumption tax would have to raise <strong>$4.88 billion</strong>. Put the $71.5 million tied to oil and coal exports toward debt instead, and the tax has to raise <strong>$4.95 billion</strong>. The calculator starts with that choice.</p>
-<p><strong>22.65% is one estimate for replacing those two taxes.</strong> It assumes people keep buying the same amount. If taxable spending drops 10% without any extra savings, the estimate rises to <strong>25.17%</strong>.</p>
-<p><strong>What if Montanans find another $500 million a year in savings?</strong> At the original spending level, the estimate falls to <strong>20.36%</strong>. That’s a scenario you can test. The starting calculation assumes $0 in additional annual savings.</p>
-<p>One place to look is the <a href="public-shaming.html#justice-budget">cost of handling minor offenses</a>. Cut the justice budget by the expenses that disappear. Deduct replacement costs before counting the annual savings. Keep ad sales and money owed to victims separate.</p>
-<p>The full replacement example assumes Montana gives up all individual income and property tax revenue, including what nonresidents pay. The <a href="paying-down-debt.html#nonresidents">nonresident proposal</a> would reduce the amount to replace. The rules, legal changes and dollars are still open. Two more figures affect the rate.</p>
-<ul>
-  <li><strong>Corporate income tax.</strong> Montana <a href="https://static.legmt.gov/Divisions/LFD/Revenue/Volume-2/2029-Biennium/Vol2-Revenue-Estimate-as-Adopted-29Bi.pdf#page=11">projects $319.7 million</a> for fiscal 2027. If every dollar had to be replaced, the estimate would rise to 24.12% at the original spending level. The actual share depends on which companies qualify.</li>
-  <li><strong>Business purchases.</strong> Count eligible purchases for a company’s own use once. Any sales beyond the household and visitor estimate spread the cost over more purchases, bringing the rate down.</li>
-</ul>
-<p>The calculator lets you test both. Montana 2028 has yet to set a starting rate. <a href="index.html#questions">What if you disagree with the numbers?</a></p>
-<p>Once public services and reserves are funded, a surplus could support a dividend for Montanans. The break-even estimates above leave no money for a dividend.</p>
-<p>Montana's <a href="https://mca.legmt.gov/bills/mca/title_0000/article_0080/part_0010/section_0160/0000-0080-0010-0160.html">constitution</a> limits a general statewide sales or use tax to 4%. If that limit applies to Flux Tax, a higher rate would require <a href="https://archive.legmt.gov/content/Committees/Interim/2025-2026/RIC/Meetings/November_12_13_2025/Constitutional-Limit-on-Sales-Tax-FINAL.pdf#page=2">voters to approve a constitutional amendment</a>. At 4%, the original purchases would bring in around $874 million, leaving <strong>$4.08 billion unfunded</strong>.</p>
-<p>For comparison, the <a href="https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=235">levy on class 4.1 primary residences</a> alone is about $594 million. A 2.72% rate could cover that amount on the original sales estimate. This narrower option keeps income tax and other property taxes, including separately classified agricultural homes and rentals. It assumes a way to send replacement funds back to each affected community.</p>
-
-<h2 id="outside">How much comes from outside Montana?</h2>
+<h2 id="outside">How much is already in the estimate?</h2>
 <p>Visitors spent an estimated <a href="https://scholarworks.umt.edu/itrr_pubs/503/">$5.64 billion in Montana in 2025</a>. If 65% of their purchases qualify, a 4% tax could bring in about $137 million after collection losses. That money is already in the consumption tax total.</p>
 <p>The <a href="public-lands.html">resource proposal</a> could raise about $128 million a year after costs and a reserve. Roughly $72 million of that estimate relates to oil and coal shipped outside Montana. Producers would owe the charge. How much they could pass on to buyers is unknown.</p>
 <p>Together, about <strong>$209 million</strong> in this 4% example is tied to visitors and exports. In 2025, <a href="https://www.bber.umt.edu/pubs/seminars/2026/SalesTaxJeffMichael2026.pdf#page=10">22% of residential property tax payments</a> came from bills mailed to out-of-state addresses. A mailing address alone can’t tell you who lives there or whether a Montana family rents the house year-round. Count existing taxes once and check what <a href="paying-down-debt.html#nonresidents">vacationers would pay on the whole booking</a>.</p>
-<p><a href="power-and-computing.html">Selling electricity, computing time or flight testing</a> could earn more. Count Montana's share only when a buyer agrees to a price that covers costs. The starting estimate assumes no new profit from those projects.</p>
+<p><a href="power-and-computing.html">Selling power, computing time or flight testing</a> could earn more. The starting estimate assumes no new profit from those deals.</p>
 
 <h2 id="oversight">Could AI catch a bad payment before it goes out?</h2>
 <p>Start with one practical test. Compare Medicaid claims against prior payments to catch duplicate bills. Auditors would check each lead, protect patient records and give providers a way to correct mistakes. An AI flag alone should never establish fraud or deny care.</p>
@@ -125,10 +256,24 @@
 </article>
 
 <section id="calculator" aria-labelledby="calc-heading">
-  <h2 id="calc-heading">What would bring the rate down?</h2>
-  <p><strong>This is a starting point.</strong> The example replaces both taxes in full and assumes no retained nonresident revenue. It leaves out the net cost of <a href="paying-down-debt.html#independence">rejecting federal funding</a> and the costs of the Montana Works and Transparency proposals. Change the assumptions and see what happens to the rate.</p>
-  <p>“Other annual savings” starts at $0. Try a savings idea of your own. The <a href="#oversight">AI pilot estimate</a> is separate. To leave it out, open “Public earnings, debt and AI savings” and choose “No pilot or savings.”</p>
+  <h2 id="calc-heading">Build a statewide estimate</h2>
+  <p>How much would Montana have to collect? Compare the rate needed with the rate you want to test, then take the estimate back to your household bill.</p>
+  <p>The full example replaces all individual income and property tax revenue, even <a href="paying-down-debt.html#nonresidents">taxes Montana might keep collecting from nonresidents</a>. It excludes the net cost of <a href="paying-down-debt.html#independence">replacing federal funding</a>, resident fees, LifeCare, Montana Works and the Transparency Act. Those costs could raise the rate.</p>
+  <p>The starting estimate includes <a href="#outside">resource charges</a> and the <a href="#oversight">AI pilot</a>. Turn either off under “Public earnings, debt and AI savings.”</p>
   <form id="budget-controls" hidden>
+    <fieldset class="cases">
+      <legend>Try one of the examples above</legend>
+      <p>Each example resets the statewide controls. Your household entries stay put.</p>
+      <div>
+        <button type="button" data-case="base">Starting example</button>
+        <button type="button" data-case="cuts">Save $500 million</button>
+        <button type="button" data-case="services">Save and earn $500 million each for services</button>
+        <button type="button" data-case="debt">Same deal, earnings to debt</button>
+        <button type="button" data-case="drop">Taxable sales fall 10%</button>
+      </div>
+      <p id="case-rate" role="status"></p>
+      <button type="button" id="apply-case">Use this estimate on my bill</button>
+    </fieldset>
     <fieldset>
       <legend>Which taxes should the example replace?</legend>
       <div class="budget-choice">
@@ -192,7 +337,10 @@
       <div class="budget-meter" aria-hidden="true"><span></span></div>
       <span id="coverage"></span>
     </div>
-    <p id="household-link"><a id="household-rate" href="index.html#numbers">Try this estimate on your household bill</a></p>
+    <div id="household-link">
+      <button id="apply-rate" type="button">Use this estimate on my bill</button>
+      <a id="household-rate" href="index.html#numbers">Try the estimate on the homepage</a>
+    </div>
     <p id="purchase-example"></p>
     <dl class="budget-lines">
       <div><dt id="target-label">Individual income and property taxes</dt><dd id="tax-target"></dd></div>
@@ -214,6 +362,12 @@
   <noscript><p>At 4%, the two-tax estimate collects $874 million toward a $4.95 billion need before corporate relief or extra business purchases. The workbook below also works without browser scripts.</p></noscript>
   <details class="budget-method">
     <summary>Where do these figures come from?</summary>
+    <p>For fiscal 2027, replacing the <a href="https://static.legmt.gov/Divisions/LFD/Revenue/Volume-2/2029-Biennium/Vol2-Revenue-Estimate-as-Adopted-29Bi.pdf#page=11">individual income tax</a> and <a href="https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=240">property taxes statewide</a> takes about <strong>$5.01 billion a year</strong>. That includes money schools and local governments rely on.</p>
+    <p>After the proposed resource charges and estimated AI savings, the consumption tax would have to raise <strong>$4.88 billion</strong>. Put the $71.5 million tied to oil and coal exports toward debt instead, and the tax has to raise <strong>$4.95 billion</strong>. The calculator starts with that choice.</p>
+    <p><strong>Corporate income tax.</strong> Montana <a href="https://static.legmt.gov/Divisions/LFD/Revenue/Volume-2/2029-Biennium/Vol2-Revenue-Estimate-as-Adopted-29Bi.pdf#page=11">projects $319.7 million</a> for fiscal 2027. If every dollar had to be replaced, the estimate would rise to 24.12% at the original spending level. The actual share depends on which companies qualify.</p>
+    <p><strong>Business purchases.</strong> Count eligible purchases for a company’s own use once. Any sales beyond the household and visitor estimate spread the cost over more purchases, bringing the rate down.</p>
+    <p>For comparison, the <a href="https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=235">levy on class 4.1 primary residences</a> alone is about $594 million. A 2.72% rate could cover that amount on the original sales estimate. This narrower option keeps income tax and other property taxes, including separately classified agricultural homes and rentals. It assumes a way to send replacement funds back to each affected community.</p>
+    <p>Once services and reserves are funded, a surplus could support a dividend for Montanans. The break-even estimates leave no money for a dividend. A dollar paid out as a dividend can’t also pay down debt or lower the rate.</p>
     <p>The fiscal 2027 target uses projected income tax and statewide property levies. Starting with <a href="https://fred.stlouisfed.org/release/tables?eid=216760&amp;rid=391">2025 household spending</a> and visitor spending, the model estimates which purchases qualify. It allows 5% for uncollected tax and 1.5% for retailers, leaving an effective sales base of $21.85 billion. A <a href="https://archive.legmt.gov/content/Committees/Interim/2025-2026/RIC/Meetings/November_12_13_2025/DOR-Sales-Tax-Memo.pdf#page=2">broader state estimate</a> covers different purchases.</p>
     <p>In the workbook, Budget shows what it takes to replace individual income and property taxes. Scenario lets you test corporate tax relief and additional business sales, then see the effect on your household. The slider limits are there to test ideas. A drop in spending applies to residents, visitors and businesses alike. The rate button rounds up to the next hundredth of a percentage point when needed to cover costs.</p>
     <p>The resource example assumes an additional 5% charge on extraction, $1 per megawatt-hour of wind and solar power and $5 per thousand board feet of timber. It applies those charges to 75% of the modeled production, deducts administration costs and sets aside 10% of the remainder. None of these rates has been adopted.</p>

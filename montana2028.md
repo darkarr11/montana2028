@@ -1178,45 +1178,157 @@ Proposals appear here and on Facebook. Ask questions, push back and poke holes i
 # Flux Tax
 Source: https://montana2028.com/flux-tax.html
 
-What if you could choose to pay zero in Flux Tax?
+How could a Montana family come out $5,041 ahead with a 22.65% sales tax?
 
-Keep the kitchen table you have. Buy one secondhand. Either way, you pay zero. Choose a brand-new table and the store collects the tax once, at checkout.
+Suppose $3,600 in property tax and $2,800 in state income tax disappear. The family spends $6,000 on new, nonessential purchases. At that example rate, they pay $1,359. Buy nothing taxable and they pay zero Flux Tax.
 
-**The choice to make a taxable purchase is completely voluntary.** Flux Tax would apply only to the first retail sale of new, nonessential goods and services. Groceries for home, medicine, medical care, housing costs such as rent and mortgage payments, basic utilities, childcare and education would be exempt. If you make no taxable purchases, you owe no Flux Tax.
+**Why “Flux”?** The rate would [adjust automatically](https://montana2028.com/flux-tax.html#flux). When Montana saves or earns more, the rate can fall. If collections fall short, it can rise. Every change comes with limits and public notice.
 
-**Gasoline is an essential, too.** If you drive 30 miles to pick up a prescription, you’d pay zero Flux Tax on the medicine and zero on the gas. The budget example already excludes fuel. It assumes no change to existing gasoline taxes.
+### Today
 
-Building a home? The [five-year construction exemption](https://montana2028.com/housing.html#new-construction) would cover materials and labor for qualifying Montanans building a modest primary residence.
+$6,400
 
-**Planning to keep renting?** The family upstairs could use that exemption to build a home. When they move out, their apartment could be the one you use to negotiate a better deal. [See how the proposals work together.](https://montana2028.com/housing.html#competition) The household calculator assumes your rent stays the same.
+- Property tax — $3,600
+- State income tax — $2,800
 
-## What comes off the bill?
+### Under Flux Tax
 
-End [property taxes](https://montana2028.com/property-tax.html#repeal) and state individual income tax for Montanans. Protect qualifying long-term rentals and working farms and ranches. Special assessments stay separate.
+$1,359
 
-**[SOMEONE ELSE PAYS.](https://montana2028.com/paying-down-debt.html)** Keep collecting on out-of-state owners’ vacation properties and Montana income already taxable to nonresidents. Sell electricity and AI services across state lines. Every dollar available for public services reduces what Flux Tax has to cover.
+- Both taxes replaced — $0
+- $6,000 × 22.65% — $1,359
 
-Going fishing on the Clark Fork this Saturday? Drop the resident fishing license fee. [Keep charging visitors.](https://montana2028.com/paying-down-debt.html#visitor-fees) The calculator leaves out the cost of replacing resident fees for now.
+$5,041 stays with you this year.
 
-## Does a business pay?
+About $420.08 saved a month.
 
-A store buys ten new TVs to resell. No Flux Tax on the inventory. Moving a TV between stores under the same ownership doesn’t trigger it either. Sell one to a customer in Montana and the tax applies once. Put a new one in the store’s own break room and the business pays it.
+You’d break even at about $28,256 in taxable purchases this year, or $2,355 a month.
 
-What about lumber that becomes part of a finished product? How to handle materials like that is still open.
+### Run your bill
 
-**Montana-owned corporations would owe zero state corporate income tax.** An out-of-state company could earn the same treatment by investing here. Suppose a family from Idaho reopens a sawmill in Sanders County. What investment should qualify? How much Montana ownership should count?
+Use annual amounts. Count only taxes the proposal would remove. Your entries stay in this browser.
 
-Those terms still need work. The state would have to change [its corporate tax rules](https://revenue.mt.gov/taxes/corporate-income-tax) and address [constitutional limits on different treatment of out-of-state companies](https://archive.legmt.gov/content/Committees/Interim/2017-2018/Revenue-and-Transportation/Taxes-Changing-Economy/Meetings/Jan-2018/2018-01-16-memo-to-joint-subcomm-on-federal-const-provisions.pdf#page=3).
+Property tax — $3,600. Renting? Enter zero. Leave out fees, assessments and bond levies.
 
-But remember, Montanans can change state law and even [amend the Montana Constitution](https://mca.legmt.gov/bills/mca/title_0000/article_0140/part_0010/section_0090/0000-0140-0010-0090.html). Changing the [U.S. Constitution](https://www.archives.gov/federal-register/constitution) takes ratification by 38 states.
+Montana income tax — $2,800. Enter state individual income tax only. Federal relief is separate.
 
-**We still have the power to change any of it. If we don’t wait too long.**
+Taxable purchases — $6,000. Skip used goods, rent, groceries, gas and [other essentials](https://montana2028.com/flux-tax.html#essentials).
 
-## What about federal income tax?
+Flux Tax rate — 22.65%.
 
-Say Montana takes over a program and Washington quits sending the check. **When does Washington quit taking the money out of your paycheck?**
+22.65% is an [illustrative estimate](https://montana2028.com/flux-tax.html#budget). No rate has been adopted. A general statewide sales tax above [4%](https://montana2028.com/flux-tax.html#limit) requires a constitutional amendment.
 
-Give Montana’s two U.S. senators the assignment. Negotiate a federal income tax credit or exemption for Montanans. Include programs Montana takes over and those it decides to drop. Get Congress to put it into law. [Show what it would take to break even.](https://montana2028.com/paying-down-debt.html#independence)
+### What if your federal bill falls, too?
+
+Try a $1,000 federal income tax cut. In the opening example, that takes annual savings from $5,041 to **$6,041**. No amount has been agreed on. [How would it work?](https://montana2028.com/flux-tax.html#federal)
+
+Possible annual federal cut — $0.
+
+You’d pay $5,041 less this year across both bills.
+
+The example starts at $0. Enter only the amount your federal tax would fall. This changes your household total alone.
+
+**Renting?** Take the property tax out of the example. With the same $2,800 in state income tax and $6,000 in taxable purchases, you keep **$1,441** even if your rent stays put. If [competition cuts your rent](https://montana2028.com/housing.html#competition) by $100 a month, that’s another $1,200 a year.
+
+**A big purchase can flip the result.** Take the original homeowner up to $30,000 in taxable purchases. Flux Tax comes to $6,795. That’s $395 more than today. Both examples assume zero federal relief.
+
+## What if you buy nothing taxable?
+
+You owe zero Flux Tax. In the homeowner example, you keep all $6,400.
+
+Keep your kitchen table or buy a used one for $500. Either way, the Flux Tax is $0. Buy a new $500 table at the example rate and the store collects $113.25 once, at checkout. The choice to buy is voluntary. On a covered sale, the tax is due.
+
+A tank of gasoline, groceries to cook at home and a prescription all carry **zero Flux Tax**. Existing fuel taxes stay in place. The proposal also exempts medical care, rent, mortgage payments, basic utilities, licensed childcare and tuition.
+
+Building a modest primary home? The [five-year construction exemption](https://montana2028.com/housing.html#new-construction) would cover materials and labor for qualifying Montanans.
+
+### Compare today’s rules with the proposal
+
+What changes on your bill?
+
+| Item | Today | Under the proposal |
+| --- | --- | --- |
+| Property tax | Due every year, even after the mortgage is gone. | [End it](https://montana2028.com/property-tax.html#repeal) on qualifying homes, long-term rentals and working farms and ranches. Keep taxes on out-of-state owners’ vacation properties. |
+| State income tax | Based on taxable income. | End it for Montana residents. Keep collecting on [taxable Montana income of nonresidents](https://montana2028.com/paying-down-debt.html#nonresidents). Separate rules for [companies](https://montana2028.com/flux-tax.html#businesses). |
+| When you pay | Owning a home or earning taxable income can trigger a tax bill. | Pay once on the first retail sale of new, nonessential goods and services. Used goods and essentials are exempt. |
+| Resident fees | Pay for a fishing license or vehicle registration. | Cover qualifying fees from Flux Tax when funding allows. [Keep charging visitors.](https://montana2028.com/paying-down-debt.html#visitor-fees) |
+| Federal income tax | Congress sets the tax. | Have Montana’s U.S. senators pursue a [credit or exemption](https://montana2028.com/flux-tax.html#federal) as federal funding ends. |
+
+## What puts the “flux” in Flux Tax?
+
+Suppose Montana collects more than it needs. Why keep charging the same rate?
+
+**The rate would move automatically, in both directions.** At each scheduled review, the Department of Revenue would compare actual receipts from all sources with the approved budget. The Legislature would set the rules in advance, including a minimum, a maximum and how far collections can miss the target before anything changes.
+
+- Over target — Once services and reserves are covered, a surplus beyond the limit lowers the next rate.
+- On target — Inside the margin, the rate holds steady.
+- Short of target — Use available reserves first. If a large enough gap remains, the next rate rises only as far as the ceiling allows.
+
+Publish the receipts, budget, formula and next rate on the [public ledger](https://montana2028.com/montana-transparency-act.html#ledger) at least **30 days before a change**. Anyone should be able to check the math before the store changes the price at the register.
+
+**Where the bill stands.** [Draft 07, section 8](https://montana2028.com/bills/07-flux-tax.html#section-8-local-aid-distribution) requires a public rate review at least every regular legislative session. It still leaves the next rate to the Legislature. The automatic rule above needs to be written into the bill. The review interval, thresholds and rate limits are open.
+
+## Where did 22.65% come from?
+
+First figure out what Montana still has to pay. Divide that by the purchases expected to generate tax. That gives the rate needed to balance this part of the budget.
+
+**$4.95 billion** left to cover ÷ **$21.85 billion** in taxable sales after adjustments ≈ **22.65%** estimated rate
+
+Replacing both taxes in full takes about $5.01 billion a year. The [resource proposal](https://montana2028.com/flux-tax.html#outside) and an [AI pilot](https://montana2028.com/flux-tax.html#oversight) bring that to $4.95 billion after setting aside $71.5 million for debt. The example starts with **$0 in extra cuts and $0 in new contracts**.
+
+At this level of sales, every **$218.5 million** Montana saves or earns each year for services takes about one percentage point off the rate. That’s $60 a year on $6,000 of taxable purchases.
+
+Same household. Same $6,000 of taxable purchases.
+
+| What changes statewide? | Rate | Flux Tax | You keep |
+| --- | --- | --- | --- |
+| Starting example | 22.65% | $1,359 | $5,041 |
+| Save $500 million a year | 20.36% | $1,222 | $5,178 |
+| Also earn $500 million and use all export earnings for services | 17.75% | $1,065 | $5,335 |
+| Instead, taxable sales drop 10% from the starting example | 25.17% | $1,510 | $4,890 |
+
+Rounded dollars against the original $6,400 bill. These are what-ifs. The 17.75% example directs the existing $71.5 million export share and the new $500 million net profit to services. Put that money toward [debt](https://montana2028.com/paying-down-debt.html#debt) instead and the rate stays at 20.36% with the same cuts.
+
+No rate has been set. Montana’s [4% limit](https://mca.legmt.gov/bills/mca/title_0000/article_0080/part_0010/section_0160/0000-0080-0010-0160.html) on a general statewide sales or use tax would require [voter approval of an amendment](https://montana2028.com/bills/23-flux-tax-constitutional-referral.html) to go higher. At 4% the example raises $874 million and leaves **$4.08 billion uncovered**.
+
+[Before repeal](https://montana2028.com/bills/07-flux-tax.html#section-9-commencement-condition-for-repeal-of-property-tax-and-income-tax), Montana would have to enact a rate, certify replacement funding and show each district and local government how much it will receive and when. Then the Legislature sets the repeal date.
+
+## Who else can pick up the bill?
+
+Take [one school district](https://montana2028.com/property-tax.html#replacement) that needs $1 million a year from property taxes. What happens when two other proposals go to work on the same bill?
+
+### Earn $40,000
+
+Rent the [school shop](https://montana2028.com/education.html#buildings) to a welder for night classes. Rentals and events bring in $55,000 a year and cost $15,000 to run.
+
+### Save $60,000
+
+Put the contracts on the [public ledger](https://montana2028.com/montana-transparency-act.html#ledger). Residents spot work the school no longer needs. Cancel $60,000 in annual bills.
+
+The school still needs $900,000. That’s $100,000 less for Flux Tax to raise every year.
+
+### What else could Montana stop paying for?
+
+- [Let local people bid.](https://montana2028.com/gig-economy.html#government) A $400 county repair costs $300 plus $60 to arrange and inspect. The county saves $40.
+- [Pay Bounty Hunters to find waste.](https://montana2028.com/bounty-hunters.html#local) Recover a duplicate payment once. Stop a recurring overcharge and the bill drops every year. Deduct investigation costs and rewards.
+- [Rework the cost of minor cases.](https://montana2028.com/public-shaming.html#justice-budget) Take out expenses that disappear and price the replacement. Restitution belongs to victims.
+- [Let people fund a program directly.](https://montana2028.com/voluntary-funding.html#dashboard) Cover an existing $20 million bill and the rate needed that year falls about 0.09 percentage points. Funding a new program leaves the old bills intact.
+
+### [Someone else pays.](https://montana2028.com/paying-down-debt.html) What can Montana sell?
+
+- [Training.](https://montana2028.com/training-academy.html#tuition) Sell another state 20 search-and-rescue seats at $2,000 each. After $32,000 in costs, Montana keeps $8,000. [Sell classes outside Montana](https://montana2028.com/education.html#interstate) while teachers stay here.
+- [Electricity](https://montana2028.com/power-and-computing.html#nuclear) or [AI and data center services](https://montana2028.com/power-and-computing.html#computing). Line up a buyer, cover construction and operating costs, and secure a public share of the earnings. The same power can only be sold once.
+- [Resource earnings.](https://montana2028.com/paying-down-debt.html#permanent-funds) Follow Alaska and Wyoming’s example. Collect a public share for the use of [Montana resources](https://montana2028.com/public-lands.html) and invest it for income that outlasts the well or mine.
+- [Advertising](https://montana2028.com/montana-channel.html#earnings) and [LifeCare research services](https://montana2028.com/lifecare.html#funding). Show what each project pays for itself before assigning anything left over to other bills.
+- [Hemp building products.](https://montana2028.com/paying-down-debt.html#hemp) The check from a Spokane builder belongs to the Montana businesses that filled the order. Their new taxable purchases can spread the cost over more sales.
+
+These are examples. For a lasting rate cut, show what Montana actually keeps every year after expenses.
+
+## If Washington stops sending the check, when does it stop taking the money?
+
+Montana 2028 proposes [rejecting all federal funding](https://montana2028.com/paying-down-debt.html#independence). Give Montana’s two U.S. senators the job of getting Congress to pass a [federal income tax credit or exemption](https://montana2028.com/bills/24-federal-income-tax-and-payroll-choice-resolution.html) for Montanans. Phase it in as the grants end, including programs Montana takes over and those it drops.
+
+That money stays in your pocket. It doesn’t pay the state’s bills. The [household comparison](https://montana2028.com/flux-tax.html#relief) starts with zero federal relief. Congress would have to act, and the amount is open.
 
 The long-term goal? Washington sends Montana an itemized bill. The Montana Legislature checks each line against the Constitution. Montana pays its share of the work that passes that test. That payment would replace your federal income tax. Want to chip in for a train in California? Go right ahead.
 
@@ -1224,48 +1336,23 @@ The long-term goal? Washington sends Montana an itemized bill. The Montana Legis
 
 Find “Taxes Paid” on your Social Security statement. [Here’s a sample.](https://www.ssa.gov/myaccount/assets/materials/statement-redesign-online.pdf#page=2) Look at your share. Now look at what your employers paid. Whose work earned that paycheck?
 
-**Montana 2028 would give you a choice.** Keep Social Security, including the checks you already receive. Or take a federal buyout of the Social Security and Medicare payroll taxes you and your employers paid on your earnings, **plus interest**.
+The proposal would let you keep your coverage and benefits, including checks you already receive. Or choose a federal buyout of both shares of Social Security and Medicare payroll taxes on your earnings, **plus interest**, in exchange for giving up future benefits and coverage.
 
-Before anyone signs, show them the interest rate, how past benefits affect the offer, what happens to Medicare coverage and how Washington would fund the buyout.
+Before anyone signs, show the interest rate, the effect of past benefits, what coverage they’d lose and how Washington would fund the buyout. Current [federal income](https://www.archives.gov/milestone-documents/16th-amendment) and [payroll taxes](https://www.irs.gov/taxtopics/tc751) remain due. Neither calculator counts a buyout.
 
-These proposals require changes to [federal income tax](https://www.archives.gov/milestone-documents/16th-amendment) and [payroll tax](https://www.irs.gov/taxtopics/tc751) laws. Current taxes remain due. Neither calculator counts a federal tax cut or a buyout.
+## Does a business pay?
 
-## Why would the rate come down?
+A store buys ten TVs for resale. There’s no Flux Tax on that inventory or on transfers between its stores. Sell a new TV to a Montana customer and the tax applies once. Put one in the store’s break room and the business pays it.
 
-**Replacing property taxes and Montana’s individual income tax at once would take a high starting rate.** What happens next depends in part on the ideas Montanans bring forward. A power plant could sell electricity across state lines. A county could share expensive equipment with its neighbors. Someone who does the work every day may know a better way to get it done.
+What about lumber that becomes part of a finished product? [The treatment of materials is still open.](https://montana2028.com/bills/07-flux-tax.html#section-3-imposition-and-rate) Taxing inputs here could raise the price of Montana products sold elsewhere.
 
-What if Montanans chose which programs to fund directly? Try the [Voluntary Funding dashboard](https://montana2028.com/voluntary-funding.html#dashboard). Cover an existing expense and Flux Tax has less to pay for. Fund a brand-new program and the old bills still have to be paid.
+The goal is **zero state corporate income tax for qualifying Montana-owned companies**. An outside company could earn the same treatment by investing here. What should it take to qualify? What if an Idaho family reopens a sawmill in Sanders County?
 
-Each budget review would show what those ideas earned or saved after costs. As the amount left for Flux Tax to cover shrinks, the rate would come down, assuming taxable purchases hold steady. Money used to pay down debt would count toward debt only. The public could check the math behind each change.
+That means changing [corporate tax rules](https://revenue.mt.gov/taxes/corporate-income-tax) and addressing [constitutional limits on treating outside companies differently](https://archive.legmt.gov/content/Committees/Interim/2017-2018/Revenue-and-Transportation/Taxes-Changing-Economy/Meetings/Jan-2018/2018-01-16-memo-to-joint-subcomm-on-federal-const-provisions.pdf#page=3). Montanans can change state law and [amend the Montana Constitution](https://mca.legmt.gov/bills/mca/title_0000/article_0140/part_0010/section_0090/0000-0140-0010-0090.html). Changing the [U.S. Constitution](https://www.archives.gov/federal-register/constitution) takes ratification by 38 states.
 
-At the spending level in this example, every **$219 million a year** in new income or savings available for tax relief cuts roughly **one percentage point** off the required rate. If more people buy used, taxable sales fall and the same budget takes a higher rate.
+Montanans still have the power to change it. If they don’t wait too long.
 
-## How high would it start?
-
-For fiscal 2027, replacing the [individual income tax](https://static.legmt.gov/Divisions/LFD/Revenue/Volume-2/2029-Biennium/Vol2-Revenue-Estimate-as-Adopted-29Bi.pdf#page=11) and [property taxes statewide](https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=240) takes about **$5.01 billion a year**. That includes money schools and local governments rely on.
-
-After the proposed resource charges and the estimated AI savings below, the consumption tax would have to raise **$4.88 billion**. Put the $71.5 million tied to oil and coal exports toward debt instead, and the tax has to raise **$4.95 billion**. The calculator starts with that choice.
-
-**22.65% is one estimate for replacing those two taxes.** It assumes people keep buying the same amount. If taxable spending drops 10% without any extra savings, the estimate rises to **25.17%**.
-
-**What if Montanans find another $500 million a year in savings?** At the original spending level, the estimate falls to **20.36%**. That’s a scenario you can test. The starting calculation assumes $0 in additional annual savings.
-
-One place to look is the [cost of handling minor offenses](https://montana2028.com/public-shaming.html#justice-budget). Cut the justice budget by the expenses that disappear. Deduct replacement costs before counting the annual savings. Keep ad sales and money owed to victims separate.
-
-The full replacement example assumes Montana gives up all individual income and property tax revenue, including what nonresidents pay. The [nonresident proposal](https://montana2028.com/paying-down-debt.html#nonresidents) would reduce the amount to replace. The rules, legal changes and dollars are still open. Two more figures affect the rate.
-
-- **Corporate income tax.** Montana [projects $319.7 million](https://static.legmt.gov/Divisions/LFD/Revenue/Volume-2/2029-Biennium/Vol2-Revenue-Estimate-as-Adopted-29Bi.pdf#page=11) for fiscal 2027. If every dollar had to be replaced, the estimate would rise to 24.12% at the original spending level. The actual share depends on which companies qualify.
-- **Business purchases.** Count eligible purchases for a company’s own use once. Any sales beyond the household and visitor estimate spread the cost over more purchases, bringing the rate down.
-
-The calculator lets you test both. Montana 2028 has yet to set a starting rate. [What if you disagree with the numbers?](https://montana2028.com/index.html#questions)
-
-Once public services and reserves are funded, a surplus could support a dividend for Montanans. The break-even estimates above leave no money for a dividend.
-
-Montana's [constitution](https://mca.legmt.gov/bills/mca/title_0000/article_0080/part_0010/section_0160/0000-0080-0010-0160.html) limits a general statewide sales or use tax to 4%. If that limit applies to Flux Tax, a higher rate would require [voters to approve a constitutional amendment](https://archive.legmt.gov/content/Committees/Interim/2025-2026/RIC/Meetings/November_12_13_2025/Constitutional-Limit-on-Sales-Tax-FINAL.pdf#page=2). At 4%, the original purchases would bring in around $874 million, leaving **$4.08 billion unfunded**.
-
-For comparison, the [levy on class 4.1 primary residences](https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=235) alone is about $594 million. A 2.72% rate could cover that amount on the original sales estimate. This narrower option keeps income tax and other property taxes, including separately classified agricultural homes and rentals. It assumes a way to send replacement funds back to each affected community.
-
-## How much comes from outside Montana?
+## How much is already in the estimate?
 
 Visitors spent an estimated [$5.64 billion in Montana in 2025](https://scholarworks.umt.edu/itrr_pubs/503/). If 65% of their purchases qualify, a 4% tax could bring in about $137 million after collection losses. That money is already in the consumption tax total.
 
@@ -1273,7 +1360,7 @@ The [resource proposal](https://montana2028.com/public-lands.html) could raise a
 
 Together, about **$209 million** in this 4% example is tied to visitors and exports. In 2025, [22% of residential property tax payments](https://www.bber.umt.edu/pubs/seminars/2026/SalesTaxJeffMichael2026.pdf#page=10) came from bills mailed to out-of-state addresses. A mailing address alone can’t tell you who lives there or whether a Montana family rents the house year-round. Count existing taxes once and check what [vacationers would pay on the whole booking](https://montana2028.com/paying-down-debt.html#nonresidents).
 
-[Selling electricity, computing time or flight testing](https://montana2028.com/power-and-computing.html) could earn more. Count Montana's share only when a buyer agrees to a price that covers costs. The starting estimate assumes no new profit from those projects.
+[Selling power, computing time or flight testing](https://montana2028.com/power-and-computing.html) could earn more. The starting estimate assumes no new profit from those deals.
 
 ## Could AI catch a bad payment before it goes out?
 
@@ -1289,15 +1376,29 @@ What if a Montana business found the same fraud in six states? [Bounty Hunters c
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
 
-## What would bring the rate down?
+## Build a statewide estimate
 
-**This is a starting point.** The example replaces both taxes in full and assumes no retained nonresident revenue. It leaves out the net cost of [rejecting federal funding](https://montana2028.com/paying-down-debt.html#independence) and the costs of the Montana Works and Transparency proposals. Change the assumptions and see what happens to the rate.
+How much would Montana have to collect? Compare the rate needed with the rate you want to test, then take the estimate back to your household bill.
 
-“Other annual savings” starts at $0. Try a savings idea of your own. The [AI pilot estimate](https://montana2028.com/flux-tax.html#oversight) is separate. To leave it out, open “Public earnings, debt and AI savings” and choose “No pilot or savings.”
+The full example replaces all individual income and property tax revenue, even [taxes Montana might keep collecting from nonresidents](https://montana2028.com/paying-down-debt.html#nonresidents). It excludes the net cost of [replacing federal funding](https://montana2028.com/paying-down-debt.html#independence), resident fees, LifeCare, Montana Works and the Transparency Act. Those costs could raise the rate.
+
+The starting estimate includes [resource charges](https://montana2028.com/flux-tax.html#outside) and the [AI pilot](https://montana2028.com/flux-tax.html#oversight). Turn either off under “Public earnings, debt and AI savings.”
 
 At 4%, the two-tax estimate collects $874 million toward a $4.95 billion need before corporate relief or extra business purchases. The workbook below also works without browser scripts.
 
 ### Where do these figures come from?
+
+For fiscal 2027, replacing the [individual income tax](https://static.legmt.gov/Divisions/LFD/Revenue/Volume-2/2029-Biennium/Vol2-Revenue-Estimate-as-Adopted-29Bi.pdf#page=11) and [property taxes statewide](https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=240) takes about **$5.01 billion a year**. That includes money schools and local governments rely on.
+
+After the proposed resource charges and estimated AI savings, the consumption tax would have to raise **$4.88 billion**. Put the $71.5 million tied to oil and coal exports toward debt instead, and the tax has to raise **$4.95 billion**. The calculator starts with that choice.
+
+**Corporate income tax.** Montana [projects $319.7 million](https://static.legmt.gov/Divisions/LFD/Revenue/Volume-2/2029-Biennium/Vol2-Revenue-Estimate-as-Adopted-29Bi.pdf#page=11) for fiscal 2027. If every dollar had to be replaced, the estimate would rise to 24.12% at the original spending level. The actual share depends on which companies qualify.
+
+**Business purchases.** Count eligible purchases for a company’s own use once. Any sales beyond the household and visitor estimate spread the cost over more purchases, bringing the rate down.
+
+For comparison, the [levy on class 4.1 primary residences](https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=235) alone is about $594 million. A 2.72% rate could cover that amount on the original sales estimate. This narrower option keeps income tax and other property taxes, including separately classified agricultural homes and rentals. It assumes a way to send replacement funds back to each affected community.
+
+Once services and reserves are funded, a surplus could support a dividend for Montanans. The break-even estimates leave no money for a dividend. A dollar paid out as a dividend can’t also pay down debt or lower the rate.
 
 The fiscal 2027 target uses projected income tax and statewide property levies. Starting with [2025 household spending](https://fred.stlouisfed.org/release/tables?eid=216760&rid=391) and visitor spending, the model estimates which purchases qualify. It allows 5% for uncollected tax and 1.5% for retailers, leaving an effective sales base of $21.85 billion. A [broader state estimate](https://archive.legmt.gov/content/Committees/Interim/2025-2026/RIC/Meetings/November_12_13_2025/DOR-Sales-Tax-Memo.pdf#page=2) covers different purchases.
 

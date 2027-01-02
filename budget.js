@@ -69,6 +69,7 @@
     write('sales-total', money(collected));
     write('visitor-tax', money(inputs.visitors * spendingShare * rate / inputs.limit));
     write('needed-rate', percent(required));
+    write('case-rate', 'These settings would require about ' + percent(required) + '.');
     const excluded = [];
     if (!corporateCost) excluded.push('corporate tax relief');
     if (!businessSales) excluded.push('extra business sales');
@@ -77,8 +78,11 @@
       : omitted ? 'This estimate leaves out ' + omitted + '.'
         : 'Includes your corporate tax and business purchase estimates.');
     get('household-link').hidden = !full;
+    get('apply-case').hidden = !full;
+    get('apply-rate').value = (required * 100).toFixed(2);
+    write('apply-rate', 'Use ' + percent(required) + ' on my bill above');
     get('household-rate').href = 'index.html?rate=' + (required * 100).toFixed(2) + '#numbers';
-    write('household-rate', 'Try the ' + percent(required) + ' estimate on your household bill');
+    write('household-rate', 'Open the homepage example at ' + percent(required));
     write('purchase-example', 'At ' + percent(rate) + ', a new $100 table carries $' +
       (100 * rate).toFixed(2) + ' in Flux Tax. Buy it used and you pay $0 in Flux Tax.');
     write('balance-caption', difference > 0 ? 'Annual funding gap' : 'Annual surplus');
@@ -92,6 +96,31 @@
         ? 'The rate you selected exceeds the 4% general statewide limit. This budget could be covered at a lower rate.'
         : 'This estimate fits under the 4% benchmark if the assumed purchases and collection rates hold.');
   }
+  // Each example starts with the workbook's full replacement assumptions, even
+  // on a visit that began with the property-only comparison.
+  controls.querySelectorAll('[data-case]').forEach(button => {
+    button.addEventListener('click', () => {
+      controls.reset();
+      controls.elements.plan.value = 'full';
+      const example = button.dataset.case;
+      if (['cuts', 'services', 'debt'].includes(example)) get('savings').value = 500;
+      if (example === 'services' || example === 'debt') get('business').value = 500000000;
+      if (example === 'services') get('debt').value = 0;
+      if (example === 'drop') get('purchases').value = 10;
+      get('business').closest('details').open = example === 'services' || example === 'debt';
+      rateInput.value = inputs.limit * 100;
+      refresh();
+    });
+  });
+  function applyEstimate() {
+    if (selectedPlan() !== 'full') return;
+    get('rate').value = get('apply-rate').value;
+    get('rate').dispatchEvent(new Event('input', {bubbles:true}));
+    location.hash = 'numbers';
+    get('numbers').focus({preventScroll:true});
+  }
+  get('apply-rate').addEventListener('click', applyEstimate);
+  get('apply-case').addEventListener('click', applyEstimate);
   get('try-required').addEventListener('click', event => {
     rateInput.value = event.currentTarget.value;
     refresh();
