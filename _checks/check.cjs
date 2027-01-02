@@ -217,6 +217,55 @@ async function navigation(page) {
   }
 }
 
+async function connections(page) {
+  await page.goto(home);
+  const opening = page.locator('.opening');
+  assert.equal(await opening.locator('h1').innerText(), 'Who runs Montana?');
+  const copy = (await opening.innerText()).replace(/\s+/g, ' ');
+  assert(copy.includes('Who runs your life?'));
+  assert(copy.includes('The freedom to build the life you want in Montana and the ability to afford it.'));
+  const chart = page.locator('#connections');
+  const selected = chart.locator('button[data-route][aria-pressed="true"]');
+  const panel = chart.locator('.connection-story[data-route]:visible');
+  assert.equal(await selected.getAttribute('data-route'), 'tax');
+  for (const route of ['tax', 'rent', 'work', 'learn', 'say']) {
+    await chart.locator('button[data-route="' + route + '"]').click();
+    assert.equal(await selected.getAttribute('data-route'), route);
+    assert.equal(await panel.getAttribute('data-route'), route);
+    assert(await panel.locator('a[href]:visible').count() >= 2, route + ' needs proposal links');
+    const art = await panel.locator('svg use').evaluateAll(nodes => nodes.map(el => el.getBBox().width));
+    assert(art.length === 2 && art.every(w => w > 75), route + ' diagrams failed to load');
+    const toggle = panel.locator('input[type="checkbox"][role="switch"]');
+    for (const on of [true, false]) {
+      if (!on) await toggle.press('Space');
+      assert.equal(await toggle.isChecked(), on, route + ' switch');
+      assert.equal(await panel.locator('.when-yes').isVisible(), on, route + ' outcome');
+      assert.equal(await panel.locator('.when-no').isVisible(), !on, route + ' alternate outcome');
+      assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), route + ' overflows');
+    }
+    await toggle.press('Space');
+  }
+  await chart.locator('button[data-route="tax"]').click();
+  assert.equal(await panel.getAttribute('data-route'), 'tax');
+  assert(await panel.locator('.when-yes').isVisible());
+
+  // A link to a Blab on a hidden outcome should open both the story and that outcome.
+  const app = '**/firebase-app-compat.js';
+  const example = {
+    docKey:'montana2028_home', sectionId:'policy', name:'Test', text:'Offline discussion',
+    anchor:{exact:'Your rent could stay exactly the same', prefix:'', suffix:''}
+  };
+  const seed = route => route.fulfill({contentType:'text/javascript',
+    body:stub + "\nfirebase.firestore().collection('blabs').doc('preview-rent').set(" + JSON.stringify(example) + ");"});
+  await page.route(app, seed);
+  try {
+    await page.goto(home + 'index.html#blab=preview-rent');
+    await page.locator('.m28-panel.open .m28-body').filter({hasText:example.text}).waitFor();
+    assert.equal(await selected.getAttribute('data-route'), 'rent');
+    assert(await panel.locator('.when-no mark.m28-hl').isVisible());
+  } finally { await page.unroute(app, seed); }
+}
+
 async function actNavigation(page) {
   await page.goto(home + '#issues');
   for (const slug of acts) {
@@ -606,6 +655,7 @@ async function run() {
           await test('Legacy bookmarks', () => bookmarks(page));
         }
         await test('Navigation ' + width, () => navigation(page));
+        await test('Proposal connections ' + width, () => connections(page));
         await test('Bill navigation ' + width, () => actNavigation(page));
         await test('Copy legislator message ' + width, () => assignment(page));
         await test('Summary ' + width, () => summary(page));
@@ -625,7 +675,7 @@ async function run() {
         }
       }
       log(errors.length === before ? 'PASS' : 'FAIL', width + 'px' +
-        (blabsOnly ? '' : ', ' + pages.length + ' pages, ' + drafts.length + ' drafts, anchor navigation, both tax calculators, rent slider, ad revenue and voluntary funding') +
+        (blabsOnly ? '' : ', ' + pages.length + ' pages, ' + drafts.length + ' drafts, anchor navigation, proposal connections, both tax calculators, rent slider, ad revenue and voluntary funding') +
         ([1280,390].includes(width) ? ', repeated Blabs, mouse drag with snapshots and general comments' : ''));
       if (!json && errors.length > before) console.error(errors.slice(before).join('\n'));
     }

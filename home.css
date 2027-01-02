@@ -6,9 +6,7 @@
 .deadline strong { font-weight: 800; white-space: nowrap; }
 .story h1 { font-size: clamp(4rem, 7.5vw, 5.75rem); line-height: .98; letter-spacing: -.04em; max-width: 11ch; }
 .answer { font: 600 clamp(1.4rem, 2.5vw, 1.9rem)/1.24 var(--display); margin-top: .75rem; color: var(--pine); text-wrap: balance; }
-.opening .answer + p { margin-top: 1.5rem; max-width: 30rem; }
 .prompt, #starting-point { font-size: 1.125rem; }
-#starting-point strong { display: block; }
 .opening .actions { margin-top: 1.5rem; flex-wrap: wrap; }
 .notice { padding: clamp(1.25rem, 2.55vw, 2rem); color: var(--pine); border-color: var(--pine); box-shadow: 6px 6px var(--pine); background: #fcf9f2; margin-right: 6px; }
 .notice-head { display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid; padding-bottom: 1rem; }
@@ -63,7 +61,6 @@
   .opening .page-width, .authority .page-width, .two-part { grid-template-columns: minmax(0,1fr); gap: 2rem; }
   .story h1 { font-size: clamp(3.35rem,14vw,4.25rem); }
   .opening .actions { margin-top: 1.25rem; }
-  .opening .answer + p { margin-top: 1.2rem; }
   .opening .bt-guide { margin-top: 1rem; }
   .story .connected { gap: 0; }
   #rest .connected article { padding: 1.2rem 0; }
@@ -96,4 +93,119 @@
 @media (max-width: 45rem) {
   #issues .directory { grid-template-columns: 1fr; gap: 1.1rem; }
   .further-reading { grid-template-columns: 1fr; gap: .5rem; }
+}
+
+.opening .answer strong { color: var(--rust); font-weight: 650; }
+.opening .purpose { max-width: 36rem; font-size: 1.15rem; line-height: 1.48; margin-top: 1.2rem; }
+.purpose strong { color: var(--pine); font-weight: 700; }
+.purpose a { text-decoration-color: #839589; }
+.purpose a:hover { text-decoration-color: currentColor; }
+.citizen-questions blockquote + p { margin-top: 1.25rem; }
+.notice h2 a { text-decoration: none; color: inherit; }
+.notice h2 a:hover { text-decoration: underline; }
+@media (min-width: 48rem) {
+  .opening .notice { grid-column: 2; grid-row: 1; }
+  .opening .page-width { row-gap: 2.6rem; }
+}
+
+/* Both proposals lead to a condition readers can change. Each example is
+   complete in the HTML so it also works in the plan download and without JS. */
+#connections {
+  --first: #275a84; --second: #954918;
+  grid-column: 1 / -1; width: 100%; min-width: 0;
+  padding-top: clamp(1.75rem, 3vw, 2.5rem); text-align: center; border-top: 1px solid #b9ae9b;
+}
+#connections h2 {
+  margin: .4rem auto 1.2rem; max-width: none; font-size: clamp(1.9rem, 3.45vw, 2.7rem);
+  line-height: 1.15; letter-spacing: -.02em;
+}
+.priorities:not([hidden]) { display: flex; flex-wrap: wrap; justify-content: center; gap: .55rem; }
+.priorities button {
+  padding: .5rem 1.05rem; min-height: 44px; border: 1px solid #aaa18f; border-radius: 2rem;
+  background: transparent; color: var(--pine); font-weight: 600; line-height: 1.2;
+}
+.priorities button:hover { background: #e2e5d9; border-color: var(--pine); }
+.priorities button[aria-pressed="true"] { background: var(--pine); border-color: var(--pine); color: white; }
+.connection-story { max-width: 55rem; margin: 1.45rem auto 0; padding-top: 1.35rem; border-top: 1px solid var(--line); }
+.connection-story h3 { font-size: clamp(1.3rem, 2.45vw, 1.7rem); text-wrap: balance; line-height: 1.22; }
+.connection-paths { display: grid; grid-template-columns: 1fr 1fr; margin-block: .9rem .7rem; }
+.connection-path {
+  --branch: var(--first);
+  display: grid; justify-items: center; grid-template-rows: auto auto 1fr auto auto;
+  padding-inline: .8rem; min-width: 0;
+}
+.connection-path + .connection-path { --branch: var(--second); }
+.connection-path svg {
+  --ink: #504c45; --rule: #c8c0b3; --side: #e5e0d6; --deep: var(--branch);
+  --paint: color-mix(in srgb, var(--branch) 16%, var(--paper));
+  --dark: color-mix(in srgb, var(--branch) 44%, var(--paper));
+  color: var(--ink); stroke: currentColor; fill: var(--paper); stroke-width: 1.2;
+  stroke-linecap: round; stroke-linejoin: round; display: block; width: min(100%, 12.25rem);
+}
+.connection-path h4 { margin-block: .5rem .35rem; color: var(--branch); font-size: 1.17rem; line-height: 1.2; }
+.connection-path a { color: inherit; }
+.connection-path p { max-width: 35ch; font-size: 1.1rem; line-height: 1.35; text-wrap: pretty; }
+.connection-path .effect { margin-top: .6rem; line-height: 1.2; text-wrap: balance; }
+.connection-path::after {
+  content: ""; justify-self: end; width: calc(50% + .8rem); height: 1.25rem; margin: .65rem -.8rem 0 0;
+  border: 2px solid var(--branch); border-width: 0 0 2px 2px; border-bottom-left-radius: 1.25rem;
+}
+.connection-path + .connection-path::after { justify-self: start; margin-inline: -.8rem 0; transform: scaleX(-1); }
+.connection-paths::after, .consequences::before {
+  content: ""; display: block; width: 14px; height: 21px; margin: 0 auto;
+  background: var(--muted); clip-path: polygon(44% 0, 56% 0, 56% 82%, 90% 58%, 100% 65%, 50% 100%, 0 65%, 10% 58%, 44% 82%);
+}
+.connection-paths::after { grid-column: 1/-1; }
+.example-context, .example-context a { color: var(--muted); }
+.assumption {
+  display: flex; align-items: center; gap: .7rem; width: fit-content; max-width: 100%; min-height: 46px;
+  padding-block: .4rem; margin: 0 auto; font-size: 1.14rem; font-weight: 600; line-height: 1.3; text-align: left; cursor: pointer;
+}
+.assumption input {
+  appearance: none; cursor: pointer; width: 2.7rem; height: 1.55rem; padding: .2rem; flex: none;
+  border: none; background: #716859; border-radius: 2rem;
+}
+.assumption input::before {
+  content: ""; width: 1.15rem; height: 1.15rem; background: white; display: block; border-radius: 50%;
+}
+.assumption input:checked { background: var(--pine); }
+.assumption input:checked::before { transform: translateX(100%); }
+.consequences::before { margin: .2rem auto .8rem; }
+.consequences > div { padding: 1.15rem 1.25rem; max-width: 47rem; margin: 0 auto; text-wrap: balance; }
+.consequences h4 { font: 600 clamp(1.28rem,2.45vw,1.65rem)/1.22 var(--display); }
+.consequences p { margin-top: .45rem; line-height: 1.35; font-size: 1.08rem; }
+.when-yes { background: #e0e7de; color: var(--pine); }
+.when-no { background: #f1dfcc; color: #672d12; }
+.connection-story:has(input:checked) .when-no,
+.connection-story:has(input:not(:checked)) .when-yes { display: none; }
+@media (forced-colors: active) {
+  .assumption input { appearance: auto; }
+  .assumption input::before { display: none; }
+  .priorities button[aria-pressed="true"] { border: 3px double Highlight; }
+}
+@media (max-width: 36rem) {
+  .priorities:not([hidden]) { gap: .45rem; }
+  .priorities button { padding-inline: .82rem; }
+  .connection-story { padding-top: 1rem; margin-top: 1rem; }
+  .connection-paths { grid-template-columns: minmax(0,1fr); }
+  .connection-path {
+    grid-template-columns: 29% 1fr; grid-template-rows: auto auto auto;
+    justify-items: start; column-gap: .55rem; padding: .55rem 0 .55rem 1.05rem; text-align: left; position: relative;
+  }
+  .connection-path svg { grid-column: 1; grid-row: 1/4; align-self: center; }
+  .connection-path h4 { margin-top: 0; font-size: 1.07rem; }
+  .connection-path p { font-size: 1rem; }
+  .connection-path .effect { margin-top: .4rem; }
+  .connection-path::after, .connection-path + .connection-path::after {
+    position: absolute; inset: 50% auto auto 0; height: 50%; width: .9rem; margin: 0;
+    border-width: 2px 0 0 2px; border-radius: .45rem 0 0; transform: none;
+  }
+  .connection-path + .connection-path::after { left: .4rem; width: .5rem; height: calc(50% + .7rem); }
+  .connection-path + .connection-path::before {
+    content: ""; position: absolute; left: 0; top: 0; bottom: -.7rem; width: 50%;
+    border: solid var(--first); border-width: 0 0 2px 2px; border-bottom-left-radius: .65rem;
+  }
+  .connection-paths::after { margin-top: .7rem; }
+  .example-context { line-height: 1.3; }
+  .assumption { font-size: 1.04rem; margin-top: .4rem; }
 }

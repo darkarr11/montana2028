@@ -587,6 +587,7 @@
       if (hl) {
         var details = hl.closest('details');
         if (details) details.open = true;
+        hl.dispatchEvent(new CustomEvent('blab:reveal', { bubbles: true }));
         hl.scrollIntoView({ block: 'center' });
       }
       setTimeout(function () { flash(panelBody); }, 300);

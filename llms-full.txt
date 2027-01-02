@@ -6,17 +6,147 @@ This isn’t a plan for 2028. **It’s a deadline.**
 
 ## Who runs Montana?
 
-We do. We run it the way we want.
+We do. Who runs your life? **You do.**
 
-If you could set up Montana’s government any way you wanted, what would you do?
+That’s what taking Montana back means. Start by eliminating [property and state income taxes](https://montana2028.com/#bill) for Montanans. Cut unnecessary government spending. [Expose fraud and recover stolen money.](https://montana2028.com/bounty-hunters.html) Put Montana’s natural resources to work. Create new industries and [sell Montana products and services to the rest of the world](https://montana2028.com/paying-down-debt.html). Every dollar Montana saves or earns toward public services is one less dollar Montanans have to contribute through [Flux Tax](https://montana2028.com/flux-tax.html). The goal is simple. **The freedom to build the life you want in Montana and the ability to afford it.**
 
-**Would you repeal all property taxes?** What else?
+How the proposals connect
 
-Every election, somebody tells you what they’ll do if you give them the job. **Your turn. Write the job description.**
+## What would make your life better?
+
+### Lower taxes — Could a welding class help end property tax?
+
+#### [Education](https://montana2028.com/education.html#buildings) + [Gig Economy](https://montana2028.com/gig-economy.html)
+
+A welder rents the school shop at night. Rentals and events earn $55,000 and cost $15,000 to run.
+
+**$40,000 earned each year**
+
+#### [Transparency Act](https://montana2028.com/montana-transparency-act.html#ledger)
+
+Residents review the district’s contracts online. The school cancels work it no longer needs.
+
+**$60,000 saved each year**
+
+Example · [A district replacing $1 million a year in property taxes](https://montana2028.com/property-tax.html#replacement)
+
+Test this assumption — Flux Tax reliably covers the remaining $900,000 a year.
+
+#### If true — The property tax bill ends. The school stays open.
+
+In this example, the district covers its costs. Your own savings depend on [what you pay in Flux Tax](https://montana2028.com/#numbers).
+
+#### If false — The school still needs $900,000 a year
+
+The classes and cuts cover a tenth of the bill. Before repeal, the district needs a reliable source for the rest.
+
+### Lower rent — Could a house built across town lower your rent?
+
+#### [Housing](https://montana2028.com/housing.html#new-construction) + [Flux Tax](https://montana2028.com/flux-tax.html)
+
+A five-year Flux Tax break helps a qualifying family build a home. Their old apartment opens up.
+
+**Another place to rent**
+
+#### [Property Tax](https://montana2028.com/property-tax.html#repeal)
+
+Your landlord qualifies for property tax relief by renting the home long term.
+
+**Room to lower the price**
+
+Example · Your lease is up
+
+Test this assumption — A comparable place nearby costs $100 less a month.
+
+#### If true — The freedom to walk away
+
+“I can rent the place down the street for $100 less. [Can you match it?](https://montana2028.com/housing.html#competition)”
+
+#### If false — Your rent could stay exactly the same
+
+Your landlord has room to cut the rent. Without an affordable alternative, you have less bargaining power.
+
+### Work close to home — Could a teacher in Plains earn a living teaching kids in Phoenix?
+
+#### [Gig Economy](https://montana2028.com/gig-economy.html)
+
+A teacher in Plains offers a writing class independently and sets the hours and price.
+
+**Control over the work**
+
+#### [Education](https://montana2028.com/education.html#interstate) + [Outside earnings](https://montana2028.com/paying-down-debt.html#computing)
+
+Families in Phoenix can enroll online and pay tuition directly to the Montana teacher.
+
+**Customers beyond Montana**
+
+What would it take?
+
+Test this assumption — Enough families enroll to cover expenses and a living wage.
+
+#### If true — The freedom to stay in Plains
+
+The class crosses state lines. The paycheck comes home to Montana.
+
+#### If false — A bigger market still needs paying customers
+
+A few enrollments might add income without replacing a full-time job.
+
+### School choice — Could your child switch math teachers without switching towns?
+
+#### [Education accounts](https://montana2028.com/education.html#funding)
+
+Families direct their child’s education allowance to the classes they choose.
+
+**Money follows the student**
+
+#### [Independent teaching](https://montana2028.com/gig-economy.html)
+
+A teacher in Bozeman offers an online math class to students in rural Montana.
+
+**A class beyond your district**
+
+What would it take?
+
+Test this assumption — The class has room, fits the budget and works online at home.
+
+#### If true — The freedom to change one class
+
+Your child could take math in Bozeman and keep the shop teacher they love at home.
+
+#### If false — A listing alone gives you little choice
+
+A family still needs a teacher it can reach and afford.
+
+### A say in spending — If Helena passes a spending bill, do you still get a say?
+
+#### [Platform Voting](https://montana2028.com/platform-voting.html)
+
+Vote on a two-year plan first. Then elect the people who will carry it out.
+
+**Voters choose the work**
+
+#### [Voluntary Funding](https://montana2028.com/voluntary-funding.html#dashboard)
+
+For a new spending bill, Montanans have one year to cover setup and year one. Each person’s contribution is capped.
+
+**You choose whether to pay**
+
+Example · A new evening shop program
+
+Test this assumption — Montanans contribute the full $500,000 by the deadline.
+
+#### If true — The freedom to say yes or no
+
+The shop can open. You decide whether to help pay for it, even if you voted for the plan.
+
+#### If false — Even one dollar short, the bill dies
+
+The program loses funding. A shortfall could reflect what people can afford as much as what they want.
 
 Montana Legislature First assignment
 
-## End property taxes for Montanans.
+## [End property taxes for Montanans.](https://montana2028.com/property-tax.html)
 
 What counts as done by **2028**
 
@@ -29,6 +159,10 @@ The [last regular session](https://mca.legmt.gov/bills/mca/title_0000/article_00
 “All political power is vested in and derived from the people.”
 
 [Montana Constitution, Article II, Section 1](https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0010/0000-0020-0010-0010.html)
+
+If you could set up Montana’s government any way you wanted, what would you do?
+
+**Would you repeal all property taxes?** What else?
 
 **The people in Helena already work for us.** We don’t have to beg them. We don’t need Washington’s permission to introduce a bill in Montana.
 
@@ -280,9 +414,11 @@ Want to keep Social Security? Keep it. Want out? Give Montanans a [buyout option
 
 The ask
 
-## Give them the job description. Today.
+Every election, somebody tells you what they’ll do if you give them the job.
 
-[Find your state senator and representative.](https://www.legmt.gov/legislator/) Send both of them this.
+## Your turn. Write the job description.
+
+[Find your state senator and representative.](https://www.legmt.gov/legislator/) Send both of them this today.
 
 I want property tax repeal for Montanans on the books by 2028. Will you sponsor it or vote for it? What’s the bill number? How will my town pay for schools, roads and fire protection? What year will I get my last property tax bill?
 
@@ -356,7 +492,7 @@ Source: https://montana2028.com/summary.html
 
 This isn’t a plan for 2028. It’s a deadline.
 
-Who runs Montana? We do. We run it the way we want. If you could set up Montana’s government any way you wanted, would you repeal all property taxes?
+Who runs Montana? We do. Who runs your life? You do. [See how the proposals connect.](https://montana2028.com/index.html#connections)
 
 ## Start with the bill.
 

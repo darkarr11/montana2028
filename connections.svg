@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <g id="mt-pine">
+    <path d="M0 0v-12" fill="none"/>
+    <path d="M0-38l-8 17h4l-8 12h6l-9 9h30L6-9h6L4-21h4Z" fill="var(--paint)" transform="translate(0 -5)"/>
+    <path d="M0-38v32l7-2M0-16l-5-1" stroke="var(--dark)" fill="none"/>
+  </g>
+  <g id="mt-ridge" stroke="var(--rule)" fill="none">
+    <path d="M3 70L28 43l6 3 21-25 19 17 11-9 16 13 27-31 15 17 5-3 20 24 8-6 28 29M43 35l8-3 4 5 6-3 12 5M114 27l8-2 4 3 6-7 7 5M132 21l11 18 9-3 24 29"/>
+    <path d="M2 87q34-10 91 0t111 0M14 93h18m119 5h43"/>
+  </g>
+  <g id="mt-window">
+    <path d="M0 0l14-2v14L0 14Z" fill="var(--paint)"/>
+    <path d="M7-1v14M0 7l14-2" stroke="var(--ink)" stroke-width=".8"/>
+  </g>
+  <g id="mt-house">
+    <use href="#mt-ridge"/>
+    <use href="#mt-pine" transform="translate(27 90) scale(.82)"/>
+    <use href="#mt-pine" transform="translate(179 92) scale(1.25)"/>
+    <path d="M46 61L80 28l37 26v46L46 91Z" fill="var(--side)"/>
+    <path d="M117 54l44-8v43l-44 11Z"/>
+    <path d="M80 28l47-8 41 28-51 11Z" fill="var(--dark)"/>
+    <path d="M88 27l37 30m-25-32 37 29m-24-31 37 29m-26-31 37 29" stroke="var(--paint)" fill="none"/>
+    <path d="M39 62l40-37 43 32-4 5-38-30-37 34Z" fill="var(--paint)"/>
+    <path d="M57 67l15 2v25l-15-2Z" fill="var(--dark)"/>
+    <path d="M81 65l25 3v17l-25-3Z" fill="var(--paint)"/>
+    <path d="M93.5 67v16M81 73l25 3M69 82v1M54 92l-7 5 21 3 6-5M77 48l7 1v7l-7-1Z"/>
+    <use href="#mt-window" transform="translate(129 68)"/>
+    <path d="M34 100l15 2m76 2 23-5" stroke="var(--rule)"/>
+  </g>
+  <g id="mt-rental">
+    <use href="#mt-ridge"/>
+    <use href="#mt-pine" transform="translate(35 92) scale(1.14)"/>
+    <path d="M54 29l69-11 34 11v61l-32 10-71-10Z"/>
+    <path d="M54 29l71 9v62l-71-10Z" fill="var(--side)"/>
+    <path d="M51 26l72-12 37 12-35 10Z" fill="var(--paint)"/>
+    <path d="M51 26l74 10 35-10v6l-35 10-74-10Z" fill="var(--dark)"/>
+    <path d="M54 60l71 10 32-9M125 42v58" fill="none"/>
+    <g transform="matrix(-1 0 0 1 115 48)"><use href="#mt-window"/><use href="#mt-window" x="19" y="-2.6"/><use href="#mt-window" x="38" y="-5.2"/><use href="#mt-window" y="24"/><use href="#mt-window" x="38" y="19"/></g>
+    <path d="M82 71l14 2v23l-14-2Z" fill="var(--dark)"/>
+    <use href="#mt-window" transform="translate(134 46) skewY(-8)"/>
+    <use href="#mt-window" transform="translate(134 73) skewY(-8)"/>
+    <path d="M165 100V55h4v45ZM159 60h37v4h-37Z" fill="var(--side)"/>
+    <path d="M175 64v6m15-6v6M172 70h24v18h-24Z" fill="var(--paper)"/>
+    <path d="M178 80l6-5 6 5m-10-2v6h8v-6" fill="var(--paint)" stroke="var(--deep)"/>
+  </g>
+  <g id="mt-shop">
+    <use href="#mt-ridge"/>
+    <path d="M23 51l109-17 47 17v37l-110 13-46-14Z"/>
+    <path d="M23 51l46-21 45 19v46l-45 6-46-14Z" fill="var(--side)"/>
+    <path d="M23 51l44-24 69-11 47 18-69 14-45-17-43 23Z" fill="var(--paint)"/>
+    <path d="M69 27l45 21 69-14-47-18Z" fill="var(--dark)"/>
+    <path d="M114 48l65-14v54l-65 7Z"/>
+    <path d="M35 57l68 11v27l-34 6-34-11Z" fill="var(--paint)"/>
+    <path d="M35 62l68 11M35 67l68 11M35 72l68 11M64 46l9 2v8l-9-2Z" fill="none"/>
+    <path d="M125 54l43-8v14l-43 8ZM139 51v14m15-16v14" fill="var(--paint)"/>
+    <path d="M15 99l25-4m13 10 16-4" fill="none" stroke="var(--rule)"/>
+    <path d="M130 72h54l13 5h-55l-12-5v5l12 5h55v-5M143 82v18m49-18v13m-58-17v12" fill="var(--side)"/>
+    <path d="M146 76l15-1 7-5h13v4h-11l-6 4h-18Z" fill="var(--dark)"/>
+    <path d="M147 70l-3-6m8 6 4-8m-1 11 8-5m-21 5-7-3" stroke="var(--deep)" stroke-width="1.8"/>
+  </g>
+  <g id="mt-ledger">
+    <g transform="matrix(1 .20 -.57 .76 64 6)">
+      <path d="M0 5h125v96H0Z" fill="var(--side)"/>
+      <path d="M0 0h125v96H0Z"/>
+      <path d="M9 10h107v15H9Z" fill="var(--paint)"/>
+      <path d="M9 32h107v54H9ZM9 43h107M9 54h107M9 65h107M9 76h107M71 32v54M93 32v54" fill="none" stroke="var(--rule)"/>
+      <path d="M15 38h30m29 0h9m15 0h10M15 49h40m19 0h13m10 0h10M15 60h20m39 0h9m14 0h10M15 71h43M15 82h35" fill="none"/>
+      <path d="M15 17h35m43 0h17" stroke="var(--deep)" stroke-width="2"/>
+    </g>
+    <path d="M156 76l29 19-5 7-29-21Z" fill="var(--dark)"/>
+    <circle cx="137" cy="65" r="26" fill="var(--paint)" stroke="var(--deep)" stroke-width="2"/>
+    <circle cx="137" cy="65" r="21"/>
+    <path d="M125 65l8 7 14-16" fill="none" stroke="var(--deep)" stroke-width="3"/>
+  </g>
+  <g id="mt-computer">
+    <path d="M55 11l112 15v57L55 67Z" fill="var(--side)"/>
+    <path d="M61 17l100 14v45L61 62Z" fill="var(--paint)"/>
+    <path d="M55 67l112 16-29 20L23 86Z" fill="var(--paper)"/>
+    <path d="M23 86l115 17 29-20v4l-29 20L23 90Z" fill="var(--side)"/>
+    <path d="M57 72l95 13-12 8-96-13ZM52 76l95 13M75 86l23 4-7 5-23-4Z" stroke="var(--rule)" fill="var(--side)"/>
+    <path d="M111 31l42 6v30l-42-6Z"/>
+    <path d="M119 55l6-9 6 7 13-11" stroke="var(--deep)" stroke-width="1.8" fill="none"/>
+    <circle cx="85" cy="36" r="8"/>
+    <path d="M70 56c1-17 29-14 30 4Z" fill="var(--dark)"/>
+    <path d="M179 80l-3-21 17 3-3 21Z" fill="var(--paint)"/>
+    <path d="M193 65q13 1-1 10" fill="none"/>
+  </g>
+  <g id="mt-books">
+    <path d="M24 70l80-27 76 21-78 30Z" fill="var(--paint)"/>
+    <path d="M24 70l78 24 78-30v12l-78 30-78-24Z" fill="var(--side)"/>
+    <path d="M24 70l78 24v12L24 82Z" fill="var(--dark)"/>
+    <path d="M35 49l69-28 79 22-70 32Z"/>
+    <path d="M35 49l78 26 70-32v12l-70 32-78-26Z" fill="var(--side)"/>
+    <path d="M35 49l78 26v12L35 61Z" fill="var(--paint)"/>
+    <path d="M35 49l69-28 79 22-70 32Z" fill="var(--paint)"/>
+    <path d="M91 36l39 12-18 7-38-11Z"/>
+    <path d="M118 79l61-28M106 99l65-25" fill="none" stroke="var(--rule)"/>
+    <path d="M58 28l11-2 78-17 2 6-78 18-13-1-4-1Z" fill="var(--dark)"/>
+    <path d="M64 27l6 6m65-21 2 6" stroke="var(--ink)"/>
+  </g>
+  <g id="mt-vote">
+    <path d="M39 54l92-15 42 13v36l-91 17-43-14Z" fill="var(--side)"/>
+    <path d="M82 67l91-15v36l-91 17Z"/>
+    <path d="M36 51l96-16 44 14-94 17Z" fill="var(--paint)"/>
+    <path d="M36 51l46 15 94-17v7L82 73 36 58Z" fill="var(--dark)"/>
+    <path d="M75 56l58-11" stroke="var(--ink)" stroke-width="3"/>
+    <path d="M85 54L73 14l45-9 10 41Z"/>
+    <path d="M85 28l7 4 8-14M88 40l27-6m-12-11 10-2" fill="none" stroke="var(--deep)" stroke-width="2"/>
+    <path d="M116 83l8 6 15-16" fill="none" stroke="var(--deep)" stroke-width="3"/>
+  </g>
+  <g id="mt-bills">
+    <g transform="matrix(1 .26 -.59 .74 65 12)">
+      <path d="M0 13h121v60H0ZM0 8h121v60H0ZM0 4h121v60H0Z" fill="var(--side)"/>
+      <path d="M0 0h121v60H0Z" fill="var(--paint)"/>
+      <path d="M14 6h92q0 8 8 8v32q-8 0-8 8H14q0-8-8-8V14q8 0 8-8Z" fill="var(--paper)"/>
+      <circle cx="61" cy="30" r="17" fill="var(--paint)"/>
+      <path d="M67 21q-12-5-12 3t6 6q8 0 6 6t-12 3m6-22v26" fill="none" stroke="var(--deep)" stroke-width="2"/>
+      <path d="M18 27h14v6H18ZM89 27h14v6H89Z" fill="var(--paint)"/>
+    </g>
+    <path d="M128 73v19c0 15 52 15 52 0V73Z" fill="var(--dark)"/>
+    <path d="M128 79c0 15 52 15 52 0m-52 6c0 15 52 15 52 0" fill="none"/>
+    <ellipse cx="154" cy="73" rx="26" ry="11" fill="var(--paint)"/>
+    <ellipse cx="154" cy="73" rx="18" ry="7" fill="var(--paper)"/>
+  </g>
+</defs>
+</svg>

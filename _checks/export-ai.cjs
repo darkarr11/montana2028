@@ -27,6 +27,14 @@ function extract({html, url}) {
   // General comments and form fields stay outside the exported text.
   const discussion = doc.querySelector('section#how .tag + p');
   if (discussion) policy.append(discussion.cloneNode(true));
+  // A text reader gets every path and both sides of each switch, in context.
+  for (const button of doc.querySelectorAll('#connections button[data-route]')) {
+    const example = doc.getElementById(button.getAttribute('aria-controls'));
+    example.querySelector('h3').prepend(text(button) + ' — ');
+    example.querySelector('.assumption').prepend('Test this assumption — ');
+    example.querySelector('.when-yes h4').prepend('If true — ');
+    example.querySelector('.when-no h4').prepend('If false — ');
+  }
   doc.querySelectorAll('nav, script, style, form, button, .bt-guide, .back-link, .actions, .jump, .print-address, #how, #policy-comments, a[href="#policy-comments"], #household noscript, a[href^="mailto:"]').forEach(el => el.remove());
   doc.querySelectorAll('br').forEach(el => el.replaceWith(' '));
   doc.querySelectorAll('a[href]').forEach(a => a.replaceWith(link(text(a), a.getAttribute('href'))));
@@ -57,6 +65,7 @@ function extract({html, url}) {
       case 'H1': return text(node) === title ? '' : '## ' + text(node);
       case 'H2': return '## ' + text(node);
       case 'H3': case 'SUMMARY': return '### ' + text(node);
+      case 'H4': if (node.closest('.connection-story')) return '#### ' + text(node); break;
       case 'DIV': if (node.classList.contains('ask')) return text(node); break;
       case 'P': case 'LABEL': case 'CITE': return text(node);
       case 'TABLE': return table(node);

@@ -19,13 +19,14 @@
 <link rel="preload" href="fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261231f">
 <link rel="stylesheet" href="montana.css?v=20270103b">
-<link rel="stylesheet" href="home.css?v=20270102b">
+<link rel="stylesheet" href="home.css?v=20270103c">
+<script defer src="connections.js?v=20270103a"></script>
 <script defer src="assignment.js?v=20270101a"></script>
 <script defer src="navigation.js?v=20270101a"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
-<script defer src="blab.js?v=20270101a"></script>
+<script defer src="blab.js?v=20270103a"></script>
 <script defer src="priorities.js?v=20270101a"></script>
 <script defer src="household.js?v=20270101c"></script>
 </head>
@@ -56,18 +57,187 @@
 <main class="story" id="policy" data-doc="montana2028_home" data-title="Montana 2028">
   <section class="opening" aria-labelledby="headline">
     <div class="page-width">
-      <div>
+      <div class="introduction">
         <p class="deadline">This isn’t a plan for 2028. <strong>It’s a deadline.</strong></p>
         <h1 id="headline">Who runs Montana?</h1>
-        <p class="answer">We do. We run it the way we want.</p>
-        <p class="summary-copy">If you could set up Montana’s government any way you wanted, what would you do?</p>
-        <p class="prompt"><strong>Would you repeal all property taxes?</strong> What else?</p>
-        <p id="starting-point">Every election, somebody tells you what they’ll do if you give them the job. <strong>Your turn. Write the job description.</strong></p>
+        <p class="answer">We do. Who runs your life? <strong>You do.</strong></p>
+        <p class="purpose">That’s what taking Montana back means. Start by eliminating <a href="#bill">property and state income taxes</a> for Montanans. Cut unnecessary government spending. <a href="bounty-hunters.html">Expose fraud and recover stolen money.</a> Put Montana’s natural resources to work. Create new industries and <a href="paying-down-debt.html">sell Montana products and services to the rest of the world</a>. Every dollar Montana saves or earns toward public services is one less dollar Montanans have to contribute through <a href="flux-tax.html">Flux Tax</a>. The goal is simple. <strong>The freedom to build the life you want in Montana and the ability to afford it.</strong></p>
         <div class="actions">
-          <a class="action" href="#ask">Give Helena the assignment</a>
-          <a class="action outline" href="#bill">Start with property tax</a>
+          <a class="action" href="#connections">See how it fits together</a>
+          <a class="action outline" href="#ask">Give Helena the assignment</a>
         </div>
         <div class="bt-guide"><span>Highlight a passage to comment.</span> <a href="https://blabbertree.com/">powered by <strong>blabbertree</strong></a></div>
+      </div>
+      <div id="connections" role="region" aria-labelledby="connections-title">
+        <p class="kicker">How the proposals connect</p>
+        <h2 id="connections-title">What would make your life better?</h2>
+        <div class="priorities" role="group" aria-label="Choose a priority" hidden data-no-blab>
+          <button type="button" data-route="tax" aria-controls="example-tax" aria-pressed="true">Lower taxes</button>
+          <button type="button" data-route="rent" aria-controls="example-rent" aria-pressed="false">Lower rent</button>
+          <button type="button" data-route="work" aria-controls="example-work" aria-pressed="false">Work close to home</button>
+          <button type="button" data-route="learn" aria-controls="example-learn" aria-pressed="false">School choice</button>
+          <button type="button" data-route="say" aria-controls="example-say" aria-pressed="false">A say in spending</button>
+        </div>
+        <div class="connection-story" role="group" id="example-tax" data-route="tax" aria-labelledby="question-tax">
+          <h3 id="question-tax">Could a welding class help end property tax?</h3>
+          <div class="connection-paths">
+            <div class="connection-path">
+              <svg viewBox="0 0 208 110" aria-hidden="true"><use href="connections.svg?v=20270103a#mt-shop"/></svg>
+              <h4><a href="education.html#buildings">Education</a> + <a href="gig-economy.html">Gig Economy</a></h4>
+              <p>A welder rents the school shop at night. Rentals and events earn $55,000 and cost $15,000 to run.</p>
+              <p class="effect"><strong>$40,000 earned each year</strong></p>
+            </div>
+            <div class="connection-path">
+              <svg viewBox="0 0 208 110" aria-hidden="true"><use href="connections.svg?v=20270103a#mt-ledger"/></svg>
+              <h4><a href="montana-transparency-act.html#ledger">Transparency Act</a></h4>
+              <p>Residents review the district’s contracts online. The school cancels work it no longer needs.</p>
+              <p class="effect"><strong>$60,000 saved each year</strong></p>
+            </div>
+          </div>
+          <p class="example-context">Example · <a href="property-tax.html#replacement">A district replacing $1 million a year in property taxes</a></p>
+          <label class="assumption" data-no-blab>
+            <input type="checkbox" role="switch" checked>
+            <span>Flux Tax reliably covers the remaining $900,000 a year.</span>
+          </label>
+          <div class="consequences" aria-live="polite" aria-atomic="true">
+            <div class="when-yes">
+              <h4>The property tax bill ends. The school stays open.</h4>
+              <p>In this example, the district covers its costs. Your own savings depend on <a href="#numbers">what you pay in Flux Tax</a>.</p>
+            </div>
+            <div class="when-no">
+              <h4>The school still needs $900,000 a year</h4>
+              <p>The classes and cuts cover a tenth of the bill. Before repeal, the district needs a reliable source for the rest.</p>
+            </div>
+          </div>
+        </div>
+        <div class="connection-story" role="group" id="example-rent" data-route="rent" aria-labelledby="question-rent">
+          <h3 id="question-rent">Could a house built across town lower your rent?</h3>
+          <div class="connection-paths">
+            <div class="connection-path">
+              <svg viewBox="0 0 208 110" aria-hidden="true"><use href="connections.svg?v=20270103a#mt-house"/></svg>
+              <h4><a href="housing.html#new-construction">Housing</a> + <a href="flux-tax.html">Flux Tax</a></h4>
+              <p>A five-year Flux Tax break helps a qualifying family build a home. Their old apartment opens up.</p>
+              <p class="effect"><strong>Another place to rent</strong></p>
+            </div>
+            <div class="connection-path">
+              <svg viewBox="0 0 208 110" aria-hidden="true"><use href="connections.svg?v=20270103a#mt-rental"/></svg>
+              <h4><a href="property-tax.html#repeal">Property Tax</a></h4>
+              <p>Your landlord qualifies for property tax relief by renting the home long term.</p>
+              <p class="effect"><strong>Room to lower the price</strong></p>
+            </div>
+          </div>
+          <p class="example-context">Example · Your lease is up</p>
+          <label class="assumption" data-no-blab>
+            <input type="checkbox" role="switch" checked>
+            <span>A comparable place nearby costs $100 less a month.</span>
+          </label>
+          <div class="consequences" aria-live="polite" aria-atomic="true">
+            <div class="when-yes">
+              <h4>The freedom to walk away</h4>
+              <p>“I can rent the place down the street for $100 less. <a href="housing.html#competition">Can you match it?</a>”</p>
+            </div>
+            <div class="when-no">
+              <h4>Your rent could stay exactly the same</h4>
+              <p>Your landlord has room to cut the rent. Without an affordable alternative, you have less bargaining power.</p>
+            </div>
+          </div>
+        </div>
+        <div class="connection-story" role="group" id="example-work" data-route="work" aria-labelledby="question-work">
+          <h3 id="question-work">Could a teacher in Plains earn a living teaching kids in Phoenix?</h3>
+          <div class="connection-paths">
+            <div class="connection-path">
+              <svg viewBox="0 0 208 110" aria-hidden="true"><use href="connections.svg?v=20270103a#mt-books"/></svg>
+              <h4><a href="gig-economy.html">Gig Economy</a></h4>
+              <p>A teacher in Plains offers a writing class independently and sets the hours and price.</p>
+              <p class="effect"><strong>Control over the work</strong></p>
+            </div>
+            <div class="connection-path">
+              <svg viewBox="0 0 208 110" aria-hidden="true"><use href="connections.svg?v=20270103a#mt-computer"/></svg>
+              <h4><a href="education.html#interstate">Education</a> + <a href="paying-down-debt.html#computing">Outside earnings</a></h4>
+              <p>Families in Phoenix can enroll online and pay tuition directly to the Montana teacher.</p>
+              <p class="effect"><strong>Customers beyond Montana</strong></p>
+            </div>
+          </div>
+          <p class="example-context">What would it take?</p>
+          <label class="assumption" data-no-blab>
+            <input type="checkbox" role="switch" checked>
+            <span>Enough families enroll to cover expenses and a living wage.</span>
+          </label>
+          <div class="consequences" aria-live="polite" aria-atomic="true">
+            <div class="when-yes">
+              <h4>The freedom to stay in Plains</h4>
+              <p>The class crosses state lines. The paycheck comes home to Montana.</p>
+            </div>
+            <div class="when-no">
+              <h4>A bigger market still needs paying customers</h4>
+              <p>A few enrollments might add income without replacing a full-time job.</p>
+            </div>
+          </div>
+        </div>
+        <div class="connection-story" role="group" id="example-learn" data-route="learn" aria-labelledby="question-learn">
+          <h3 id="question-learn">Could your child switch math teachers without switching towns?</h3>
+          <div class="connection-paths">
+            <div class="connection-path">
+              <svg viewBox="0 0 208 110" aria-hidden="true"><use href="connections.svg?v=20270103a#mt-books"/></svg>
+              <h4><a href="education.html#funding">Education accounts</a></h4>
+              <p>Families direct their child’s education allowance to the classes they choose.</p>
+              <p class="effect"><strong>Money follows the student</strong></p>
+            </div>
+            <div class="connection-path">
+              <svg viewBox="0 0 208 110" aria-hidden="true"><use href="connections.svg?v=20270103a#mt-computer"/></svg>
+              <h4><a href="gig-economy.html">Independent teaching</a></h4>
+              <p>A teacher in Bozeman offers an online math class to students in rural Montana.</p>
+              <p class="effect"><strong>A class beyond your district</strong></p>
+            </div>
+          </div>
+          <p class="example-context">What would it take?</p>
+          <label class="assumption" data-no-blab>
+            <input type="checkbox" role="switch" checked>
+            <span>The class has room, fits the budget and works online at home.</span>
+          </label>
+          <div class="consequences" aria-live="polite" aria-atomic="true">
+            <div class="when-yes">
+              <h4>The freedom to change one class</h4>
+              <p>Your child could take math in Bozeman and keep the shop teacher they love at home.</p>
+            </div>
+            <div class="when-no">
+              <h4>A listing alone gives you little choice</h4>
+              <p>A family still needs a teacher it can reach and afford.</p>
+            </div>
+          </div>
+        </div>
+        <div class="connection-story" role="group" id="example-say" data-route="say" aria-labelledby="question-say">
+          <h3 id="question-say">If Helena passes a spending bill, do you still get a say?</h3>
+          <div class="connection-paths">
+            <div class="connection-path">
+              <svg viewBox="0 0 208 110" aria-hidden="true"><use href="connections.svg?v=20270103a#mt-vote"/></svg>
+              <h4><a href="platform-voting.html">Platform Voting</a></h4>
+              <p>Vote on a two-year plan first. Then elect the people who will carry it out.</p>
+              <p class="effect"><strong>Voters choose the work</strong></p>
+            </div>
+            <div class="connection-path">
+              <svg viewBox="0 0 208 110" aria-hidden="true"><use href="connections.svg?v=20270103a#mt-bills"/></svg>
+              <h4><a href="voluntary-funding.html#dashboard">Voluntary Funding</a></h4>
+              <p>For a new spending bill, Montanans have one year to cover setup and year one. Each person’s contribution is capped.</p>
+              <p class="effect"><strong>You choose whether to pay</strong></p>
+            </div>
+          </div>
+          <p class="example-context">Example · A new evening shop program</p>
+          <label class="assumption" data-no-blab>
+            <input type="checkbox" role="switch" checked>
+            <span>Montanans contribute the full $500,000 by the deadline.</span>
+          </label>
+          <div class="consequences" aria-live="polite" aria-atomic="true">
+            <div class="when-yes">
+              <h4>The freedom to say yes or no</h4>
+              <p>The shop can open. You decide whether to help pay for it, even if you voted for the plan.</p>
+            </div>
+            <div class="when-no">
+              <h4>Even one dollar short, the bill dies</h4>
+              <p>The program loses funding. A shortfall could reflect what people can afford as much as what they want.</p>
+            </div>
+          </div>
+        </div>
       </div>
       <aside class="notice" aria-label="First assignment for the Montana Legislature">
         <div class="notice-head">
@@ -78,7 +248,7 @@
             <circle cx="64" cy="17" r="4.5" fill="currentColor" stroke="none"/>
           </svg>
         </div>
-        <h2>End property taxes for Montanans.</h2>
+        <h2><a href="property-tax.html">End property taxes for Montanans.</a></h2>
         <p class="byline">What counts as done by <strong>2028</strong></p>
         <ol class="deliverables">
           <li>Repeal on the books.</li>
@@ -91,10 +261,14 @@
   </section>
   <section class="authority">
     <div class="page-width">
-      <blockquote>
-        <p>“All political power is vested in and derived from the people.”</p>
-        <cite><a href="https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0010/0000-0020-0010-0010.html">Montana Constitution, Article II, Section 1</a></cite>
-      </blockquote>
+      <div class="citizen-questions">
+        <blockquote>
+          <p>“All political power is vested in and derived from the people.”</p>
+          <cite><a href="https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0010/0000-0020-0010-0010.html">Montana Constitution, Article II, Section 1</a></cite>
+        </blockquote>
+        <p>If you could set up Montana’s government any way you wanted, what would you do?</p>
+        <p class="prompt"><strong>Would you repeal all property taxes?</strong> What else?</p>
+      </div>
       <div>
         <p><strong>The people in Helena already work for us.</strong> We don’t have to beg them. We don’t need Washington’s permission to introduce a bill in Montana.</p>
         <p>Read <a href="https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0020/0000-0020-0010-0020.html">the very next section</a>. Montanans can change the form of their government. Citizens can put <a href="https://mca.legmt.gov/bills/mca/title_0000/article_0030/part_0010/section_0040/0000-0030-0010-0040.html">statewide laws</a> and even <a href="https://mca.legmt.gov/bills/mca/title_0000/article_0140/part_0010/section_0090/0000-0140-0010-0090.html">constitutional amendments</a> before voters by petition. Appropriations still go through the Legislature.</p>
@@ -432,8 +606,9 @@
   <section id="ask">
     <div class="page-width">
       <p class="kicker">The ask</p>
-      <h2>Give them the job description. Today.</h2>
-      <p class="summary-copy"><a href="https://www.legmt.gov/legislator/">Find your state senator and representative.</a> Send both of them this.</p>
+      <p id="starting-point">Every election, somebody tells you what they’ll do if you give them the job.</p>
+      <h2>Your turn. Write the job description.</h2>
+      <p class="summary-copy"><a href="https://www.legmt.gov/legislator/">Find your state senator and representative.</a> Send both of them this today.</p>
       <div class="letter">
         <blockquote><p id="assignment">I want property tax repeal for Montanans on the books by 2028. Will you sponsor it or vote for it? What’s the bill number? How will my town pay for schools, roads and fire protection? What year will I get my last property tax bill?</p></blockquote>
         <div class="letter-tools" data-no-blab>
