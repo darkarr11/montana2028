@@ -1,0 +1,36 @@
+.legislation { max-width: 59rem; margin: auto; padding: clamp(2rem, 5vw, 4.5rem) 1.25rem; }
+.legislation .eyebrow, .kind {
+  font: 700 .82rem/1.4 var(--font-ui); text-transform: uppercase; letter-spacing: .1em; color: var(--rust);
+}
+.legislation h1 { font: 600 clamp(2rem, 6vw, 3.75rem)/1.1 var(--display); margin: .5rem 0 1rem; }
+.legislation .overview { font-size: 1.16rem; max-width: 42rem; }
+.legislation .status { margin: .7rem 0; color: var(--muted); }
+.legislation search:not([hidden]) {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin-top: 2.25rem;
+}
+.legislation label { font-weight: 650; }
+.legislation input {
+  flex: 1 1 17rem; min-width: 0; min-height: 2.85rem; border: 1px solid var(--muted);
+  padding: .6rem .8rem; background: #fffcf6; border-radius: .15rem;
+}
+.legislation output { font-variant-numeric: tabular-nums; color: var(--muted); }
+#draft-list { margin-top: 1.1rem; border-top: 2px solid var(--pine); list-style: none; }
+#draft-list li:not([hidden]) {
+  display: grid; grid-template-columns: 3rem 1fr 10rem; align-items: start; gap: 1rem;
+  padding: 1.2rem 0; border-bottom: 1px solid var(--line);
+}
+#draft-list .number { font: 500 1.85rem/1.2 var(--display); font-variant-numeric: tabular-nums; color: var(--rust); }
+.kind { color: var(--muted); font-size: .75rem; }
+#draft-list h2 { font: 600 clamp(1.25rem, 3vw, 1.55rem)/1.2 var(--display); margin: .18rem 0 .45rem; }
+#draft-list h2 a { text-decoration: none; }
+#draft-list h2 a:is(:hover, :focus-visible) { text-decoration: underline; }
+#draft-list p { color: var(--muted); }
+.notes { display: flex; flex-direction: column; align-items: flex-start; font-weight: 600; }
+.notes a { padding-block: .35rem; }
+@media (max-width: 42rem) {
+  .legislation search:not([hidden]) { margin-top: 1.5rem; justify-content: space-between; }
+  .legislation input { order: 1; flex-basis: 100%; }
+  #draft-list li:not([hidden]) { grid-template-columns: 2rem 1fr; gap: .35rem .5rem; }
+  #draft-list .number { font-size: 1.3rem; }
+  .notes { grid-column: 2; flex-direction: row; flex-wrap: wrap; column-gap: 1rem; }
+}

@@ -1,5 +1,6 @@
 """Render the reviewed packet with pandoc, then run node _checks/export-ai.cjs.
 Usage: python3 _checks/render-bills.py /path/to/approved/packet
+Refresh just the directory from public pages: python3 _checks/render-bills.py --index-only
 Only the approved numbered measures are public. The packet introduction stays private.
 """
 from html import escape
@@ -9,7 +10,6 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-PACKET = Path(sys.argv[1])
 OUT = ROOT / "bills"
 # Stable packet numbers, independent of any future official bill numbers.
 MEASURES = {
@@ -75,11 +75,6 @@ PROPOSALS = {
     "lifecare": [34, 7, 25],
 }
 assert {n for ids in PROPOSALS.values() for n in ids} == MEASURES.keys()
-files = {}
-for number in MEASURES:
-    file, = PACKET.glob(f"{number:02d}-*.md")
-    assert re.fullmatch(r"[a-z0-9-]+", file.stem)
-    files[number] = file
 
 
 STANDARD_LINKS = (
@@ -93,6 +88,48 @@ LIFECARE_LINKS = (
     ("crosswalk-to-live-page-headings", "Source map"),
     ("drafting-notes", "Drafting notes"),
 )
+
+
+def update_directory():
+    proposals = {}
+    for slug in PROPOSALS:
+        html = (ROOT / (slug + ".html")).read_text()
+        title = re.search(r'<title>([^<]+) \| Montana 2028</title>', html)[1]
+        proposals[slug] = f'<a href="../{slug}.html">{title}</a>'
+    rows = []
+    for number, title in MEASURES.items():
+        draft, = OUT.glob(f"{number:02d}-*.html")
+        html = draft.read_text()
+        kind = re.search(r'<p class="status">([^<]+) · Working draft · Not filed</p>', html)[1]
+        related = ' · '.join(proposals[p] for p, ids in PROPOSALS.items() if number in ids)
+        sections = LIFECARE_LINKS if number == 34 else STANDARD_LINKS[1:]
+        notes = ''.join(f'<a href="{draft.name}#{key}">{label}</a>' for key, label in sections[:2])
+        rows.append(f'''    <li>
+      <span class="number">{number:02d}</span>
+      <div>
+        <span class="kind">{kind}</span>
+        <h2><a href="{draft.name}">{escape(title)}</a></h2>
+        <p>Related to {related}</p>
+      </div>
+      <div class="notes">{notes}</div>
+    </li>''')
+    index = OUT / 'index.html'
+    content, count = re.subn(r'(?<=<ol id="draft-list">).*?(?=  </ol>)',
+                             lambda _: '\n' + '\n'.join(rows) + '\n', index.read_text(), flags=re.S)
+    assert count == 1
+    index.write_text(content)
+
+
+if sys.argv[1:] == ["--index-only"]:
+    update_directory()
+    sys.exit(0)
+
+PACKET = Path(sys.argv[1])
+files = {}
+for number in MEASURES:
+    file, = PACKET.glob(f"{number:02d}-*.md")
+    assert re.fullmatch(r"[a-z0-9-]+", file.stem)
+    files[number] = file
 
 
 def render(source, number, sections):
@@ -200,4 +237,5 @@ for slug, ids in PROPOSALS.items():
     marker = '<section id="policy-comments"'
     assert html.count(marker) == 1, slug
     page.write_text(html.replace(marker, links(ids) + marker))
+update_directory()
 print(f"Rendered {len(files)} measures across {len(PROPOSALS)} proposals.")

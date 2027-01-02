@@ -4,6 +4,10 @@ The homepage tells one story. For another proposal, copy a short article such as
 
 Add one direct link to the list in `index.html#issues`. The list adapts to its length. Add contextual links wherever a reader would ask how the proposal works. The header already points to this directory on every page. Preserve links that people have already shared.
 
+## Draft legislation
+
+The header and footer link to `bills/`. Each numbered draft appears once, with links to its proposals and review notes. After changing the mapping in `_checks/render-bills.py` or a proposal title, run `python3 _checks/render-bills.py --index-only` to refresh the directory from the published pages. Rendering a new approved packet also updates the list.
+
 ## AI reader and MCP
 
 After editing a proposal or the homepage, run `node _checks/export-ai.cjs` and include the regenerated `llms.txt`, `llms-full.txt` and `montana2028.md` in the release. The full site check runs `--check` to catch stale exports. The reader uses the homepage directory and public section overviews, with static content and source links. Keep the marker, title and source lines compatible with `ai/montana2028.py`.

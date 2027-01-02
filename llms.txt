@@ -6,6 +6,7 @@
 
 - [Overview](https://montana2028.com/)
 - [Montana 2028 in 2 minutes](https://montana2028.com/summary.html)
+- [Draft legislation](https://montana2028.com/bills/)
 - [All proposals in one Markdown file](https://montana2028.com/montana2028.md)
 
 ## Proposals

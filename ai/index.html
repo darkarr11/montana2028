@@ -7,8 +7,9 @@
 <meta name="description" content="Download the Montana 2028 proposals with sources or connect a read-only MCP server.">
 <meta name="theme-color" content="#f3efe6">
 <link rel="stylesheet" href="../style.css?v=20261231f">
-<link rel="stylesheet" href="../montana.css?v=20270103b">
+<link rel="stylesheet" href="../montana.css?v=20270104c">
 <link rel="stylesheet" href="guide.css?v=20270101g">
+<script defer src="../navigation.js?v=20270101a"></script>
 <script defer src="guide.js"></script>
 </head>
 <body id="top">
@@ -20,7 +21,20 @@
       <a class="plan-link" href="../summary.html">2-minute summary</a>
       <a class="crazy-link" href="../crazies.html" data-goatcounter-click="are-you-crazy" data-goatcounter-title="Are You Crazy?">Are You Crazy?</a>
     </div>
-    <a class="action" href="../#issues">All proposals</a>
+    <button id="toggle-nav" type="button" hidden aria-label="Open menu" aria-controls="page-nav" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <nav id="page-nav" aria-label="Page">
+      <a href="../index.html#bill">The bill</a>
+      <a href="../index.html#deal">The deal</a>
+      <a href="../index.html#numbers">Tax calculator</a>
+      <a href="../index.html#pays">Who pays</a>
+      <a href="../index.html#ask">Ask them</a>
+      <a href="../index.html#issues">All proposals</a>
+      <a href="../bills/">Draft legislation</a>
+      <a class="small-only" href="../index.html#how">How to comment</a>
+    </nav>
+    <a class="action nav-cta" title="Compare your current bill with Flux Tax and see where you’d break even" href="../index.html#numbers">Run your bill</a>
   </div>
 </header>
 <main id="guide" class="wrap discussion">
@@ -73,7 +87,7 @@
 </main>
 <footer class="end"><div class="page-width">
   <a class="wordmark" href="../">Montana 2028</a>
-  <p><a href="../#issues">All proposals</a> · <a href="../#how">How to comment</a> · <a href="https://blabbertree.com/">powered by blabbertree</a></p>
+  <p><a href="../#issues">All proposals</a> · <a href="../bills/">Draft legislation</a> · <a href="../#how">How to comment</a> · <a href="https://blabbertree.com/">powered by blabbertree</a></p>
 </div></footer>
 </body>
 </html>

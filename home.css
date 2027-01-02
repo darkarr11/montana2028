@@ -67,6 +67,9 @@
   #federal .columns { gap: 1.5rem; }
 }
 
+.directory-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 1rem; }
+#issues .directory-heading a { display: inline-flex; align-items: center; gap: .55rem; font-size: 1.1rem; text-underline-offset: .2em; }
+.directory-heading :is(svg, span) { color: var(--rust); }
 #issues .directory { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.75rem; margin-top: 1.5rem; }
 #issues .directory h4 { border-block: 1px solid var(--line); font: 600 1.35rem/1.25 var(--display); }
 #issues h4 a { color: var(--pine); text-decoration: none; }

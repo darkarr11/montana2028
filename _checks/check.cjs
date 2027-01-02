@@ -10,7 +10,8 @@ const stub = fs.readFileSync(path.join(__dirname, 'preview-bt.js'), 'utf8');
 const origin = 'https://mt-site.test';
 const home = origin + '/';
 const pages = fs.readdirSync(root).filter(f => f.endsWith('.html')).map(f => f.slice(0, -5));
-const drafts = fs.readdirSync(path.join(root, 'bills')).filter(f => f.endsWith('.html')).map(f => 'bills/' + f.slice(0, -5));
+const billIndex = 'bills/index';
+const drafts = fs.readdirSync(path.join(root, 'bills')).filter(f => /^\d+-.*\.html$/.test(f)).map(f => 'bills/' + f.slice(0, -5));
 const reading = ['crazies', 'ethicism'];
 const topics = pages.filter(slug => !['index','summary',...reading,'cost-of-living','paying-for-montana','law-and-order'].includes(slug));
 const hasComments = slug => slug === 'summary' || reading.includes(slug) || topics.includes(slug);
@@ -22,12 +23,13 @@ const scripts = new Set(), errors = [];
 const json = process.argv.includes('--json'), blabsOnly = process.argv.includes('--blabs-only');
 const checks = [];
 function log(...args) { if (!json) console.log(...args); }
-const url = page => page === 'index' ? home : home + page + '.html';
+const url = page => page === 'index' ? home : page === billIndex ? home + 'bills/' : home + page + '.html';
+const localFile = pathname => decodeURIComponent(pathname.slice(1)) + (pathname.endsWith('/') ? 'index.html' : '');
 function offline(route) {
   const req = route.request(), u = new URL(req.url());
   if (req.method() === 'GET') {
     if (u.origin === origin) {
-      const file = path.resolve(root, decodeURIComponent(u.pathname.slice(1)) || 'index.html');
+      const file = path.resolve(root, localFile(u.pathname));
       if (u.pathname === '/favicon.ico' && !fs.existsSync(file)) return route.fulfill({status:204});
       if (file.startsWith(root + path.sep) && fs.existsSync(file) && fs.statSync(file).isFile()) {
         const headers = {'Content-Security-Policy':"connect-src 'none'; form-action 'none'; object-src 'none'"};
@@ -45,9 +47,15 @@ function offline(route) {
   return route.abort();
 }
 
+const legislationLink = (page, area) => page.locator(area).getByRole('link', {name: /draft legislation/i});
+async function openMenu(page) {
+  const toggle = page.locator('#toggle-nav[aria-expanded="false"]');
+  if (await toggle.isVisible()) await toggle.click();
+}
+
 async function inspect(page, slug, width) {
-  const draft = slug.startsWith('bills/');
-  const prefix = draft ? '../' : '';
+  const draft = drafts.includes(slug);
+  const prefix = slug.startsWith('bills/') ? '../' : '';
   await page.goto(url(slug));
   const info = await page.evaluate(async () => {
     await document.fonts.ready;
@@ -74,7 +82,6 @@ async function inspect(page, slug, width) {
   });
   const where = slug + ' at ' + width + 'px';
   assert.equal(await page.locator('#ai-tip, #ai-copy, #ai-prompt, #ai-reopen, script[src*="ai-tip.js"]').count(), 0, where + ' AI prompt should be absent');
-  assert(info.fixture, where + ' Firebase stub not installed');
   assert.equal(info.flag, 'Montana 2028', where + ' needs the Montana flag header');
   assert(info.mastHeight > 0 && info.mastHeight <= 72, where + ' header overlaps anchor offset');
   assert(info.h1 && info.heading, where + ' needs a title and heading');
@@ -82,10 +89,20 @@ async function inspect(page, slug, width) {
   assert.deepEqual(info.images, [], where + ' broken images');
   assert.deepEqual(info.tables, [], where + ' table outside viewport');
   assert.equal(info.ids.length, new Set(info.ids).size, where + ' duplicate IDs ' + info.ids.filter((id,i) => info.ids.indexOf(id) !== i));
-  assert(info.guide && info.blab === 1, where + ' missing Blabbertree credit or selection control');
-  const key = draft ? 'draft_' + slug.slice(6, 8) : slug === 'index' ? 'home' : slug.replaceAll('-', '_');
-  assert.equal(info.key, 'montana2028_' + key, where + ' discussion key');
-  if (draft || hasComments(slug)) assert.equal(info.comment, info.key, where + ' comment form');
+  assert(info.guide, where + ' missing Blabbertree credit');
+  if (slug === billIndex) {
+    assert(!info.fixture && !info.blab && !info.comment, where + ' discussion belongs on individual drafts');
+    assert.equal(await page.locator('#policy-comments, script[src*="blab.js"]').count(), 0);
+    const titles = await page.locator('#draft-list a[href$=".html"]:visible').evaluateAll(links =>
+      links.filter(a => /^\d+-/.test(a.getAttribute('href')) && a.innerText.trim()).map(a => a.href));
+    assert.deepEqual(titles.sort(), drafts.map(url).sort(), where + ' list every draft once by title');
+  } else {
+    assert(info.fixture, where + ' Firebase stub not installed');
+    assert.equal(info.blab, 1, where + ' missing selection control');
+    const key = draft ? 'draft_' + slug.slice(6, 8) : slug === 'index' ? 'home' : slug.replaceAll('-', '_');
+    assert.equal(info.key, 'montana2028_' + key, where + ' discussion key');
+    if (draft || hasComments(slug)) assert.equal(info.comment, info.key, where + ' comment form');
+  }
   if (draft) {
     assert.match(await page.locator('.status').innerText(), /Working draft · Not filed/);
     assert.equal(await page.locator('.measure-text table').count(), 1);
@@ -131,6 +148,14 @@ async function inspect(page, slug, width) {
       assert.equal(await link.getAttribute('data-goatcounter-click'), name + '-from-proposals');
     }
   }
+  await openMenu(page);
+  for (const area of ['header #page-nav', 'footer.end']) {
+    const link = legislationLink(page, area);
+    assert(await link.isVisible(), where + ' missing Draft legislation in ' + area);
+    assert.equal(await link.evaluate(a => a.href), url(billIndex), where + ' Draft legislation destination in ' + area);
+    const box = await link.boundingBox();
+    assert(box.x >= -1 && box.x + box.width <= width + 1, where + ' Draft legislation outside viewport in ' + area);
+  }
   if (width === 1280) linkGraph.set(slug + '.html', {ids:new Set(info.ids), links:info.links,directory:info.directory,classified:info.classified});
 }
 
@@ -142,7 +167,7 @@ function checkLinks() {
     for (const link of info.links) {
       const u = new URL(link);
       if (![origin, 'https://montana2028.com', 'https://www.montana2028.com'].includes(u.origin)) continue;
-      const file = decodeURIComponent(u.pathname.slice(1)) || 'index.html';
+      const file = localFile(u.pathname);
       assert(fs.existsSync(path.join(root, file)), from + ' missing local file ' + link);
       if (linkGraph.has(file)) {
         edges.get(from).add(file);
@@ -161,7 +186,8 @@ function checkLinks() {
   for (const from of seen) for (const to of edges.get(from)) seen.add(to);
   const missing = topics.filter(t => !seen.has(t + '.html'));
   assert.deepEqual(missing, [], 'Orphaned proposals');
-  const linked = new Set(topics.flatMap(t => [...edges.get(t + '.html')]).filter(link => link.startsWith('bills/')));
+  assert(seen.has(billIndex + '.html'), 'Draft legislation not reachable from the homepage');
+  const linked = new Set(topics.flatMap(t => [...edges.get(t + '.html')]).filter(link => link.startsWith('bills/') && link !== billIndex + '.html'));
   assert.deepEqual([...linked].sort(), drafts.map(d => d + '.html').sort(), 'Every draft must be linked from a proposal');
   log('PASS', total, 'internal links and all', topics.length, 'proposals reachable from the homepage.');
 }
@@ -264,6 +290,33 @@ async function connections(page) {
     assert.equal(await selected.getAttribute('data-route'), 'rent');
     assert(await panel.locator('.when-no mark.m28-hl').isVisible());
   } finally { await page.unroute(app, seed); }
+}
+
+async function billDirectoryNavigation(page) {
+  await page.goto(home);
+  await openMenu(page);
+  await legislationLink(page, 'header #page-nav').click();
+  await page.waitForURL(url(billIndex));
+  const search = page.getByRole('searchbox');
+  const results = page.locator('#draft-list li:visible');
+  await search.fill('07');
+  assert.equal(await results.count(), 1);
+  assert.match(await results.locator('h2').innerText(), /Flux Tax/);
+  await search.fill('Flux Tax');
+  assert(await results.count() > 1, 'Find companion drafts by proposal');
+  await search.fill('unknown title');
+  assert.equal(await results.count(), 0);
+  assert.match(await page.locator('search output').innerText(), /No matches/);
+  await search.fill('');
+  assert.equal(await results.count(), drafts.length);
+  const first = page.locator('#draft-list a[href="' + path.basename(drafts[0]) + '.html"]');
+  await first.click();
+  await page.waitForURL(url(drafts[0]));
+  await legislationLink(page, 'footer.end').click();
+  await page.waitForURL(url(billIndex));
+  await page.goto(home + '#issues');
+  await legislationLink(page, '#issues').click();
+  await page.waitForURL(url(billIndex));
 }
 
 async function actNavigation(page) {
@@ -707,12 +760,13 @@ async function run() {
       const before = errors.length;
       await page.setViewportSize({width, height:844});
       if (!blabsOnly) {
-        for (const slug of [...pages, ...drafts]) await test(slug + ' ' + width, () => inspect(page, slug, width));
+        for (const slug of [...pages, billIndex, ...drafts]) await test(slug + ' ' + width, () => inspect(page, slug, width));
         if (width === 1280) {
           await test('Links', checkLinks);
           await test('Legacy bookmarks', () => bookmarks(page));
         }
         await test('Navigation ' + width, () => navigation(page));
+        await test('Draft legislation directory ' + width, () => billDirectoryNavigation(page));
         await test('Proposal connections ' + width, () => connections(page));
         await test('Bill navigation ' + width, () => actNavigation(page));
         await test('Copy legislator message ' + width, () => assignment(page));

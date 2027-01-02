@@ -112,6 +112,7 @@ async function main() {
     '## Platform', '',
     '- [Overview](' + site + ')',
     '- [Montana 2028 in 2 minutes](' + site + 'summary.html)',
+    '- [Draft legislation](' + site + 'bills/)',
     '- [All proposals in one Markdown file](' + site + 'montana2028.md)', '',
     '## Proposals', '',
     ...pages.slice(2).map(p => '- [' + p.title + '](' + p.url + '): ' + p.description), '',

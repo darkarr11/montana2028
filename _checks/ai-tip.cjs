@@ -53,6 +53,14 @@ async function check(browser, width) {
   }
   await page.locator('footer a[href="ai/"]').click();
   await page.waitForURL(origin + '/ai/');
+  const menu = page.locator('#toggle-nav');
+  if (await menu.isVisible()) await menu.click();
+  for (const area of ['#page-nav', 'footer']) {
+    const link = page.locator(area).getByRole('link', {name: 'Draft legislation'});
+    assert(await link.isVisible());
+    assert.equal(await link.evaluate(a => a.href), origin + '/bills/');
+  }
+  if (await menu.isVisible()) await menu.click();
   assert(await page.locator('header a[href="../summary.html"]').isVisible());
   assert.equal(await page.getByRole('link', { name: 'Download Markdown' }).getAttribute('download'), '');
   for (const href of await page.locator('a[href]').evaluateAll(links => links.map(a => a.href))) {

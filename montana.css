@@ -55,10 +55,10 @@ button, summary { cursor: pointer; }
   mask-composite: intersect;
 }
 .mast :focus-visible { outline-color: #f3c344; outline-offset: 2px; }
-.mast nav { gap: clamp(.8rem, 1.9vw, 1.5rem); }
+.mast nav { gap: 1.1rem; }
 .mast nav a, .action { color: var(--muted); font: 600 .875rem/1.4 var(--font-ui); letter-spacing: normal; margin: 0; }
 .mast nav a { padding-block: .75rem; color: white; }
-.mast nav a:hover { text-decoration: underline; text-underline-offset: .3em; }
+.mast nav a:is(:hover, [aria-current]) { text-decoration: underline; text-underline-offset: .3em; }
 .action {
   display: inline-flex; align-items: center; justify-content: center; background: var(--rust);
   color: var(--paper); min-height: 2.75rem; text-decoration: none; padding: .6rem 1rem; text-align: center;
@@ -88,11 +88,15 @@ button, summary { cursor: pointer; }
   .mast .page-width { gap: .6rem; }
   .mast .mast-links a { font-size: .875rem; }
 }
-@media (min-width: 53.01rem) and (max-width: 58rem) {
+@media (min-width: 53.01rem) and (max-width: 70rem) {
   .mast .page-width { padding-inline: .75rem; }
   .mast nav { gap: .6rem; }
   .mast .nav-cta { padding-inline: .65rem; }
   .mast .nav-cta::before { display: none; }
+}
+@media (min-width: 53.01rem) and (max-width: 59rem) {
+  /* The adjacent Run your bill button already opens this calculator. */
+  .mast nav a[href$="#numbers"] { display: none; }
 }
 @media (max-width: 23rem) {
   .mast .page-width { gap: .2rem; padding-inline: .7rem; }
@@ -237,6 +241,7 @@ button, summary { cursor: pointer; }
 .end .wordmark { font-size: 1.5rem; }
 .end p { max-width: 42rem; margin-top: .5rem; }
 .end p + p { font-size: .9rem; margin-top: 1.5rem; }
+.end a { white-space: nowrap; }
 
 /* Issue pages share the typography, margins and controls of the main story. */
 .discussion { max-width: 50rem; padding-inline: 1.25rem; font-size: 1.125rem; line-height: 1.58; }
