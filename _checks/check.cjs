@@ -89,9 +89,18 @@ async function inspect(page, slug, width) {
   if (draft) {
     assert.match(await page.locator('.status').innerText(), /Working draft · Not filed/);
     assert.equal(await page.locator('.measure-text table').count(), 1);
-    assert.equal(await page.locator('.measure-text #open-decisions-and-counsel-review').count(), 1);
-    assert.equal(await page.locator('.measure-text #fiscal-and-implementation-checks').count(), 1);
-  } else if (topics.includes(slug) && slug !== 'lifecare') {
+    if (slug === 'bills/34-montana-lifecare-act') {
+      assert.equal(await page.locator('.measure-text p[id^="section-"] strong:first-child').count(), 22);
+      assert.equal(await page.locator('#open-questions-for-public-debate ~ ol > li').count(), 12);
+      assert.equal(await page.locator('#crosswalk-to-live-page-headings + table tbody tr').count(), 8);
+      assert.equal(await page.locator('#drafting-notes ~ p').count(), 8);
+      assert.match(await page.locator('#section-7-2-e').innerText(), /paid directly/);
+      assert.match(await page.locator('.measure-text').innerText(), /Sections 13 and 14 regarding advance publication/);
+    } else {
+      assert.equal(await page.locator('.measure-text #open-decisions-and-counsel-review').count(), 1);
+      assert.equal(await page.locator('.measure-text #fiscal-and-implementation-checks').count(), 1);
+    }
+  } else if (topics.includes(slug)) {
     assert(await page.locator('.bill-links > p a[href^="bills/"]').isVisible(), where + ' missing draft');
     const more = page.locator('.bill-links details');
     if (await more.count()) {

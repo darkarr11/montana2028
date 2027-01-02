@@ -46,6 +46,7 @@ MEASURES = {
     31: "Productive agricultural land",
     32: "Cross-boundary environmental harm",
     33: "Federal land claims review",
+    34: "Montana LifeCare Act",
 }
 # Primary bill first, then related drafts and companion measures.
 PROPOSALS = {
@@ -71,6 +72,7 @@ PROPOSALS = {
     "replacing-judges": [21, 29],
     "land-ownership": [22, 31, 32, 33, 9],
     "montana-works-act": [30],
+    "lifecare": [34, 7, 25],
 }
 assert {n for ids in PROPOSALS.values() for n in ids} == MEASURES.keys()
 files = {}
@@ -80,7 +82,20 @@ for number in MEASURES:
     files[number] = file
 
 
-def render(source):
+STANDARD_LINKS = (
+    ("policy-source-and-clause-map", "Source map"),
+    ("open-decisions-and-counsel-review", "Open decisions"),
+    ("fiscal-and-implementation-checks", "Fiscal checks"),
+)
+LIFECARE_LINKS = (
+    ("open-questions-for-public-debate", "Open questions"),
+    ("part-7--financial-governance", "Funding and Medicaid"),
+    ("crosswalk-to-live-page-headings", "Source map"),
+    ("drafting-notes", "Drafting notes"),
+)
+
+
+def render(source, number, sections):
     # Preserve blanks for unresolved terms, even when several share a paragraph.
     source = re.sub(r"_{2,}", lambda m: r"\_" * len(m[0]), source)
     html = subprocess.run(
@@ -88,8 +103,19 @@ def render(source):
         input=source, text=True, capture_output=True, check=True,
     ).stdout
     html = re.sub(r'<h1[^>]*>(.*?)</h1>', r'<p class="act-title">\1</p>', html, count=1)
-    for target in ("policy-source-and-clause-map", "open-decisions-and-counsel-review",
-                   "fiscal-and-implementation-checks"):
+    if number == 34:
+        # Section 15(2) cites publication rules but also invokes independent verification.
+        html = html.replace('requirements of Section 13 regarding advance publication',
+                            'requirements of Sections 13 and 14 regarding advance publication')
+        html, count = re.subn(r'<p><strong>Section (\d+)\.', r'<p id="section-\1"><strong>Section \1.', html)
+        assert count == 22, count
+        html = html.replace('<p>(e) Provide a way for members to be paid directly',
+                            '<p id="section-7-2-e">(e) Provide a way for members to be paid directly')
+        assert html.count('id="section-7-2-e"') == 1
+        # Turn the proposal anchors in the source map into usable links.
+        html = re.sub(r'<code>(#[a-z-]+)</code>',
+                      r'<a href="https://montana2028.com/lifecare.html\1"><code>\1</code></a>', html)
+    for target, _ in sections:
         assert html.count(f'id="{target}"') == 1, target
     for link in re.findall(r'href="([^"]+)"', html):
         if not link.startswith("https://"):
@@ -127,14 +153,20 @@ def bill(number, source):
     back = f'<a class="back-link" href="../{primary}.html">Back to the proposal</a>'
     key = f'montana2028_draft_{number:02d}'
     attrs = f'data-doc="{key}" data-title="the {escape(name)} draft"'
-    body = render(source.read_text(encoding="utf-8-sig"))
+    sections = LIFECARE_LINKS if number == 34 else STANDARD_LINKS
+    jump = ' · '.join(f'<a href="#{target}">{label}</a>' for target, label in sections)
+    context = "Any measure number here is a reading reference. Brackets mark choices that may change before filing."
+    if number == 34:
+        context = ("This draft authorizes planning. Enrollment, research requirements and funding would "
+                   "need another vote in the Legislature. Existing Medicaid coverage stays in place.")
+    body = render(source.read_text(encoding="utf-8-sig"), number, sections)
     return head + f"""<article id="policy" {attrs}>
 {back}
 <h1>{escape(name)}</h1>
 <p class="status">{kind} · Working draft · Not filed</p>
-<p class="context">Any measure number here is a reading reference. Brackets mark choices that may change before filing.</p>
+<p class="context">{context}</p>
 <div class="bt-guide"><span>Highlight a passage to comment.</span> <a href="https://blabbertree.com/">powered by <strong>blabbertree</strong></a></div>
-<p class="jump"><a href="#policy-source-and-clause-map">Source map</a> · <a href="#open-decisions-and-counsel-review">Open decisions</a> · <a href="#fiscal-and-implementation-checks">Fiscal checks</a></p>
+<p class="jump">{jump}</p>
 <div class="measure-text">
 {body}
 </div>

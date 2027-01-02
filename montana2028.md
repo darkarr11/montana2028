@@ -897,7 +897,7 @@ Montana’s most valuable natural resource may very well be Montanans themselves
 
 ## Who gets paid for what your life teaches them?
 
-Through OurWeb, LifeCare would charge companies to study patterns in members’ health data. That income would help pay for members’ care. A member could also [earn money directly](https://montana2028.com/lifecare.html) by taking on extra research work, like keeping a sleep diary.
+Through OurWeb, LifeCare would charge companies to study patterns in members’ health data. That income would help pay for members’ care. A member could also [earn money directly](https://montana2028.com/bills/34-montana-lifecare-act.html#section-7-2-e) by taking on extra research work, like keeping a sleep diary.
 
 **Participation in the research pool would be a condition of LifeCare membership.** Anyone who wants to stay out could pay for private care. Extra studies and clinical trials would require separate consent.
 
@@ -938,6 +938,13 @@ Pharmaceutical companies could make more money by helping Montanans stay healthy
 **Would you join LifeCare?** What would you need to know first? Comments are public. Please keep personal medical details private.
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
+[Read the draft bill and notes](https://montana2028.com/bills/34-montana-lifecare-act.html)
+
+### Related drafts (2)
+
+- [Montana Flux Tax Act](https://montana2028.com/bills/07-flux-tax.html)
+- [Federal funding transition](https://montana2028.com/bills/25-federal-funding-transition.html)
 
 <!-- proposal: gig-economy -->
 # Gig Economy
