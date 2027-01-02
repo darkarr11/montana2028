@@ -47,6 +47,8 @@ async def check(mode, live):
             ("montana-transparency-act", "Montana Transparency Act"),
             ("voluntary-funding", "Voluntary Funding"),
             ("gig-economy", "Government can be a customer"),
+            ("lifecare", "Montana Superior Health Care"),
+            ("lifecare", "They Live."),
             ("training-academy", "graduate program"),
             ("public-safety", "citizen police force"),
             ("localalert", "One driveway"),

@@ -13,6 +13,7 @@
 - [Property Tax](https://montana2028.com/property-tax.html): We’re taking Montana back, starting with property taxes. See what ending property taxes for Montanans would mean for your home, your town and the people you elected.
 - [Housing](https://montana2028.com/housing.html): Could a renter pay less while the landlord keeps more? See how property tax relief, Flux Tax and a five-year homebuilding exemption could give Montanans more choices.
 - [Education](https://montana2028.com/education.html): What if you could change your child's math class without changing schools?
+- [LifeCare](https://montana2028.com/lifecare.html): Could redirecting drug advertising money and selling research help cover care for Montanans? See what LifeCare would ask of members and who would pay.
 - [Gig Economy](https://montana2028.com/gig-economy.html): Offer your skills independently, set your price and bid on public jobs. What would change if your town were one of your customers?
 - [Platform Voting](https://montana2028.com/platform-voting.html): Ever vote for somebody and then wonder who they went to work for?
 - [Flux Tax](https://montana2028.com/flux-tax.html): See how you could pay zero in Flux Tax, why the rate would start high and how ideas from Montanans could bring it down.
@@ -32,7 +33,7 @@
 - [Replacing Judges](https://montana2028.com/replacing-judges.html): When should voters be able to remove a judge before the term ends?
 - [Montana Works Act](https://montana2028.com/montana-works-act.html): How would Montana handle immigration, protect wages, hold employers accountable and give workers a way to earn citizenship?
 - [Montana Land Ownership and Sovereignty](https://montana2028.com/land-ownership.html): Who owns Montana? A proposal to end foreign land ownership, protect working farms and ranches, hold polluters accountable and challenge federal land claims.
-- [Cost of Living](https://montana2028.com/cost-of-living.html): Explore how housing, property taxes, education, independent work and platform voting could affect a Montana family’s budget.
+- [Cost of Living](https://montana2028.com/cost-of-living.html): Explore how housing, property taxes, education, health care, independent work and platform voting could affect a Montana family’s budget.
 - [Law & Order](https://montana2028.com/law-and-order.html): Explore citizen police, LocalAlert, elite Guard training, sentencing and restitution, immigration, the courts and land ownership in Montana.
 - [Paying for Montana](https://montana2028.com/paying-for-montana.html): Explore Flux Tax, voluntary funding, public spending, natural resources and income from outside customers, including training and advertising.
 

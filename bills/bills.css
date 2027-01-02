@@ -1,0 +1,23 @@
+.discussion h1 { font-size: clamp(2.1rem,5vw,3.25rem); text-wrap: balance; margin-bottom: .75rem; }
+.status { color: var(--rust); font: 700 1rem/1.4 var(--font-ui); }
+.context { color: var(--muted); margin: .4rem 0 1.2rem; font-size: 1rem; }
+.measure-text { margin: 2rem 0; border-block: 1px solid var(--line); padding: .5rem 0 2rem; overflow-wrap: anywhere; }
+.measure-text .act-title { font-size: 1rem; font-weight: 650; letter-spacing: .02em; }
+.measure-text hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
+.measure-text blockquote { margin: 1.25rem 0; padding-left: 1rem; border-left: 3px solid var(--line); }
+.measure-text :is(ol, ul) { padding-left: 1.5rem; margin-block: 1rem; }
+.measure-text li + li, .measure-text h3 { margin-top: 1rem; }
+.measure-text :is(h2,h3) { text-wrap: balance; }
+.measure-text table { width: 100%; margin-block: 1.5rem; border-collapse: collapse; font: 400 1rem/1.4 var(--font-ui); }
+.measure-text :is(td,th) { padding: .6rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+.measure-text th { background: var(--shade); }
+@media (max-width: 32rem) {
+  .measure-text :is(td,th) { padding: .35rem; font-size: .9rem; }
+}
+@media print {
+  .mast, .end, .bt-guide, .back-link, .jump, #policy-comments, .m28-badge, .m28-panel { display: none !important; }
+  body, .wrap { background: white; color: black; font-size: 11pt; max-width: none; }
+  .discussion article { padding-block: 0; }
+  .measure-text :is(h2,h3) { break-after: avoid; }
+  .measure-text tr { break-inside: avoid; }
+}

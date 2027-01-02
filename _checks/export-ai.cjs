@@ -68,7 +68,7 @@ function extract({html, url}) {
     }
     return Array.from(node.childNodes, render).filter(Boolean).join('\n\n');
   }
-  const body = Array.from(doc.querySelectorAll('#policy, #calculator'), render).join('\n\n');
+  const body = Array.from(doc.querySelectorAll('#policy, #calculator, .bill-links'), render).join('\n\n');
   return {title, description, issues, body};
 }
 

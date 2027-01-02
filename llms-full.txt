@@ -76,6 +76,8 @@ Picture a teacher in Plains [selling a class to a family in Phoenix](https://mon
 
 Grow hemp in Montana. Pair it with Montana lumber. [Sell a truckload of finished wall panels to a builder in Spokane.](https://montana2028.com/paying-down-debt.html#hemp) Keep the farm, the mill and the manufacturing jobs here.
 
+Tired of watching prescription drug commercials? [What if some of that money paid for your health care?](https://montana2028.com/lifecare.html)
+
 Build [nuclear power plants](https://montana2028.com/power-and-computing.html#nuclear). Sell surplus electricity and [AI services](https://montana2028.com/power-and-computing.html#computing) across state lines. Invest a share of Montana’s [mineral wealth](https://montana2028.com/public-lands.html) the way [Alaska and Wyoming](https://montana2028.com/paying-down-debt.html#permanent-funds) do. Use earnings after expenses to cut taxes or pay down debt.
 
 Sell ads to outside businesses on the [Montana Channel](https://montana2028.com/montana-channel.html). Let [Montana film students](https://montana2028.com/montana-channel.html#schools) take viewers behind a rescue or follow a crop from farm to factory. Report what’s left after production costs.
@@ -378,6 +380,8 @@ Reject all federal funding for Montana government programs. Fund each student’
 
 Let Montanans [sell services independently](https://montana2028.com/gig-economy.html) and bid on public work. [Montana Works](https://montana2028.com/montana-works-act.html) would enforce promised wages and seek a federal path to citizenship for qualifying undocumented workers already here.
 
+[LifeCare](https://montana2028.com/lifecare.html) would put drug advertising and research dollars toward keeping Montanans healthy.
+
 Neighbors could volunteer through [LocalAlert](https://montana2028.com/localalert.html). Qualified residents could [serve as local officers](https://montana2028.com/public-safety.html).
 
 Have [citizen judges](https://montana2028.com/citizen-judges.html) explain rulings in plain English. [Lawyers could represent you](https://montana2028.com/lawyers-on-the-bench.html) but couldn’t sit on the state or local bench. Give voters a say in [removing judges](https://montana2028.com/replacing-judges.html).
@@ -548,6 +552,12 @@ Get on board or get voted out.
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
 
+[Read the draft bill and notes](https://montana2028.com/bills/01-property-tax-transition.html)
+
+### Related draft (1)
+
+- [Montana Flux Tax Act](https://montana2028.com/bills/07-flux-tax.html)
+
 <!-- proposal: housing -->
 # Housing
 Source: https://montana2028.com/housing.html
@@ -677,6 +687,8 @@ Test wall sections for rain, freezing, leaks and drying before anyone moves in. 
 
 Build a conventional wall beside the hemp wall. Publish the material bills, labor hours, heating costs and repair results, including failures. Which parts would a local builder buy again? Which ones could a Montana manufacturer [sell across the country](https://montana2028.com/paying-down-debt.html#hemp)?
 
+What about the air inside the house? [LifeCare could compare moisture and air quality](https://montana2028.com/lifecare.html#hemp) through a full Montana winter.
+
 ## How would Montanans know it worked?
 
 Compare rents people actually sign for, including renewals and free months, on similar homes in the same town. Track how many are available in each price range and how long they sit empty. Count how many vacation rentals switch to year-round leases.
@@ -686,6 +698,14 @@ Count how many Montanans who didn't own a home bought or built one. Compare what
 **How long should you or your family have lived in Montana to qualify?** Which family members should count?
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
+[Read the draft bill and notes](https://montana2028.com/bills/02-housing-choice-and-supply.html)
+
+### Related drafts (3)
+
+- [Hemp building products demonstration](https://montana2028.com/bills/27-hemp-building-products-demonstration.html)
+- [Property tax transition](https://montana2028.com/bills/01-property-tax-transition.html)
+- [Montana Flux Tax Act](https://montana2028.com/bills/07-flux-tax.html)
 
 <!-- proposal: education -->
 # Education
@@ -829,6 +849,90 @@ Freedom for Montanans.
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
 
+[Read the draft bill and notes](https://montana2028.com/bills/03-education-freedom-and-funding.html)
+
+### Related draft (1)
+
+- [Federal funding transition](https://montana2028.com/bills/25-federal-funding-transition.html)
+
+<!-- proposal: lifecare -->
+# LifeCare
+Source: https://montana2028.com/lifecare.html
+
+Keeping you healthy so you need less health care.
+
+What if the most profitable thing a doctor could do was keep you healthy?
+
+Now take it a step further. What if you could get paid to help figure out how to do it? And what if your health care were free?
+
+That’s the goal of **Montana Superior Health Care**, or LifeCare. Participating Montanans would pay no premiums, deductibles or copays for covered care. So who picks up the bill?
+
+## Tired of watching prescription drug commercials?
+
+In a [national poll](https://sri.siena.edu/2026/09/15/new-medshadow-poll/), 83% favored limiting those ads on TV and streaming services. Drug companies spent an estimated [$10.8 billion on U.S. advertising in 2024](https://www.thewrap.com/prescription-drug-ad-crackdown-linear-tv-impact-analysis/).
+
+Montana could give them something better to advertise. Take a piece of that budget, pay for care here and let the public see exactly what it bought.
+
+Imagine this commercial.
+
+“Last year, our company paid for the health care of 10,000 Montanans. Here’s what we accomplished. Here’s what we learned. Here’s what we’re doing next.”
+
+Now imagine being able to check every word of it.
+
+## What do Montanans do to generate economic activity?
+
+**They Live.**
+
+Picture a 90-year-old rancher who still saddles his own horse and fixes fence. A man half his age struggles to get through the day. What’s the rancher’s secret?
+
+Is it his food? His work? His sleep? Something in the water? What if the answer comes from the younger man’s experience with an illness that took years to diagnose?
+
+Montana’s most valuable natural resource may very well be Montanans themselves. A lifetime of ordinary days could help researchers discover what keeps people healthy, what makes them sick and which treatments actually help.
+
+## Who gets paid for what your life teaches them?
+
+Through OurWeb, LifeCare would charge companies to study patterns in members’ health data. That income would help pay for members’ care. A member could also [earn money directly](https://montana2028.com/lifecare.html) by taking on extra research work, like keeping a sleep diary.
+
+**Participation in the research pool would be a condition of LifeCare membership.** Anyone who wants to stay out could pay for private care. Extra studies and clinical trials would require separate consent.
+
+Researchers would work with de-identified data inside a secure system. Only reviewed group results could leave it. Sponsors couldn’t buy names, look up a neighbor’s diagnosis or use a member’s record to target ads.
+
+[Removing identifiers still leaves some risk](https://www.hhs.gov/hipaa/for-professionals/special-topics/de-identification/index.html), especially in a small town. Before launch, Montana would have to resolve [limits on conditioning coverage on authorization](https://www.law.cornell.edu/cfr/text/45/164.508), protect children and decide how people who can’t afford private care could decline research without losing necessary care.
+
+## Your own AI health assistant. For life.
+
+Suppose you change doctors. How much of your medical history can you remember in fifteen minutes?
+
+Through OurWeb, every Montanan could have a personal assistant from birth. With permission, it could pull together records from different clinics, flag a pattern worth asking about and help you prepare for that visit. You and your clinician would make the decisions.
+
+Give providers a financial stake in keeping people healthy and independent. Account for how sick their patients were to begin with. Track wait times, missed care and patients turned away so a clinic can’t earn a bonus by avoiding the people who need it most.
+
+## Could a Montana house help keep you healthy?
+
+Put sensors in the [Sanders County hemp house](https://montana2028.com/housing.html#hemp-house) and a comparable conventional home. Measure moisture and indoor air quality through a Montana winter. If a cheaper wall performs better, builders should know. If the hemp wall fails, they should know that, too.
+
+## Trust the science? Show the science.
+
+Make Montana the world leader in [AI research](https://montana2028.com/power-and-computing.html#computing) on how to keep people healthy first and how to treat illness when it strikes.
+
+Publish the question, methods and funding before the work starts. Publish the results even when the sponsor hates them. Have an independent team repeat the work before it earns the words **“Independently verified in Montana.”** Give [Bounty Hunters](https://montana2028.com/bounty-hunters.html#reward) a reason to uncover fraud.
+
+## Can Montana cover the bill?
+
+A company anywhere could buy a LifeCare membership for its workforce, sponsor care or pay Montana to test a product independently. People outside Montana could subscribe to the AI assistant. Their checks could come here without a single moving van.
+
+Montana 2028 proposes to [reject federal funding](https://montana2028.com/paying-down-debt.html) and replace Medicaid coverage here. Price the benefits, long-term care, staff, technology and transition first. Keep existing care in place until a funded replacement is ready.
+
+Count only what’s left after delivering those services. Add verified savings and any voluntary employer contributions. [Flux Tax](https://montana2028.com/flux-tax.html#calculator) would have to cover the remaining gap. The benefits and costs are still open. The calculator counts neither new LifeCare costs nor projected income.
+
+Pharmaceutical companies could make more money by helping Montanans stay healthy. Imagine an advertising industry where companies compete to see who can do the most good for humanity.
+
+**And these are just a few of the opportunities Montana has to make money keeping people healthy.**
+
+**Would you join LifeCare?** What would you need to know first? Comments are public. Please keep personal medical details private.
+
+Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
 <!-- proposal: gig-economy -->
 # Gig Economy
 Source: https://montana2028.com/gig-economy.html
@@ -883,6 +987,8 @@ The instructor earns the teaching fee. For [Montana’s budget](https://montana2
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
 
+[Read the draft bill and notes](https://montana2028.com/bills/04-gig-economy.html)
+
 <!-- proposal: platform-voting -->
 # Platform Voting
 Source: https://montana2028.com/platform-voting.html
@@ -912,6 +1018,12 @@ Now that same donor calls. The platform voters chose spells out how to lower you
 **What should happen if your representative does it anyway?** And if something comes up that really can't wait until the next election, who gets to make an exception?
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
+[Read the draft bill and notes](https://montana2028.com/bills/05-platform-voting.html)
+
+### Related draft (1)
+
+- [Platform voting amendment](https://montana2028.com/bills/06-platform-voting-constitutional-referral.html)
 
 <!-- proposal: flux-tax -->
 # Flux Tax
@@ -1018,6 +1130,8 @@ Together, about **$209 million** in this 4% example is tied to visitors and expo
 
 Start with one practical test. Compare Medicaid claims against prior payments to catch duplicate bills. Auditors would check each lead, protect patient records and give providers a way to correct mistakes. An AI flag alone should never establish fraud or deny care.
 
+The calculator uses existing Medicaid spending for this test. [LifeCare would replace Medicaid coverage in Montana.](https://montana2028.com/lifecare.html#funding) That requires a separate budget. The calculator leaves out LifeCare’s costs and potential income.
+
 Using the [state general fund share of Medicaid](https://archive.legmt.gov/content/Publications/fiscal/2027-Biennium/Committees/Section-B/DPHHS-Dept-Updates-Dec2025.pdf#page=7) and a [historical estimate of payment losses](https://www.cms.gov/files/document/2024-medicaid-chip-supplemental-improper-payment-data.pdf#page=52), an extra 10% reduction in losses would save about $1.04 million. Subtract $750,000 for staff and systems and about **$294,000 remains**. At 5% prevention the pilot loses about $228,000. At 20% it saves about $1.34 million after costs. The pilot would have to prove what it actually saves.
 
 Use the [Montana Transparency Act’s public ledger](https://montana2028.com/montana-transparency-act.html#ledger) to show what auditors prevented, recovered and spent. Count only verified savings beyond current safeguards. Apply the same test to contracts, duplicate invoices and subscriptions agencies no longer use.
@@ -1049,6 +1163,15 @@ The AI test treats 90% of the state's fiscal 2025 general fund Medicaid spending
 [Download the state budget, household calculator and sources (Excel)](https://montana2028.com/Montana2028-Resource-Revenue.xlsx)
 
 **What did this estimate miss?** A way to save money? A cost that would drive the rate up? If you have a source, include it.
+
+[Read the draft bill and notes](https://montana2028.com/bills/07-flux-tax.html)
+
+### Related drafts (4)
+
+- [Flux Tax amendment](https://montana2028.com/bills/23-flux-tax-constitutional-referral.html)
+- [Federal income tax and payroll choice resolution](https://montana2028.com/bills/24-federal-income-tax-and-payroll-choice-resolution.html)
+- [Federal funding transition](https://montana2028.com/bills/25-federal-funding-transition.html)
+- [Federal tax consent and mandates resolution](https://montana2028.com/bills/26-federal-tax-consent-and-mandates-resolution.html)
 
 <!-- proposal: voluntary-funding -->
 # Voluntary Funding
@@ -1108,6 +1231,8 @@ What did the [school shop](https://montana2028.com/education.html#buildings) ear
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
 
+[Read the draft bill and notes](https://montana2028.com/bills/08-voluntary-program-funding.html)
+
 <!-- proposal: public-lands -->
 # Public Lands and Resources
 Source: https://montana2028.com/public-lands.html
@@ -1152,6 +1277,13 @@ Check the Outlook, Production and Inventory sheets in the [Montana2028 workbook]
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
 
+[Read the draft bill and notes](https://montana2028.com/bills/09-public-lands-and-resource-stewardship.html)
+
+### Related drafts (2)
+
+- [Federal land claims review](https://montana2028.com/bills/33-federal-land-claims-review.html)
+- [Land ownership and sovereignty](https://montana2028.com/bills/22-land-ownership-and-sovereignty.html)
+
 <!-- proposal: power-and-computing -->
 # Power, AI and Space
 Source: https://montana2028.com/power-and-computing.html
@@ -1195,6 +1327,8 @@ The [budget calculator](https://montana2028.com/flux-tax.html#calculator) starts
 **What should Montana ask for in return?** If a company wants public land or access to the power grid, what would make the deal worthwhile for your community?
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
+[Read the draft bill and notes](https://montana2028.com/bills/10-power-computing-and-space.html)
 
 <!-- proposal: montana-transparency-act -->
 # Montana Transparency Act
@@ -1271,6 +1405,8 @@ Under the [Montana Works Act](https://montana2028.com/montana-works-act.html), c
 **What’s the first question you’d ask the ledger?** Use the comments to test the proposal. Keep personal details and accusations out of public Blabs.
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
+[Read the draft bill and notes](https://montana2028.com/bills/11-montana-transparency-act.html)
 
 <!-- proposal: bounty-hunters -->
 # Bounty Hunters
@@ -1357,6 +1493,8 @@ What if the records also show a payment to a judge to make the case go away? [Wh
 **Which public expense should a Montana team check first?** Discuss the proposal here. Keep names, accusations and private records out of the comments.
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
+[Read the draft bill and notes](https://montana2028.com/bills/12-bounty-hunters.html)
 
 <!-- proposal: montana-channel -->
 # Montana Channel
@@ -1451,6 +1589,12 @@ The examples show cash left after the selected expenses. They exclude channel st
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Keep names, accusations and private records out of public comments.
 
+[Read the draft bill and notes](https://montana2028.com/bills/13-montana-channel.html)
+
+### Related draft (1)
+
+- [Public shaming and restitution](https://montana2028.com/bills/18-public-shaming-and-restitution.html)
+
 <!-- proposal: paying-down-debt -->
 # Someone Else Pays
 Source: https://montana2028.com/paying-down-debt.html
@@ -1516,6 +1660,8 @@ Run a Montana data center with it. Rent [computing time and storage](https://mon
 Put both offers on the table. How much would Montana keep selling the power directly? How much would it keep selling AI services after paying for electricity, cooling, staff, financing and replacement servers? The same power can only be sold once.
 
 Do it with [education](https://montana2028.com/education.html#interstate), too. A teacher in Plains can sell a class to a student in Phoenix. The student can stay in Phoenix. Montana can grow its income without having to double the size of every town.
+
+What would a drug company pay to find out whether a treatment keeps people out of the hospital? [LifeCare could sell an independent answer](https://montana2028.com/lifecare.html#verification) and use the earnings to help cover care here.
 
 ## Who pays for the next class?
 
@@ -1594,6 +1740,14 @@ Publish what came back, what it cost and which payments stopped for good. A doll
 
 Know of a cost left out of these estimates? Highlight a passage and choose **Blab on this** or .
 
+[Read the draft bill and notes](https://montana2028.com/bills/14-outside-revenue-and-debt-reduction.html)
+
+### Related drafts (3)
+
+- [Federal funding transition](https://montana2028.com/bills/25-federal-funding-transition.html)
+- [Federal tax consent and mandates resolution](https://montana2028.com/bills/26-federal-tax-consent-and-mandates-resolution.html)
+- [Hemp building products demonstration](https://montana2028.com/bills/27-hemp-building-products-demonstration.html)
+
 <!-- proposal: public-safety -->
 # Citizen Police
 Source: https://montana2028.com/public-safety.html
@@ -1636,6 +1790,8 @@ After a conviction, what should happen next? Read the proposal for [public shami
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Keep names, accusations and private records out of public comments.
 
+[Read the draft bill and notes](https://montana2028.com/bills/15-citizen-police.html)
+
 <!-- proposal: localalert -->
 # LocalAlert
 Source: https://montana2028.com/localalert.html
@@ -1675,6 +1831,8 @@ If a town wants public money to run LocalAlert, show the cost of staffing, commu
 **What would you be willing to do for a neighbor?** Describe the task. Leave addresses, phone numbers and medical details out of the comments.
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Keep names, accusations and private records out of public comments.
+
+[Read the draft bill and notes](https://montana2028.com/bills/16-localalert.html)
 
 <!-- proposal: training-academy -->
 # Montana Training Academy
@@ -1725,6 +1883,8 @@ The [Montana Channel](https://montana2028.com/montana-channel.html) could follow
 **Which course would your department pay to take in Montana?** What would it cost to send the same crew somewhere else today?
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
+[Read the draft bill and notes](https://montana2028.com/bills/17-montana-training-academy.html)
 
 <!-- proposal: public-shaming -->
 # Public Shaming & Restitution
@@ -1779,6 +1939,12 @@ The [judge](https://montana2028.com/citizen-judges.html) would explain the sente
 **Where would you draw the line?** Would you use this for a first offense, a repeat offense or neither? Discuss the rule without naming anyone.
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Keep names, accusations and private records out of public comments.
+
+[Read the draft bill and notes](https://montana2028.com/bills/18-public-shaming-and-restitution.html)
+
+### Related draft (1)
+
+- [Montana Channel](https://montana2028.com/bills/13-montana-channel.html)
 
 <!-- proposal: citizen-judges -->
 # Citizen Judges
@@ -1844,6 +2010,15 @@ One idea for Montana is to let an experienced local judge qualify for a higher c
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
 
+[Read the draft bill and notes](https://montana2028.com/bills/19-citizen-judges.html)
+
+### Related drafts (4)
+
+- [Judicial qualifications amendment](https://montana2028.com/bills/28-judicial-qualifications-constitutional-referral.html)
+- [Lawyer eligibility for the bench](https://montana2028.com/bills/20-lawyer-eligibility-for-the-bench.html)
+- [Judicial accountability and replacement](https://montana2028.com/bills/21-judicial-accountability-and-replacement.html)
+- [Judicial removal amendment](https://montana2028.com/bills/29-judicial-removal-constitutional-referral.html)
+
 <!-- proposal: lawyers-on-the-bench -->
 # Lawyers as Judges
 Source: https://montana2028.com/lawyers-on-the-bench.html
@@ -1878,6 +2053,13 @@ Under the [Montana Constitution](https://mca.legmt.gov/bills/mca/title_0000/arti
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
 
+[Read the draft bill and notes](https://montana2028.com/bills/20-lawyer-eligibility-for-the-bench.html)
+
+### Related drafts (2)
+
+- [Judicial qualifications amendment](https://montana2028.com/bills/28-judicial-qualifications-constitutional-referral.html)
+- [Citizen judges](https://montana2028.com/bills/19-citizen-judges.html)
+
 <!-- proposal: replacing-judges -->
 # Replacing Judges
 Source: https://montana2028.com/replacing-judges.html
@@ -1903,6 +2085,12 @@ What if a clerk uncovers a payment to fix a case? The [Bounty Hunters proposal](
 **What conduct should justify removal before the next election?** What proof should it take, and who should have the final say?
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
+[Read the draft bill and notes](https://montana2028.com/bills/21-judicial-accountability-and-replacement.html)
+
+### Related draft (1)
+
+- [Judicial removal amendment](https://montana2028.com/bills/29-judicial-removal-constitutional-referral.html)
 
 <!-- proposal: montana-works-act -->
 # Montana Works Act
@@ -1977,6 +2165,8 @@ Say it was the roof of a public school. The [Montana Transparency Act](https://m
 **What would stop a dishonest boss from threatening a worker who reports stolen wages?** Discuss the rules here. Leave names, immigration records and private payroll information out of public comments.
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
+
+[Read the draft bill and notes](https://montana2028.com/bills/30-montana-works-act.html)
 
 <!-- proposal: land-ownership -->
 # Montana Land Ownership and Sovereignty
@@ -2056,6 +2246,15 @@ Ask [your legislators](https://www.legmt.gov/legislator/) to start with one disp
 
 Proposals appear here and on Facebook. Ask questions, push back and poke holes in them. Every question gets answered in public. The policy changes when you're right.
 
+[Read the draft bill and notes](https://montana2028.com/bills/22-land-ownership-and-sovereignty.html)
+
+### Related drafts (4)
+
+- [Productive agricultural land](https://montana2028.com/bills/31-productive-agricultural-land.html)
+- [Cross-boundary environmental harm](https://montana2028.com/bills/32-cross-boundary-environmental-harm.html)
+- [Federal land claims review](https://montana2028.com/bills/33-federal-land-claims-review.html)
+- [Public lands and resource stewardship](https://montana2028.com/bills/09-public-lands-and-resource-stewardship.html)
+
 <!-- proposal: cost-of-living -->
 # Cost of Living
 Source: https://montana2028.com/cost-of-living.html
@@ -2063,6 +2262,7 @@ Source: https://montana2028.com/cost-of-living.html
 - [Property Tax →](https://montana2028.com/property-tax.html)
 - [Housing →](https://montana2028.com/housing.html)
 - [Education →](https://montana2028.com/education.html)
+- [LifeCare →](https://montana2028.com/lifecare.html)
 - [Gig Economy →](https://montana2028.com/gig-economy.html)
 - [Platform Voting →](https://montana2028.com/platform-voting.html)
 
@@ -2111,6 +2311,7 @@ Source: https://montana2028.com/paying-for-montana.html
 
 ## Other proposals that affect this section
 
+- [LifeCare](https://montana2028.com/lifecare.html#funding) How much of the bill could outside companies cover by paying Montana to independently test their products?
 - [Gig Economy](https://montana2028.com/gig-economy.html#government) Open a county repair to independent bids. Check the finished job and the final cost before claiming a saving.
 - [Montana Training Academy](https://montana2028.com/training-academy.html#tuition) What would an out-of-state rescue team pay for a course? Deduct instructors, equipment and facilities to see what Montana keeps.
 - [Education](https://montana2028.com/education.html#interstate) Tuition from students outside Montana could help cover school costs that local families now pay through property taxes.

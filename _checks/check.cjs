@@ -10,10 +10,12 @@ const stub = fs.readFileSync(path.join(__dirname, 'preview-bt.js'), 'utf8');
 const origin = 'https://mt-site.test';
 const home = origin + '/';
 const pages = fs.readdirSync(root).filter(f => f.endsWith('.html')).map(f => f.slice(0, -5));
-const topics = pages.filter(slug => !['index','summary','cost-of-living','paying-for-montana','law-and-order'].includes(slug));
-const hasComments = slug => slug === 'summary' || topics.includes(slug);
+const drafts = fs.readdirSync(path.join(root, 'bills')).filter(f => f.endsWith('.html')).map(f => 'bills/' + f.slice(0, -5));
+const reading = ['crazies', 'ethicism'];
+const topics = pages.filter(slug => !['index','summary',...reading,'cost-of-living','paying-for-montana','law-and-order'].includes(slug));
+const hasComments = slug => slug === 'summary' || reading.includes(slug) || topics.includes(slug);
 const acts = ['montana-works-act', 'montana-transparency-act'];
-const addedIssues = ['gig-economy','public-safety','localalert','training-academy','montana-channel','public-shaming'];
+const addedIssues = ['gig-economy','public-safety','localalert','training-academy','montana-channel','public-shaming','lifecare'];
 const story = ['bill', 'deal', 'numbers', 'pays', 'ask'];
 const linkGraph = new Map();
 const scripts = new Set(), errors = [];
@@ -44,13 +46,15 @@ function offline(route) {
 }
 
 async function inspect(page, slug, width) {
+  const draft = slug.startsWith('bills/');
+  const prefix = draft ? '../' : '';
   await page.goto(url(slug));
   const info = await page.evaluate(async () => {
     await document.fonts.ready;
     const policy = document.querySelector('#policy');
     return {
       fixture: window.montanaPreview === true,
-      flag: document.querySelector('header.mast .wordmark img[src="banner.jpg"]')?.alt,
+      flag: document.querySelector('header.mast .wordmark img[src$="banner.jpg"]')?.alt,
       mastHeight: document.querySelector('header.mast')?.offsetHeight,
       ids: [...document.querySelectorAll('[id]')].map(el => el.id),
       links: [...document.links].map(a => a.href),
@@ -78,10 +82,36 @@ async function inspect(page, slug, width) {
   assert.deepEqual(info.tables, [], where + ' table outside viewport');
   assert.equal(info.ids.length, new Set(info.ids).size, where + ' duplicate IDs ' + info.ids.filter((id,i) => info.ids.indexOf(id) !== i));
   assert(info.guide && info.blab === 1, where + ' missing Blabbertree credit or selection control');
-  assert.equal(info.key, 'montana2028_' + (slug === 'index' ? 'home' : slug.replaceAll('-', '_')), where + ' discussion key');
-  if (hasComments(slug)) assert.equal(info.comment, info.key, where + ' comment form');
+  const key = draft ? 'draft_' + slug.slice(6, 8) : slug === 'index' ? 'home' : slug.replaceAll('-', '_');
+  assert.equal(info.key, 'montana2028_' + key, where + ' discussion key');
+  if (draft || hasComments(slug)) assert.equal(info.comment, info.key, where + ' comment form');
+  if (draft) {
+    assert.match(await page.locator('.status').innerText(), /Working draft · Not filed/);
+    assert.equal(await page.locator('.measure-text table').count(), 1);
+    assert.equal(await page.locator('.measure-text #open-decisions-and-counsel-review').count(), 1);
+    assert.equal(await page.locator('.measure-text #fiscal-and-implementation-checks').count(), 1);
+  } else if (topics.includes(slug) && slug !== 'lifecare') {
+    assert(await page.locator('.bill-links > p a[href^="bills/"]').isVisible(), where + ' missing draft');
+    const more = page.locator('.bill-links details');
+    if (await more.count()) {
+      await more.locator('summary').click();
+      assert(await more.locator('a').first().isVisible());
+      assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+    }
+  }
+  const quote = page.locator('header .crazy-link');
+  assert(await quote.isVisible(), where + ' needs a visible link to the quote');
+  assert.equal(await quote.innerText(), 'Are You Crazy?');
+  if (slug === 'crazies') {
+    assert.equal(await quote.getAttribute('aria-current'), 'page');
+    assert(await page.locator('blockquote').innerText().then(t => t.includes('Here’s to the crazy ones.')));
+    assert(await page.locator('#ethicism a[href="ethicism.html"][data-goatcounter-click="ethicism-from-crazies"]').isVisible());
+  } else {
+    assert.equal(await quote.getAttribute('href'), prefix + 'crazies.html');
+    assert.equal(await quote.getAttribute('data-goatcounter-click'), 'are-you-crazy');
+  }
   if (slug !== 'summary') {
-    const summary = page.locator('header a[href="summary.html"]');
+    const summary = page.locator('header a[href="' + prefix + 'summary.html"]');
     assert(await summary.isVisible(), where + ' needs a visible summary link');
   }
   if (width === 1280) linkGraph.set(slug + '.html', {ids:new Set(info.ids), links:info.links,directory:info.directory,classified:info.classified});
@@ -114,6 +144,8 @@ function checkLinks() {
   for (const from of seen) for (const to of edges.get(from)) seen.add(to);
   const missing = topics.filter(t => !seen.has(t + '.html'));
   assert.deepEqual(missing, [], 'Orphaned proposals');
+  const linked = new Set(topics.flatMap(t => [...edges.get(t + '.html')]).filter(link => link.startsWith('bills/')));
+  assert.deepEqual([...linked].sort(), drafts.map(d => d + '.html').sort(), 'Every draft must be linked from a proposal');
   log('PASS', total, 'internal links and all', topics.length, 'proposals reachable from the homepage.');
 }
 
@@ -553,7 +585,7 @@ async function run() {
       const before = errors.length;
       await page.setViewportSize({width, height:844});
       if (!blabsOnly) {
-        for (const slug of pages) await test(slug + ' ' + width, () => inspect(page, slug, width));
+        for (const slug of [...pages, ...drafts]) await test(slug + ' ' + width, () => inspect(page, slug, width));
         if (width === 1280) {
           await test('Links', checkLinks);
           await test('Legacy bookmarks', () => bookmarks(page));
@@ -568,7 +600,7 @@ async function run() {
       }
       if ([1280,390].includes(width)) {
         if (width === 1280) await test('Mouse down on previous Housing highlight, panel open + three snapshots', () => overlappingDrag(page));
-        for (const slug of ['index','summary','property-tax','housing','flux-tax','paying-down-debt','bounty-hunters','voluntary-funding',...addedIssues,...acts]) {
+        for (const slug of ['index','summary','property-tax','housing','flux-tax','paying-down-debt','bounty-hunters','voluntary-funding',...addedIssues,...acts,...reading]) {
           for (const drag of [false,true]) await test((drag ? 'Mouse + snapshots ' : 'Selection ') + slug + ' ' + width, async () => {
             await page.goto(url(slug));
             assert(await page.evaluate(() => window.montanaPreview === true));
@@ -578,7 +610,7 @@ async function run() {
         }
       }
       log(errors.length === before ? 'PASS' : 'FAIL', width + 'px' +
-        (blabsOnly ? '' : ', ' + pages.length + ' pages, anchor navigation, both tax calculators, rent slider, ad revenue and voluntary funding') +
+        (blabsOnly ? '' : ', ' + pages.length + ' pages, ' + drafts.length + ' drafts, anchor navigation, both tax calculators, rent slider, ad revenue and voluntary funding') +
         ([1280,390].includes(width) ? ', repeated Blabs, mouse drag with snapshots and general comments' : ''));
       if (!json && errors.length > before) console.error(errors.slice(before).join('\n'));
     }
