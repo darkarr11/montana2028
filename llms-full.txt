@@ -404,23 +404,21 @@ What year will I get my last property tax bill?
 # Property Tax
 Source: https://montana2028.com/property-tax.html
 
-The property tax situation in Montana is unacceptable. Everybody knows it.
+Give Montanans a date for their last property tax bill.
 
-But will anybody do anything about it?
+What can lawmakers do this session? **Sponsor a bill to end property taxes** on qualifying primary homes, long-term rentals, working farms and ranches.
 
-Yes, we will.
+Bring a funding plan to every town. Show what pays for teachers, snowplows and fire protection. Who covers the difference if the money comes up short?
 
-We’re taking Montana back, starting with property taxes.
+Cut waste. Keep taxing out-of-state owners’ nightly vacation rentals. [Bring in money from outside Montana.](https://montana2028.com/paying-down-debt.html) Use [Flux Tax](https://montana2028.com/flux-tax.html) on new, nonessential purchases to cover the gap.
+
+## 1. What does “paid off” mean?
 
 In November 2023, a 67-year-old retired Montana contractor [told Q2 in Billings](https://www.ktvq.com/news/local-news/montana-retiree-says-hes-heading-back-to-work-to-cover-rising-property-taxes) he was going back to work to cover the increase in property taxes on his home.
 
 He built that house himself.
 
 How many times does a man have to earn the house he built?
-
-Montana2028’s first priority is to end property taxes for Montanans. Homes. Farms. Ranches. Businesses.
-
-## 1. What does “paid off” mean?
 
 Call the bank and ask how many payments you have left on your house. They can tell you right down to the penny what it’ll take to be done with them.
 
@@ -438,9 +436,11 @@ Under Montana law, unpaid property taxes can lead to a lien. There’s [time to 
 
 That’s why people are furious. Government gets to put a price on your right to stay in your own home. Every single year.
 
+**The property tax situation in Montana is unacceptable. Everybody knows it.**
+
 ## 2. “Your taxes went down.” Whose?
 
-Some Montanans got real relief. In 2025, qualifying homeowners could get a [one-time rebate of up to $400](https://revenue.mt.gov/property/property-tax-changes/2025-property-tax-information). In 2026, [qualifying primary residences and long-term rentals](https://revenue.mt.gov/property/property-tax-changes/2026-property-tax-information) get lower rates.
+Some Montanans got real relief. In 2025, qualifying homeowners could get a [one-time rebate of up to $400](https://revenue.mt.gov/property/property-tax-changes/2025-property-tax-information). In 2026, [qualifying primary residences and long-term rentals](https://revenue.mt.gov/property/property-tax-changes/2026-property-tax-information) got preferential rates. A lower rate doesn’t guarantee a smaller bill.
 
 If that helped you make the payment, good. Did anybody tell you when you get to quit making payments?
 
@@ -454,7 +454,7 @@ Town of Plains · Municipal property taxes
 | Town mills | 297.88 | 258.08 |
 | Estimated taxes | $452,826 | $512,628 |
 
-The town’s mill levy fell 13.4%. The town’s taxable value grew enough that the lower levy still raised an estimated $59,802 more. Those are town totals. They don’t tell you what happened to any one household or how much of the growth came from new property.
+The town’s mill levy fell 13.4%. Its taxable value grew 30.7%. **Estimated municipal taxes rose 13.2%, or $59,802.** Those are town totals. They don’t tell you what happened to any one household or how much of the growth came from new property.
 
 Here’s how to check your own bill. Put two years side by side. Look at the taxable value, then the mills for each line. [One mill is $1 per $1,000 of taxable value.](https://revenue.mt.gov/property/understanding-your-property-appraisal-notice) At $5,000 of taxable value, 100 mills costs you $500. At $6,000, even 90 mills costs you $540.
 
@@ -462,21 +462,23 @@ Who answers for the difference? The [Department of Revenue](https://revenue.mt.g
 
 ## 3. What comes off your bill?
 
-Montana2028 proposes ending state and local taxes on the value of property Montanans own. Fix up the old house. Put up a shop. Build a barn. Under this proposal, the government gets no annual property tax for the improvements you paid for.
+Montana 2028’s first priority is to end property taxes for Montanans. Here’s how the working draft would start.
 
-That goes for the rancher who had to buy hay all winter and the mechanic who owns the garage but barely made payroll. Protect qualifying long-term rentals and working farms and ranches even when the owner lives out of state. Otherwise the tax can come right back to the family in the rent or the rancher in the lease.
+- **Your home.** A Montana resident’s qualifying primary home would be exempt from state and local property taxes. Still paying the mortgage? The draft covers you, too. How many months you must live there is still open.
+- **Long-term rentals.** A home leased as the tenant’s primary residence could qualify even if the owner lives out of state. The minimum lease term is still open.
+- **Farms and ranches.** Working land classified as agricultural and its qualifying improvements would be exempt, including when the owner lives elsewhere. Build a barn with your own money and the county gets no annual raise for it.
+- **Nightly vacation rentals.** [Keep collecting property tax on those owned by nonresidents.](https://montana2028.com/paying-down-debt.html#nonresidents) Residency rules need legal review. Montana-owned vacation rentals, family cabins and mixed uses are still open questions.
+- **Montana-owned businesses.** The goal includes the mechanic who owns the garage but barely made payroll. The draft leaves the rules for commercial property open.
 
-What if that same owner rents a house to vacationers by the night? [Keep collecting property tax on that house.](https://montana2028.com/paying-down-debt.html#nonresidents) The proposal covers nonresident owners, starting with vacation rentals. The treatment of family cabins, mixed uses and commercial property still needs work. Residency alone raises legal questions.
+How much does that first category account for? For 2026, the state estimates [about $594 million](https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=235) in levies on property classified as primary residences. That’s 22.4% of statewide property tax levies.
 
-That distinction matters. For 2026, the state estimates [about $594 million](https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=235) in levies on property classified as primary residences. That’s only 22.4% of statewide property tax levies.
-
-Say you pay $3,600 a year in property tax on your Montana home. That’s $300 a month back in your pocket before counting any [Flux Tax](https://montana2028.com/flux-tax.html) on new purchases. Special assessments are separate.
+Say the property tax on your home is $3,600 a year. That’s $300 a month off the bill before counting any [Flux Tax](https://montana2028.com/flux-tax.html) on new purchases. Special assessments for local improvements would still be due.
 
 [Run your household numbers](https://montana2028.com/index.html#numbers) and see how much you could spend before you break even.
 
 **What if you rent?** Take that same $300 a month off a qualifying rental. The landlord could drop the rent from $1,800 to $1,650 and still keep $150 more each month after property tax, with the place occupied and other costs unchanged.
 
-Why would the landlord cut the rent? Because the owner down the street just did, and your lease is up next month. [See what an empty month costs and how the housing plan could give you more places to choose from.](https://montana2028.com/housing.html#rent)
+Your lease doesn’t change automatically. But if the landlord down the street cuts the rent and your lease is up next month, your landlord has a decision to make. [See what an empty month costs and how the housing plan could give you more places to choose from.](https://montana2028.com/housing.html#rent)
 
 ## 4. Who pays for the school bus?
 
@@ -493,9 +495,9 @@ Montana property tax levies · Tax year 2026
 | State levies | $556.8 million |
 | Cities and towns | $323.9 million |
 | Fire and miscellaneous | $130.0 million |
-| Statewide estimate | $2.66 billion |
+| Statewide mill levies | $2.66 billion |
 
-Of the state’s share, $521.7 million goes toward equalizing school funding. That money is already in the table. The [Department of Revenue](https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=240) lists another $270.2 million in special improvement districts and fees separately.
+The $2.66 billion includes property that would stay taxable. The cost of repeal depends on which properties qualify. Of the state’s share, $521.7 million goes toward equalizing school funding. That money is already in the table. The [Department of Revenue](https://revenue.mt.gov/files/DOR-Publications/Biennial-Reports/2024-2026/biennial-report-2024-2026-complete.pdf#page=240) lists another $270.2 million in special improvement districts and fees separately.
 
 Montana’s [Constitution](https://mca.legmt.gov/bills/2025/mca/title_0000/article_0100/part_0010/section_0010/0000-0100-0010-0010.html) puts responsibility for a basic system of free, quality public schools on the Legislature. If voters borrowed money to put a roof on the school, the [bond payments](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0040/section_0390/0200-0090-0040-0390.html) still come due. A repeal bill has to change how those payments get funded and honor the commitments already made.
 
@@ -511,13 +513,15 @@ Suppose an audit turns up a one-time $75,000 overpayment. Go get the money back.
 
 Run that exercise for every district, county, city and town. Then put the results in front of the people who live there, while they can still change the bill.
 
-Here’s one way to write it. Give every community a funding schedule alongside the repeal date. For that school, name the source of the $900,000, spell out how much the district gets and when, and identify who covers a shortfall. List the bond payments separately so nobody spends the roof money twice.
+Suppose the state promised to send that district $75,000 a month from Flux Tax. That covers the $900,000. Now ask the hard question. **If the check is $10,000 short in September, who makes up the difference before payday?** The funding plan has to answer that and account for every bond payment.
 
 A school in Noxon can’t pay a teacher in September with money a power plant might earn five years from now.
 
 Now take two families who each save $3,600 in property taxes. One pays $2,400 more elsewhere and comes out $1,200 ahead. The other pays $4,000 more and ends up $400 in the hole. Which family is going to get paraded in front of the cameras? Demand to see both.
 
-Those are examples. The [statewide Flux Tax calculator](https://montana2028.com/flux-tax.html#calculator) shows the cost of replacing all property and individual income taxes. Any payments kept from nonresidents would reduce the gap. Montana2028 still has to show how the full amount would reach each community. The same standard applies to every proposal on this site.
+**What would Flux Tax cost?** The [statewide calculator](https://montana2028.com/flux-tax.html#calculator) starts with a 22.65% example. That’s $22.65 on a $100 taxable purchase. Buy used or stick to exempt items and pay zero. That rate assumes Montana replaces *all* property and state individual income taxes, including what nonresidents pay. The property tax draft covers a narrower set of properties.
+
+No rate has been chosen. Going above Montana’s [4% cap on a general statewide sales or use tax](https://mca.legmt.gov/bills/mca/title_0000/article_0080/part_0010/section_0160/0000-0080-0010-0160.html) would require a constitutional amendment. Montana 2028 still has to show how much each community would need and where every dollar would come from.
 
 ## Where else could the money come from?
 
@@ -531,7 +535,9 @@ What about a ranch owned by someone who lives out of state? Ending property taxe
 
 ## 6. Why would this wait until 2028?
 
-**This isn’t a plan for 2028. It’s a deadline.** By then, show Montanans the repeal on the books, a date for the last bill and funding for each school district, town and county.
+**This isn’t a plan for 2028. It’s a deadline.** By then, get repeal on the books and give Montanans a date for the last bill.
+
+The draft leaves that final tax year open. Before repeal takes effect, each community would have to publish its replacement funding plan and hold a public hearing. If the numbers aren’t verified, repeal waits there. That’s why the work starts now.
 
 It takes a few minutes to [find your state senator and representative](https://www.legmt.gov/legislator/). Ask each of them the same questions, in public.
 
